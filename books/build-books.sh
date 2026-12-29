@@ -15,10 +15,13 @@ function build_book() {
 }
 
 # Array of all book base names
-BOOKS=("banjo" "passing" "plum-bun" "blacker-the-berry" "flight" "the-walls-of-jericho" "dark-princess" "home-to-harlem" "quicksand")
+BOOKS=("black-no-more" "banjo" "passing" "plum-bun" "blacker-the-berry" "flight" "the-walls-of-jericho" "dark-princess" "home-to-harlem" "quicksand")
 
 # Check the input option
 case "$1" in
+    black-no-more)
+        build_book "black-no-more"
+        ;;
     blacker-the-berry)
         build_book "blacker-the-berry"
         ;;    

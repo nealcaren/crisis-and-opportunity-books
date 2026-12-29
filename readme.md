@@ -16,6 +16,7 @@ As of 2024, fifteen major novels from the era are no longer under copyright. Dig
 | Plum Bun                      | Jessie Fauset     | 1929                | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/plum-bun/plum-bun.epub) |[epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/plum-bun/plum-bun.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/plum-bun/plum-bun.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/plum-bun/plum-bun.txt)
 | Passing                       | Nella Larsen      | 1929                | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/passing/passing.epub) |[epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/passing/passing.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/passing/passing.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/passing/passing.txt)
 | Banjo                         | Claude McKay      | 1929                | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/banjo/banjo.epub) |[epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/banjo/banjo.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/banjo/flibanjoght.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/banjo/banjo.txt)
+| Black No More                 | George S. Schuyler | 1931               | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/black-no-more/black-no-more-1931.pdf) (1969 reprint) |[epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/black-no-more/black-no-more.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/black-no-more/black-no-more.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/black-no-more/black-no-more.txt)
 
 
 ## Production Details
@@ -49,7 +50,6 @@ Other Harlem Renaissance novels that will be in the public domain in the next fe
 |-------------------------------|-------------------|---------------------|---------------------|
 | Not Without Laughter          | Langston Hughes   | 1930                | 2026 |
 | The Chinaberry Tree                 | Jessie Redmon Fauset   | 1931                | 2027 |
-| Black No More                 | George Schuyler   | 1931                | 2027 |
 | Slaves Today                 | George Schuyler   | 1931                | 2027 |
 | God Sends Sunday              | Arna Bontemps     | 1931                | 2027 |
 | One Way to Heaven             | Countee Cullen    | 1932                | 2028 |
