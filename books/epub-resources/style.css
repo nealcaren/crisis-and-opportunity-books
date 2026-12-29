@@ -363,3 +363,37 @@ hr {
     margin-left: auto; /* Center the hr */
     margin-right: auto; /* Center the hr */
 }
+
+
+/* Verse set in roman, one block per stanza (see verse.lua) */
+.verse {
+    margin: 1em 0 1em 1.5em;
+}
+
+.verse p {
+    text-indent: -2em; /* Turned-over lines hang */
+    padding-left: 2em;
+}
+
+.verse .indent p {
+    margin-left: 2em;
+}
+
+/* Prose passages set in from the margin */
+.inset {
+    margin: 1em 0 1em 1.5em;
+}
+
+/* Drawn divider pages */
+h1.arc {
+    text-align: center;
+}
+
+h1.arc img {
+    width: 5em;
+}
+
+h1.arc + p {
+    text-align: center;
+    margin-top: 6em;
+}
