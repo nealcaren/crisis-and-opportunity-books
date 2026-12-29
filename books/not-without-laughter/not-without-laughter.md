@@ -12,7 +12,7 @@ reprint_notes: Currently in public domain.
 
 Langston Hughes's *Not Without Laughter* was first published in the United States in 1930 by Alfred A. Knopf. On January 1, 2026, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on a digital version of the third printing (August 1930) of the first edition, available on the [HathiTrust](https://hdl.handle.net/2027/uiuc.3004694). Dialect, spelling and word choice are kept as printed; a few obvious printer's errors have been corrected.
 
-The cover image is from Aaron Douglas's dust-jacket art for the first edition, 1930.
+The cover image is from Archibald Motley's *Mending Socks*, 1924 (oil on canvas).
 
 # Dedication {.dedication epub:type=preface}
 
