@@ -49,6 +49,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>http://crisisopportunity.org/books/there-is-confusion.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>http://crisisopportunity.org/books/plum-bun.html</loc>
     <lastmod>2025-12-27</lastmod>
     <changefreq>yearly</changefreq>
@@ -151,8 +157,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/there-is-confusion/there-is-confusion.epub</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/plum-bun/plum-bun.epub</loc>
     <lastmod>2025-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/there-is-confusion/there-is-confusion.md</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -171,7 +189,7 @@
   <url>
     <loc>https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/blacker-the-berry/blacker-the-berry.md</loc>
     <lastmod>2025-12-27</lastmod>
-    <changefrerev>yearly</changefreq>
+    <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
