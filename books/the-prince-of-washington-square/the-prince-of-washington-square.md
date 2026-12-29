@@ -13,7 +13,7 @@ reprint_notes: Currently in public domain.
 
 Harry F. Liscomb's *The Prince of Washington Square* was first published in the United States in 1925 by Frederick A. Stokes Company. On January 1, 2021, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on a digital version of the first edition available on the [HathiTrust](https://hdl.handle.net/2027/uc1.\$b800082). The author's spelling and word choice are kept as printed; a few obvious printer's errors have been corrected.
 
-The cover was designed for this edition.
+The cover image is from William Edouard Scott's cover for *Opportunity*, June 1925.
 
 # Publishers' Note {epub:type=preface}
 
