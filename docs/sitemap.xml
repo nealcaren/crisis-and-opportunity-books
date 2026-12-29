@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>http://crisisopportunity.org/books/the-prince-of-washington-square.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>http://crisisopportunity.org/books/flight.html</loc>
     <lastmod>2025-12-27</lastmod>
     <changefreq>yearly</changefreq>
@@ -65,6 +71,18 @@
     <lastmod>2027-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-prince-of-washington-square/the-prince-of-washington-square.epub</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-prince-of-washington-square/the-prince-of-washington-square.md</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/flight/flight.epub</loc>
