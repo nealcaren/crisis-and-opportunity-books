@@ -877,7 +877,7 @@ Shine too had seen Linda and recognized her as the girl of the Court Avenue comm
 
 Joshua Jones, be it confessed, was himself no cipher among the ladies. There had been girls aplenty: Sarah Mosely, Babe Merrimac, Lottie Buttsby, Becky Katz, Maggie Mulligan, and others. An acknowledged master of men is usually attractive to women, and in his world of sinew and steel, Shine had the necessary reputation; there was no end of stories about what he could do with his hands.
 
-But his general philosophy of conduct, of being impenetrably hard, of repudiating sentiment and relaxing toward no one and nothing, shielded his spirit if not his body from the women he so far had known, and while he might have claimed some excellence as a man of affairs if he had so chosen, it would not have been the same in degree or kind as that attributed to Patmore. Patmore’s victories had been achieved, Shine’s had been thrust upon him, and what the one would have eagerly pursued the other intentionally eluded.
+But his general philosophy of conduct, of being impenetrably hard, of repudiating sentiment and relaxing toward no one and nothing, shielded his spirit if not his body from the women he so far had known; and while he might have claimed some excellence as a man of affairs if he had so chosen, it would not have been the same in degree or kind as that attributed to Patmore. Patmore’s victories had been achieved, Shine’s had been thrust upon him, and what the one would have eagerly pursued the other intentionally eluded.
 
 "Women," Shine had often said, "don’t mean a man no good. Always want sump’m. Always got they hands out. Gimme. Any bird that really falls for a sheba is one half sap and th’ other half sucker."
 
