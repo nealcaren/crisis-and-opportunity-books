@@ -12,7 +12,7 @@ reprint_notes: Currently in public domain.
 
 Wallace Thurman's *Infants of the Spring* was first published in the United States in 1932 by The Macaulay Company of New York. Its copyright was not renewed, and the book is in the public domain, allowing it to be freely reproduced and disseminated. This version was checked against page images of the novel as photographically reprinted in 1992, from a scan available on the [Internet Archive](https://archive.org/details/infantsofspring00thur). The author's spelling, dialect and word choice are kept as printed; apparent printer's errors have been corrected.
 
-The cover image is Archibald J. Motley Jr.'s *Cocktails*, about 1926.
+The cover image is a drawing by Richard Bruce Nugent from *FIRE!!*, November 1926, the magazine Thurman edited.
 
 # Dedication {.dedication epub:type=dedication}
 
@@ -32,6 +32,9 @@ a not so golden egg*
 
 ::: {.source}
 ---[Hamlet]{.small-caps}
+:::
+
+::: small-break
 :::
 
 The people I am most fond of are those who are not quite achieved, who are not very wise, a little mad, 'possessed'.
@@ -1462,12 +1465,16 @@ By the time all had finished eating, Pelham had finally finished his poem. Trium
 | Beauteous maidens
 | All a-flutter
 | On life’s threshold.
+:::
 
+::: verse
 | “You who charm the artist’s brush
 | You who guide his fountain pen
 | You who bring the spirit solace
 | With your trusting innocence.
+:::
 
+::: verse
 | “Beauteous maidens, gracious mother,
 | E’en the sun don’t always shine.
 | Life is real, and fate is earnest.
@@ -1648,21 +1655,29 @@ Barbara drew his head into her lap. Paul’s brush continued its swift strokes. 
 | One of the pillars of the temple fell.
 | You are my son!
 | Like hell!
+:::
 
+::: verse
 | “The moon over the turpentine woods
 | The southern night
 | Full of stars
 | Great big yellow stars.
+:::
 
+::: verse
 | “Juicy bodies
 | Of nigger wenches
 | Blue black
 | Against black fences
 | O, you little bastard boy
 | What’s a body but a toy?
+:::
 
+::: verse
 | “The scent of pine wood in the evening air
+:::
 
+::: verse
 | “A nigger night,
 | A nigger joy,
 | A little yellow
