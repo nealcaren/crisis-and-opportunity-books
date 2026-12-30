@@ -13,6 +13,8 @@ reprint_notes: Currently in public domain.
 
 Jean Toomer's *Cane* was first published in the United States in 1923 by Boni & Liveright. On January 1, 2019, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on a digital version of a later Liveright printing of the 1923 book, available on the [HathiTrust](https://hdl.handle.net/2027/inu.30000053370379), and was checked against a modern digital edition. The author's spelling, dialect, punctuation and arrangement on the page are kept as printed; a few apparent printer's errors have been corrected.
 
+The cover image is a detail from Hale Woodruff's *Picking Cotton*, ca. 1926 (oil on masonite).
+
 
 # Dedication {.dedication epub:type=dedication}
 
