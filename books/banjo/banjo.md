@@ -13,21 +13,21 @@ reprint_notes: Currently in public domain.
 # Copyright {.copyright epub:type=copyright-page}
 
 
-Claude McKays’s *Banjo* was first published in 1929 by Harper & Brothers Publishers. On January 1, 2025, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on a digital version of the first edition available on the [Internet Archive](https://archive.org/details/banjostorywitho00mcka/page/n5/mode/2up).
+Claude McKay's *Banjo* was first published in 1929 by Harper & Brothers Publishers. On January 1, 2025, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on a digital version of the first edition available on the [Internet Archive](https://archive.org/details/banjostorywitho00mcka/page/n5/mode/2up).
 
 
 
-The cover image is from Archibol Motley's *Café, Paris*, 1929 (oil on canvas).
+The cover image is from Archibald Motley's *Café, Paris*, 1929 (oil on canvas).
 
 
 # Dedication {.dedication epub:type=preface}
 
 
-[For Ruthhope]{.small-caps}
+[For Ruthope]{.small-caps}
 
 
 
-#  First Part
+# First Part
 
 ::: part-title
 ::: small-break
@@ -76,7 +76,7 @@ Banjo got acquainted over the mess. The shining black big-boned lad who bore suc
 
 Malty's working life began as a small sailor boy on fishing-boats in the Caribbean. When he became a big boy he was taken by a cargo boat on his first real voyage to New Orleans. From there he had started in as a real seaman and had never returned home.
 
-Sitting on Malty's right, the chestnut-skinned fellow with drab-brown curly hair was called Ginger, a tribute evidently, to the general impression of his make-up. Whether you thought of ginger as a tuber in reddish tropical soil, or as a preserved root, or as the Jamaica liquid, it reminded you oddly of him. Of all the English-speaking Negro boys, Ginger held the long-term record of existence on the beach. He had lost his seaman's papers. He had been in prison for vagabondage and served with a writ of expulsion. But he had destroyed the writ and swiped the papers of another seaman.
+Sitting on Malty's right, the chestnut-skinned fellow with drab-brown curly hair was called Ginger, a tribute, evidently, to the general impression of his make-up. Whether you thought of ginger as a tuber in reddish tropical soil, or as a preserved root, or as the Jamaica liquid, it reminded you oddly of him. Of all the English-speaking Negro boys, Ginger held the long-term record of existence on the beach. He had lost his seaman's papers. He had been in prison for vagabondage and served with a writ of expulsion. But he had destroyed the writ and swiped the papers of another seaman.
 
 Opposite Ginger was Dengel, also tall, but thin. He
 was a Senegalese who spoke a little English and preferred the company of Malty and his pals to that of his countrymen.
@@ -122,17 +122,17 @@ Banjo played another piece, then suddenly stopped, stood up and stretched his ar
 
 "Youse as good a musician as a real artist."
 
-"It *is* an artist."
+"I *is* an artist."
 
 The workmen regarded Banjo admiringly, drained their glasses, and sauntered off.
 
 "Imagine those cheap skates coming here jest to listen to mah playing and not even offering a man a drink," Banjo sneered. "Why, ef I was in Hamburg or Genoa they woulda sure drownded me in liquor."
 
-"The Froggies am all tight that way," said Malty. "They're a funny people. If you'd a taken up a collection every jack man a them woulda gived you a copper, thinking that you make you' living that way ---"
+"The Froggies am all tight that way," said Malty. "They're a funny people. If you'd a taken up a collection every jack man a them woulda gived you a copper, thinking that you make you' living that way------"
 
 "Hell with their coppers," said Banjo. "I expected them to stand a round just for expreciation only of a good thing."
 
-"As for that, they ain't the treating kind a good fellahs that you and I am used to on the other side," said Malty ...
+"As for that, they ain't the treating kind a good fellahs that you and I am used to on the other side," said Malty....
 
 From the bistro on the breakwater, the boys rocked slowly along up to Joliette. Ginger had a favorite drinking-place on the Rue Forbin, a dingy tramps' den. They stopped there, drinking until twilight. Ginger and Dengel became so staggeringly soft that they decided to go back to the box car and sleep.
 
@@ -160,7 +160,7 @@ Malty had a dinner engagement with a mulatto seaman from a boat of the American 
 
 "It ain't that, you strutting cock, but she treats us all like pals and don't leave no ways open for that. Ain't it better to have her as a pal than to lose out ovah a li'l' crazy craving that a few sous can settle up here?"
 
-They went up one of the humid, somber alleys, thick with little eating-dens of all the Mediterranean peoples; Greek, Jugo-Slav, Neapolitan, Arab, Corsican, and Armenian, Czech and Russian.
+They went up one of the humid, somber alleys, thick with little eating-dens of all the Mediterranean peoples, Greek, Jugo-Slav, Neapolitan, Arab, Corsican, and Armenian, Czech and Russian.
 
 When they had finished eating, Malty suggested that they might go up to the gayer part of the Ditch. Bugsy said he would go to the cinema to see Hoot Gibson in a Wild West picture. But Banjo accepted the invitation with alacrity. Every chord in him responded to the loose, bistro-love-life of the Ditch.
 
@@ -181,7 +181,7 @@ Banjo had no plan, no set purpose, no single object in coming to Marseilles. It 
 Banjo was paid off in francs, and after changing a deck of dollars that he had saved in America, he possessed twelve thousand five hundred and twenty-five francs and
 some sous. He was spotted and beset by touting guides, white, brown, black, all of them ready to show and sell him everything for a trifle. He got rid of them all.
 
-Banjo bought a new suit of clothes, fancy shoes, and a vivid cache-col. He had good American clothes, but he wanted to strut in Provençal style.
+Banjo bought a new suit of clothes, fancy shoes, and a vivid *cache-col.* He had good American clothes, but he wanted to strut in Provençal style.
 
 Instinctively he drifted to the Ditch, and as naturally he found a girl there. She found a room for both of them. Banjo's soul thrilled to the place---the whole life of it that milled around the ponderous, somber building of the Mairie, standing on the Quai du Port, where fish and vegetables and girls and youthful touts, cats, mongrels, and a thousand second-hand things were all mingled together in a churning agglomeration of stench and sliminess.
 
@@ -199,7 +199,7 @@ Banjo had never before been to that bistro where Malty was taking him. It had a 
 
 The mulatto cook from the Export Line boat was there, sitting between a girl and an indefinite Negroid type of fellow. There were two bottles of wine and a bottle of beer before them. The cook called Malty and Banjo to his table and ordered more wine. There were many girls from the Ditch and young touts dancing. One of the girls asked Banjo to play. Another made the mulatto dance with her. Banjo played "Yes, sir, that's my baby." But as soon as he paused, a girl started the player-piano. The banjo was not loud enough for that close, noisy little market. Everybody was dancing.
 
-Banjo put the instrument aside. It wasn't adequate for the occasion. It would need an orchestra to fix them right, he thought, good-humoredly. I wouldn't mind starting one going in this burg. Gee! That's the idea. Tha's jest what Ise gwine to do. The American darky is the performing fool of the world today. He's demanded everywhere. If I c'n only git some a these heah panhandling fellahs together, we'll show them some real nigger music. Then I'd be setting pretty in this heah sweet dump without worrying ovah mah wants. That's the stuff for a live nigger like me to put ovah, and no cheap playing from café to café and a handing out mah hat for a lousy sou.
+Banjo put the instrument aside. It wasn't adequate for the occasion. It would need an orchestry to fix them right, he thought, good-humoredly. I wouldn't mind starting one going in this burg. Gee! That's the idea. Tha's jest what Ise gwine to do. The American darky is the performing fool of the world today. He's demanded everywhere. If I c'n only git some a these heah panhandling fellahs together, we'll show them some real nigger music. Then I'd be setting pretty in this heah sweet dump without worrying ovah mah wants. That's the stuff for a live nigger like me to put ovah, and no cheap playing from café to café and a handing out mah hat for a lousy sou.
 
 He was so exhilarated with the thought of what he would do that he felt like dancing. At that moment the girl of his first Marseilles days came in with a young runt of a tout. Banjo looked up at her, smiling expectantly. She was still going round in his head with the rest of the Ditch. She had left him, of course, but he had accepted that as inevitable when he could no longer afford her. Yet, he had mused, she might have been a little extravagant and bestowed on him one spontaneous caress over all that was bought. She had not. Because she only knew one way---the way of the Ditch. She did not know the way of a brown girl back home who could say with sweet exaggeration: "Daddy, we two will go home and spread joy and not wake up till next week sometime and want nothing but loving."
 
@@ -268,7 +268,7 @@ Besides Banjo there were Malty, Ginger, and Bugsy. After they had finished with 
 
 Boody Lane was the beach boys' name for the Rue de la Bouterie, the gut of the Ditch.
 
-"Well, that's a forthrightly question and downrightly hard to answer," said Banjo. "For I wasn't inclosing  them in mah catalogory, becausen they ain't real places, brother; them's just stick-in-the-mud holes. Anyway, if one was gived to me I'd try everything doing excep'n' lighting it afire."
+"Well, that's a forthrightly question and downrightly hard to answer," said Banjo. "For I wasn't inclosing them in mah catalogory, becausen they ain't real places, brother; them's just stick-in-the-mud holes. Anyway, if one was gived to me I'd try everything doing excep'n' lighting it afire."
 
 At this they all laughed. "Don't light it afire" was the new catch phrase among the beach boys and they passed it on to every new seaman that was introduced to the Ditch. When the new man, curious, asked the meaning, they replied, laughing mysteriously, "Because it is six months."
 
@@ -308,7 +308,7 @@ When they stopped, the garlanded dancer said he would bet anybody a bottle of *v
 
 Somebody translated what was what to the new seaman, who said, carelessly, "May as well bet and have a little fun outa him."
 
-*"Très bien,"* said the old man. He made several attempts at getting headdown upon the table and failed funnily, like professional acrobats in their first trials on the stage, and the café resounded with peals of laughter and quickly filled up. Suddenly the old fellow cried: *"Ça y est!"* and spread his hands out, balancing himself straight up on his head on the table. In a moment he jumped down and, twisting his stick and executing some steps, went round with his hat and took up a collection before the crowd diminished. The beach boys threw in their share of sous and the seaman promptly paid for the bottle of white wine. The old man took it and left the café, followed by a woman.
+*"Très bien,"* said the old man. He made several attempts at getting head down upon the table and failed funnily, like professional acrobats in their first trials on the stage, and the café resounded with peals of laughter and quickly filled up. Suddenly the old fellow cried: *"Ça y est!"* and spread his hands out, balancing himself straight up on his head on the table. In a moment he jumped down and, twisting his stick and executing some steps, went round with his hat and took up a collection before the crowd diminished. The beach boys threw in their share of sous and the seaman promptly paid for the bottle of white wine. The old man took it and left the café, followed by a woman.
 
 Latnah, passing through the Bum Square and seeing Banjo playing, had entered the café just when the old man stopped dancing and asked who would take up his bet. The good collection he took up and the bottle of wine in addition awakened all her instincts of acquisitiveness and envious rivalry. She turned on Banjo.
 
@@ -391,7 +391,7 @@ Malty's boyhood memories undoubtedly played a part in his conduct toward Latnah.
 
 After her encounter with the peddling woman, Latnah attached herself more closely to the beach boys. Maybe (not being a woman of the Ditch, with a tout to fight for her) she felt insecure and wanted to belong to a group or maybe it was just her woman's instinct to be under the protection of man. She was accepted. With their wide experience and passive philosophy of life, beach boys are adepts at meeting, understanding, and accepting everything.
 
-Latnah was following precisely the same line of living as they. She came as a pal. She was made one of them. Whatever personal art she might use as a woman to increase her chances was her own affair. Their luck also depended primarily on personality. Often they traveled devious and separate routes in pursuit of a "handout," and sometimes had to wander into strange cul-de-sacs to obtain it. It did not matter if Latnah was not inclined to be amorous with any of them. Perhaps it was better so. She was more useful to them as a pal. Love was cheap in the Ditch. It cost only the price of a bottle of red wine among the "leetah" girls, as the beach boys called the girls of Boody Lane, because their short-time value was fixed at about the price of a liter of cheap red wine.
+Latnah was following precisely the same line of living as they. She came as a pal. She was made one of them. Whatever personal art she might use as a woman to increase her chances was her own affair. Their luck also depended primarily on personality. Often they traveled devious and separate routes in pursuit of a "handout," and sometimes had to wander into strange culs-de-sac to obtain it. It did not matter if Latnah was not inclined to be amorous with any of them. Perhaps it was better so. She was more useful to them as a pal. Love was cheap in the Ditch. It cost only the price of a bottle of red wine among the "leetah" girls, as the beach boys called the girls of Boody Lane, because their short-time value was fixed at about the price of a liter of cheap red wine.
 
 Malty had wanted Latnah for himself. But she had never given him any chance. She remained just one of the gang.
 
@@ -413,7 +413,7 @@ Banjo and Malty followed him. In a rather obscure position against a freight car
 
 "Hallelujah! Lemme crown you. You done said a mou'ful a nigger stuff," said Ginger.
 
-After they had quenched their craving they returned to the far, little-frequented end of the breakwater and lay lazily in the sun. There Latnah, her morning's hustling finished, found them. Her yellow blouse was soiled and she slipped it off and began washing it. That  was a sign for the boys to clean up. All except Dengel, the only Senegalese that had crossed over to the breakwater; he was feeling too sweet in his skin for any exertion. The boys stripped to the waist and began to wash their shirts. Bugsy went down between two cement blocks and brought up a can he had secreted there with a hunk of white soap. Finished washing, they spread the clothes on the blocks. Soon the vertical burning rays of the sun would suck them dry.
+After they had quenched their craving they returned to the far, little-frequented end of the breakwater and lay lazily in the sun. There Latnah, her morning's hustling finished, found them. Her yellow blouse was soiled and she slipped it off and began washing it. That was a sign for the boys to clean up. All except Dengel, the only Senegalese that had crossed over to the breakwater; he was feeling too sweet in his skin for any exertion. The boys stripped to the waist and began to wash their shirts. Bugsy went down between two cement blocks and brought up a can he had secreted there with a hunk of white soap. Finished washing, they spread the clothes on the blocks. Soon the vertical burning rays of the sun would suck them dry.
 
 Malty suggested that they should swim. The beach boys often bathed down the docks, making bathing-suits of their drawers. And sometimes, when they had the extreme end of the breakwater to themselves, they went in naked. They did this time, cautioning Dengel to keep watch for them.
 
@@ -423,7 +423,7 @@ Latnah was a beautiful diver and shot graceful like a serpent through the water.
 
 Latnah swam away and, hoisting herself upon a block, she gamboled about like a gazelle. Malty and Banjo started to swim round to her, bantering and beating up heaps of water, with Malty leading, when Dengel called: "Attention! Police!" His sharp native eye had discerned two policemen far away up the eastern side of the breakwater, cycling toward them. The swimmers dashed for their clothes.
 
-In a few moments the policemen rode down and, throwing a perfunctory glance at the half-dressed bathers, they circled round and went off again. "Salauds!" Dengel said. "Always after us, but scared of the real criminals."
+In a few moments the policemen rode down and, throwing a perfunctory glance at the half-dressed bathers, they circled round and went off again. *"Salauds!"* Dengel said. "Always after *us*, but scared of the real criminals."
 
 For the rest of the afternoon they basked in the sun on the breakwater. With its cooling they returned to the Place de la Joliette, where the group broke up to forage separately for food.
 
@@ -443,7 +443,7 @@ Senegalese, Sudanese, Somalese, Nigerians, West Indians, Americans, blacks from 
 I'll follow you, sweetheart, and share your little love-nest.
 
 I wanna go where you go ...
-::::
+:::
 
 Malty had managed to get next to Latnah, and put his arm round her waist so quietly that it was some moments before she became aware of it. Then she tried to remove his arm and ease away, but he pressed against her thigh.
 
@@ -453,7 +453,7 @@ Malty had managed to get next to Latnah, and put his arm round her waist so quie
 
 He pressed closer against her and said, "Gimmie a kiss."
 
-She felt his strong desire. "Cochon, no. Go away from me." She dug him sharply in the side with her elbow.
+She felt his strong desire. "*Cochon*, no. Go away from me." She dug him sharply in the side with her elbow.
 
 "You' mout' it stink. I wouldn't kiss a slut like you," said Malty, and he got up and gave Latnah a hard push.
 
@@ -498,7 +498,7 @@ Ginger laughed with the rest when his story was told, and said: "There ain't a j
 
 Ginger's former pal was now again in Marseilles, for the third time since Ginger had fallen for the beach. And the beach boys were invited to his ship to lunch. The galley of that ship was Negro and it was one of the best of "good" ships.
 
-Banjo went along with Malty and company.  He was not a regular panhandler like the other boys. He could not make a happy business of it like them. Because sometimes they were savagely turned down and insulted and he was not the type to stand that. He would have gone to work on the docks, as he had intended at first when he went broke, if his personality and his banjo had not fixed him in a situation more favorable than that of his mates. There was always a pillow for his head at Latnah's, and when he played in any of the bistros of the quarter and she was there, she always took up a collection. Indeed, she collected every time Banjo finished a set of tunes. That was the way the white itinerants did it, she said. *They* never played for fun as Banjo was prone to do. They played in a hard, unsmiling, funereal way and only for sous. Which was doubtless why their playing in general was so execrable. When Banjo turned himself loose and wild playing, he never remembered sous. Perhaps he could afford to forget, however, with Latnah looking out for him and always ready with a ten-franc note whenever his palm was itching for small change.
+Banjo went along with Malty and company. He was not a regular panhandler like the other boys. He could not make a happy business of it like them. Because sometimes they were savagely turned down and insulted and he was not the type to stand that. He would have gone to work on the docks, as he had intended at first when he went broke, if his personality and his banjo had not fixed him in a situation more favorable than that of his mates. There was always a pillow for his head at Latnah's, and when he played in any of the bistros of the quarter and she was there, she always took up a collection. Indeed, she collected every time Banjo finished a set of tunes. That was the way the white itinerants did it, she said. *They* never played for fun as Banjo was prone to do. They played in a hard, unsmiling, funereal way and only for sous. Which was doubtless why their playing in general was so execrable. When Banjo turned himself loose and wild playing, he never remembered sous. Perhaps he could afford to forget, however, with Latnah looking out for him and always ready with a ten-franc note whenever his palm was itching for small change.
 
 The ship of Ginger's pal had such a beach-known reputation for handing out the eats that, besides Malty and company, other men of the beach, white and colored, had assembled down by it to feed. Some dozen of them.
 
@@ -516,7 +516,7 @@ But the boys were again eating, picking up potatoes and scraps of meat from the 
 
 Banjo had started for the gangway, and Bugsy called to him, "Hi, nigger, ain't you gwine put away some a this heah stuff under you' shirt?"
 
-"The mess you jest fight and trample ovah?" retorted Banjo. "You c'n stuff you' guts tell youse all winded, but my belly kain't accommodate none a that theah stuff, for that is too hard feeding for mine."
+"The mess you jest fight and trample ovah?" retorted Banjo. "You c'n stuff you' guts tell youse all winded, but *my* belly kain't accommodate none a that theah stuff, for that is too hard feeding for mine."
 
 Having finished eating, the men came off the deck, all friendly vagabonds again. Squabbling and scuffling came natural to them, like eating and drinking, dancing and bawdying, and did not have any bad effect upon the general spirit of their comradeship.
 
@@ -546,9 +546,7 @@ No barrel was found in a position favorable for a raid, and so the boys filled t
 
 Banjo stepped into the boat and, waving his hand airily at his pals, said: "Good by!" The *patron* started the motor and the boat went sheering off against the breakwater toward the direction of the Vieux Port.
 
-The boys gazed after him pop-eyed and gaping. What a fellow Banjo was to put himself over! None of them knew that when Banjo's pockets were bulging with real money that very boat had taken him and his girl on two excursions, one to the Château d'If and another to the Canal du Rove at l'Estaque. The boat was just then returning from a trip to the canal, and had stopped to let off passengers who wanted to see the breakwater.
-
-Banjo had merely struck, accidentally, a pretty thing again, but it seemed very wonderful to his pals, as if a special pilot had appeared for him and he had walked away from them into a boat that was conveying him to some perfect paradise.
+The boys gazed after him pop-eyed and gaping. What a fellow Banjo was to put himself over! None of them knew that when Banjo's pockets were bulging with real money that very boat had taken him and his girl on two excursions, one to the Château d'If and another to the Canal du Rove at l'Estaque. The boat was just then returning from a trip to the canal, and had stopped to let off passengers who wanted to see the breakwater. Banjo had merely struck, accidentally, a pretty thing again, but it seemed very wonderful to his pals, as if a special pilot had appeared for him and he had walked away from them into a boat that was conveying him to some perfect paradise.
 
 
 ## V. "Jelly Roll"
@@ -571,9 +569,9 @@ A great event! And to Banjo it had brought a unique feeling of satisfaction. He 
 
 His plan of an orchestra filled his imagination now. Maybe he could use the Café African as a base to get some fellows together. Malty could play the guitar right splendid, but he had no instrument. If that Senegalese *patron* had a little imagination, he might buy Malty a guitar and they would start a little orchestra that would make the bar unique and popular.
 
-Many big things started in just such a little way. Only give him a chance and he would make this dump sit up and take notice --- show it how to be sporty and game. How he would love to see a couple of brown chippies from Gawd's own show this Ditch some decent movement --- turn themselves jazzing loose in a back-home, brown-skin Harlem way. Oh, Banjo's skin was itching to make some romantic thing.
+Many big things started in just such a little way. Only give him a chance and he would make this dump sit up and take notice---show it how to be sporty and game. How he would love to see a couple of brown chippies from Gawd's own show this Ditch some decent movement---turn themselves jazzing loose in a back-home, brown-skin Harlem way. Oh, Banjo's skin was itching to make some romantic thing.
 
-And one afternoon he walked straight into a dream --- a cargo boat with a crew of four music-making colored boys, with banjo, ukelele, mandolin, guitar, and horn. That evening Banjo and Malty, mad with enthusiasm, literally carried the little band to the Vieux Port. It was the biggest evening ever at the Senegalese bar. They played several lively popular tunes, but the Senegalese boys yelled for "Shake That Thing." Banjo picked it off and the boys from the boat quickly got it. Then Banjo keyed himself up and began playing in his own wonderful wild way.
+And one afternoon he walked straight into a dream---a cargo boat with a crew of four music-making colored boys, with banjo, ukelele, mandolin, guitar, and horn. That evening Banjo and Malty, mad with enthusiasm, literally carried the little band to the Vieux Port. It was the biggest evening ever at the Senegalese bar. They played several lively popular tunes, but the Senegalese boys yelled for "Shake That Thing." Banjo picked it off and the boys from the boat quickly got it. Then Banjo keyed himself up and began playing in his own wonderful wild way.
 
 It roused an Arab-black girl from Algeria into a shaking-mad mood. And she jazzed right out into the center of the floor and shook herself in a low-down African shimmying way. The mandolin player, a stocky, cocky lad of brown-paper complexion, the lightest-skinned of the playing boys, had his eyes glued on her. Her hair was cropped and stood up shiny, crinkly like a curiously-wrought bird's nest. She was big-boned and well-fleshed and her full lips were a savage challenge.
 
@@ -581,7 +579,7 @@ It roused an Arab-black girl from Algeria into a shaking-mad mood. And she jazze
 
 "That yaller nigger's sure gone on her," Malty said to Banjo.
 
-"And she knows he's got a roll can reach right up to her figure," said Banjo. "Looka them eyes she shines on him! Oh, boy! it was the same for you and I when we first landed --- every kind of eyes in the chippies' world shining for us!"
+"And she knows he's got a roll can reach right up to her figure," said Banjo. "Looka them eyes she shines on him! Oh, boy! it was the same for you and I when we first landed---every kind of eyes in the chippies' world shining for us!"
 
 "Yes, but you ain't got nothing to kick about. The goodest eyes in this burg ain't shining for anybody else but you."
 
@@ -597,9 +595,9 @@ Dry land will nevah be my land,
 Gimme a wet wide-open land for mine.
 :::
 
-Handsome, happy brutes. The music is on again. The Senegalese boys crowd the floor, dancing with one another. They dance better male with male or individually, than with the girls, putting more power in their feet, dancing more wildly, more natively, more savagely. Senegalese in blue overalls, Madagascan soldiers in khaki, dancing together. A Martiniquan with his mulat-tress flashing her gold teeth. A Senegalese sergeant goes round with his fair blonde. A Congo boxer struts it with his Marguerite. And Banjo, grinning, singing, white teeth, great mouth, leads the band....
+Handsome, happy brutes. The music is on again. The Senegalese boys crowd the floor, dancing with one another. They dance better male with male or individually, than with the girls, putting more power in their feet, dancing more wildly, more natively, more savagely. Senegalese in blue overalls, Madagascan soldiers in khaki, dancing together. A Martiniquan with his mulattress flashing her gold teeth. A Senegalese sergeant goes round with his fair blonde. A Congo boxer struts it with his Marguerite. And Banjo, grinning, singing, white teeth, great mouth, leads the band....
 
-The banjo dominates the other instruments; the charming, pretty sound of the ukulele, the filigree notes of the mandolin, the sensuous color of the guitar. And Banjo's face shows that he feels that his instrument is first. The Negroes and Spanish Negroids of the evenly-warm, ever-green and ever-flowering Antilles may love the rich chords of the guitar, but the banjo is preëminently the musical instrument of the American Negro. The sharp, noisy notes of the banjo belong to the American Negro's loud music of life---an affirmation of his hardy existence in the midst of the biggest, the most tumultuous civilization of modern life.
+The banjo dominates the other instruments; the charming, pretty sound of the ukelele, the filigree notes of the mandolin, the sensuous color of the guitar. And Banjo's face shows that he feels that his instrument is first. The Negroes and Spanish Negroids of the evenly-warm, ever-green and ever-flowering Antilles may love the rich chords of the guitar, but the banjo is preëminently the musical instrument of the American Negro. The sharp, noisy notes of the banjo belong to the American Negro's loud music of life---an affirmation of his hardy existence in the midst of the biggest, the most tumultuous civilization of modern life.
 
 Sing, Banjo! Play, Banjo! Here I is, Big Boss, keeping step, sure step, right long with you in some sort a ways. He-ho, Banjo! Play that thing!
 
@@ -637,7 +635,7 @@ They went by the Rue de la Reynarde, where a loud jarring cluster of colored lig
 
 The boys hesitated a little before the appearance of the drab-fronted building that their escort indicated. Then they entered and were surprised at finding themselves in a showy love shop of methodically assorted things. It was very international. European, African, Asiatic. Contemporary feminine styles competed with old and forgotten. Rose-petal pajamas, knee-length frocks, silken shifts, the nude, the boyish bob contrasted with shimmering princess gowns, country-girl dresses of striking freshness, severe glove-fitting black setting off a demure lady with Italian-rich, thick, long hair, the piquant semi-nude and Spanish-shawled shoulders.
 
-Banjo saw his first flame of the Ditch between two sailors with batik-like kerchiefs curiously knotted on their heads. They were Malay, perhaps. This time he was not aroused. The Martinican talked to a strangely attractive girl. She had almond eyes that were painted in a unique manner to emphasize their exotic effect. Evidently she was not pure Mongolian, but perhaps some casual crossing of Occident and Orient, commerce-spanned, dropped on the shore of the wonderful sea of the world.
+Banjo saw his first flame of the Ditch between two sailors with batik-like kerchiefs curiously knotted on their heads. They were Malay, perhaps. This time he was not aroused. The Martiniquan talked to a strangely attractive girl. She had almond eyes that were painted in a unique manner to emphasize their exotic effect. Evidently she was not pure Mongolian, but perhaps some casual crossing of Occident and Orient, commerce-spanned, dropped on the shore of the wonderful sea of the world.
 
 There were half a dozen touts. One seemed a person of authority in the place. He was this side of forty, above average height, of meager form, Spanish type, with a face rather disgusting, because, although dark, it was sallow and deep-sunken under the cheek bones. He wore a blue suit, white scarf, heavy gold chain, and patent-leather shoes. The other five were youths. Three sported bright suits and fancy shoes of two and three colors, and two were in ordinary proletarian blue. The proletarian suits among all the striking feminine finery gave a certain elusive tone of distinction to the atmosphere, and one dressed thus was particularly conspicuous, reclining on a red-cushioned seat, under the lavish and intimate caresses of a Negress from the Antilles. Her face was like that of a Pekinese. She wore a bit of orange chiffon and had a green fan, which she opened at intervals against her mouth as she grinned deliciously.
 
@@ -661,7 +659,7 @@ Suddenly the air was full of a terrible tenseness and gravity as an altercation 
 
 "Sure seems lak he's just that thing," agreed Banjo.
 
-Tem, tem, ti-tum, tim ti-tim, tum, tem. Banjo and the boys were chording up. Back ... thing ... bed ... black ... dead.... Jelly-r-o-o-o-o-o-oll! Again all the shop was out on the floor. No graceful sliding and gliding, but strutting, jigging, shimmying, shuffling, humping, standing-swaying, dogging. The girls were now tiptoeing to another kind of excitement. Blood had crept back up into the face of the woman at the desk....
+Tem, tem, ti-tum, tim ti-tim, tum, tem. Banjo and the boys were chording up. Back ... thing ... bed ... black ... dead.... Jelly-r-o-o-o-o-oll! Again all the shop was out on the floor. No graceful sliding and gliding, but strutting, jigging, shimmying, shuffling, humping, standing-swaying, dogging. The girls were now tiptoeing to another kind of excitement. Blood had crept back up into the face of the woman at the desk....
 
 The sallow-faced man appeared in the entrance and strode through the midst of it to the desk. Bomb! The fearful report snuffed out the revel and the dame tumbled fatly to the floor. The murderer gloated over the sad mess of flesh for an instant, then with a wild leap he lanced himself like a rat through the paralyzed revelers and disappeared.
 
@@ -671,7 +669,7 @@ The bewildered music-makers halted hesitantly at the foot of the alley.
 
 "Better let's leg it a li'l' ways longer," said the ukelele-player, "so the police won't come fooling around us now that wese good and well away outa there. I don't wanta have no truck with the police."
 
-"And they ain't gwineta mess around us, pardner," said Malty. "We don't speak that there lingo a theirn and they ain't studying us. Ise been in on a dozen shooting-ups in this here Ditch, ef Ise been in on one, with the bullets them jest burning pass mah black butturn, and Ise nevah been asked by the police, 'What did you miss?' nor 'What did you see?'"
+"And they ain't gwineta mess around us, pardner," said Malty. "We don't speak that there lingo a theirn and they ain't studying us. Ise been in on a dozen shooting-ups in this here Ditch, ef Ise been in on one, with the bullets them jest burning pass mah black buttum, and Ise nevah been asked by the police, 'What did you miss?' nor 'What did you see?'"
 
 "Did you say a dozen?" cried the ukelele-player.
 
@@ -679,7 +677,7 @@ The bewildered music-makers halted hesitantly at the foot of the alley.
 
 "Malty," said Banjo, "youse sure one eggsigirating spade."
 
-"Doughnuts on that there eggsigirating. It's the same crap to me whether there was a dozen or a thousand. They ain't nevah made a hole in me, for Ise got magic in mah skin foh protection, when you done got you souvenir there on you' wrist, Banjo boy."
+"Doughnuts on that there eggsigirating. It's the same crap to me whether there was a dozen or a thousand. They ain't nevah made a hole in me, for Ise got magic in mah skin foh protection, when you done got you' souvenir there on you' wrist, Banjo boy."
 
 "Gawd! But it was a bloody affair, all right," said the guitar-player. "I was so frightened I didn't really know what was happening. Bam! Biff! And the big boss-lady was undertaker's business before you could squint."
 
@@ -701,17 +699,17 @@ The mandolin-player looked lustfully up and down the alley and into the bistro, 
 
 "Well, I hope it won't turn into another bloody mess of a riot this time," said the ukelele-player.
 
-"Here youse just like you would be at home. This is my street," said Banjo. A girl came up and, patting him on the shoulder with a familiar phrase, she pushed him into the bistro.
+"Here youse just like you would be at home. This is *my* street," said Banjo. A girl came up and, patting him on the shoulder with a familiar phrase, she pushed him into the bistro.
 
 As they entered a Senegalese who had been dancing to their voluptuous playing at the African Bar, exclaimed: "Here they are! Now we're going to hear some real music---something ravishing." And he begged Banjo to play the "Jelly-Roll."
 
-One of the soldiers was evidently "slumming." There was a neat elegance about his uniform and shoes that set him apart from the ambiguous dandies of military service, the *habituées* of shady places. His features and his manner betrayed class distinction. He offered Banjo and his companions a round of drinks, saying in slow English: "Please play. You American? I like much *les Negres* play the jazz American. I hear them in Paris. *Épatant!*"
+One of the soldiers was evidently "slumming." There was a neat elegance about his uniform and shoes that set him apart from the ambiguous dandies of military service, the *habituées* of shady places. His features and his manner betrayed class distinction. He offered Banjo and his companions a round of drinks, saying in slow English: "Please play. You American? I like much *les Negres* play the jazz American. I hear them in Paris. *Epatant!*"
 
 Banjo grinned and tossed off his Cap Corse. "All right, fellows. Let's play them that thing first."
 
 "And then the once-over," said the mandolin-player.
 
-Shake to the loud music of life playing to the primeval round of life. Rough rhythm of darkly-carnal life. Strong surging flux of profound currents forced into shallow channels. Play that thing! One movement of the thousand movements of the eternal life-flow. Shake that thing! In the face of the shadow of Death. Treacherous hand of murderous Death, lurking in sinister alleys, where the shadows of life dance, nevertheless, to their music of life. Death over there! Life over here! Shake down Death and forget his commerce, his purpose, his haunting presence in a great shaking orgy. Dance down the Death of these days, the Death of these ways in jungle jazzing, Orient wriggling, civilized stepping. Sweet dancing thing of primitive joy, perverse pleasure, prostitute ways, many-colored variations of the  rhythm, savage, barbaric, refined---eternal rhythm of the mysterious, magical, magnificent---the dance divine of life.
+Shake to the loud music of life playing to the primeval round of life. Rough rhythm of darkly-carnal life. Strong surging flux of profound currents forced into shallow channels. Play that thing! One movement of the thousand movements of the eternal life-flow. Shake that thing! In the face of the shadow of Death. Treacherous hand of murderous Death, lurking in sinister alleys, where the shadows of life dance, nevertheless, to their music of life. Death over there! Life over here! Shake down Death and forget his commerce, his purpose, his haunting presence in a great shaking orgy. Dance down the Death of these days, the Death of these ways in jungle jazzing, Orient wriggling, civilized stepping. Sweet dancing thing of primitive joy, perverse pleasure, prostitute ways, many-colored variations of the rhythm, savage, barbaric, refined---eternal rhythm of the mysterious, magical, magnificent---the dance divine of life.
 
 
 # Second Part
@@ -722,7 +720,7 @@ Shake to the loud music of life playing to the primeval round of life. Rough rhy
 :::
 
 
-## VI. Meeting-Up
+## VI. Meeting-up
 
 Banjo's place at Latnah's was empty for many days, for he was deep down in the Ditch again. He was even scarce with Malty and the other boys, and they did not know where he was lying low. Malty, Bugsy, and Ginger had the run of a ship, where they ate, did a little galley work, and could even sleep when they wanted to, and Banjo was supposed to eat there, too. But only once had he honored the beach boys' new mess with his presence. He did, however, send down some dozen white and colored fellows to bum off Malty. For on that ship there was always enough left-over food to feed a regiment of men.
 
@@ -736,15 +734,13 @@ He was bidding good-by to the heart of the Ditch for the present, because he had
 
 Banjo smacked his lips recalling and anticipating the delicious taste of pig stuff. He had a special fancy for *gras double* and *pieds paquet Marseillaise*. Banjo nosed through the dirty alleys of wine shops and cook shops, hunting for a chittlings joint. He did not want to go through the embarrassing business of entering and sitting down in an eating-place and then having to leave because what he wanted was not there. At last he stood before a long, low, oblong box, the only window of which was packed with a multitude of pink pigs' feet, while over them stretched an enormous maw of the color of sea-weed. In the center of the low ceiling an electric bulb shed a soiled light. On a slate was chalked: *Repas, prix fixe: fs. 4 vin compris*.
 
-The place was full. Banjo found an end seat not far from the window. A big slovenly woman brought him knife, fork, spoon, a half-pint of red wine, a length of bread, and a plate of soup. Following the soup he had a large plate of chittlings with a good mess of potatoes.
+The place was full. Banjo found an end seat not far from the window. A big slovenly woman brought him knife, fork, spoon, a half-pint of red wine, a length of bread, and a plate of soup. Following the soup he had a large plate of chittlings with a good mess of potatoes. Lastly a tiny triangular cut of Holland cheese. It was a remarkably good meal indeed for the price charged, and quite sufficient for an ordinary stomach. But Banjo's stomach was not in an ordinary state. So he set his bit of cheese aside and asked for a second helping of chittlings and another pint bottle of red wine.
 
-Lastly a tiny triangular cut of Holland cheese. It was a remarkably good meal indeed for the price charged, and quite sufficient for an ordinary stomach. But Banjo's stomach was not in an ordinary state. So he set his bit of cheese aside and asked for a second helping of chittlings and another pint bottle of red wine.
-
-By the time he had finished his supplementary portion the place was three-quarters empty and he was the only person left at his table. Banjo patted his belly and a contented, drowsy noise way down from it escaped from his mouth. He took the folded ten-franc note from his breast pocket, opened it out, and laid it on the table. The woman, instead of picking it up, presented a dirty scrap of bill for frs. 12.50.
+By the time he had finished his supplementary portion the place was three-quarters empty and he was the only person left at his table. Banjo patted his belly and a contented, drowsy noise way down from it escaped from his mouth. He took the folded ten-franc note from his breast pocket, opened it out, and laid it on the table. The woman, instead of picking it up, presented a dirty scrap of bill for fs. 12.50.
 
 "Dawg bite me!" Banjo threw up his hands. He had been expecting change out of which he could get his *café-au-rhum*. How could an extra plate play him such a dirty trick? He turned out his pockets and said: "No more money, nix money, no plus billet."
 
-The woman thrust the bill under his nose, gesticulated like a true Provençale and cried with all the trumpets of her body: *"Payez! Payez! Il faut payer."* Banjo's tongue turned loose a rich assortment of Yankee swear words.... "God-damned frog robbers. I eat *prix fixe*. I pay mo'h'n enough. *Moi paye rien plus*. Hey! Ain't nobody in this tripe-stinking dump can help a man with this heah dawggone lingo?"
+The woman thrust the bill under his nose, gesticulated like a true Provençale and cried with all the trumpets of her body: *"Payez! Payez! Il faut payer."* Banjo's tongue turned loose a rich assortment of Yankee swear words.... "God-damned frog robbers. I eat *prix fixe*. I pay moh'n enough. *Moi paye rien plus*. Hey! Ain't nobody in this tripe-stinking dump can help a man with this heah dawggone lingo?"
 
 A black young man who had been sitting quietly in the back went over to Banjo and asked what he could help about.
 
@@ -754,15 +750,15 @@ A black young man who had been sitting quietly in the back went over to Banjo an
 
 "Well, you jest tell this jabberway lady for me to go right clear where she get off at and come back treating me square. I done eat *prix fixe* as I often does, and jest because I had a li'l moh place in mah stimach I could fill up and ask for an extry plate, she come asking for as much money as I could eat swell on in Paree itself."
 
-The intermediary turned to argue with the woman, She said Banjo had not asked for the *table d'hôte* meal. But it was pointed out to her that she had not served him *à la carte*. However, there was a slate over the decrepit desk scrawled with *à la carte* prices, and according to it, and by the most liberal calculation, she seemed to have made the mistake of overcharging Banjo. The woman had been hiding her discomfiture behind a barrage of noise and gesticulation, but suddenly she said, *"Voilà,"* and threw down a two-franc piece on the table.
+The intermediary turned to argue with the woman. She said Banjo had not asked for the *table d'hôte* meal. But it was pointed out to her that she had not served him *à la carte*. However, there was a slate over the decrepit desk scrawled with *à la carte* prices, and according to it, and by the most liberal calculation, she seemed to have made the mistake of overcharging Banjo. The woman had been hiding her discomfiture behind a barrage of noise and gesticulation, but suddenly she said, *"Voilà,"* and threw down a two-franc piece on the table.
 
 Banjo picked it up and said: "Dawgs mah tail! You done talk her into handing me back change? I be fiddled if you don't handle this lingo same as I does American."
 
-As they departed the woman vehemently bade them good-by, *à la Provençale*, with a swishing stream of saliva sent sharply after them, crying, *"Je suis français, moi."*
+As they departed the woman vehemently bade them good-by, *à la* Provençale, with a swishing stream of saliva sent sharply after them, crying, *"Je suis français, moi."*
 
 *Je suis français....* Ray (it was he who had intervened) smiled. No doubt the woman thought there could be no more stinging insult than making them sensible of being *étrangers*. Thought, too, perhaps, that that gave her a moral right to cheat them.
 
-"Le's blow this heah two francs to good friendship beginning," said Banjo. "My twinkling stars, but this Marseilles is a most wonderful place foh meeting-up."
+"Le's blow this heah two francs to good friendship beginning," said Banjo. "My twinkling stars, but this Marcelles is a most wonderful place foh meeting-up."
 
 Ray laughed. Banjo's rich Dixie accent went to his head like old wine and reminded him happily of Jake. He had seen Banjo before with Malty and company on the breakwater, but had not yet made contact with any of them.
 
@@ -776,7 +772,7 @@ It was strange to Ray himself that he should be so powerfully pulled toward Tols
 
 But it was not by Tolstoy's doctrines that he was touched. It was depressing to him that the energy of so many great intellects of the modern world had been, like Tolstoy's, vitiated in futile endeavor to make the mysticism of Jesus serve the spiritual needs of a world-conquering and leveling machine civilization.
 
-What lifted him up and carried him away, after Tolstoy's mighty art was his equally mighty life of restless searching within and without, and energetic living to find himself until the very end. Rimbaud moved him with the same sympathy, but Tolstoy's appeal was stronger, because he lived longer and was the greater creator.
+What lifted him up and carried him away, after Tolstoy's mighty art, was his equally mighty life of restless searching within and without, and energetic living to find himself until the very end. Rimbaud moved him with the same sympathy, but Tolstoy's appeal was stronger, because he lived longer and was the greater creator.
 
 Drifting by chance into the harbor of Marseilles, Ray had fallen for its strange enticement just as the beach boys had. He had struck the town in one of those violent periods of agitation when he had worked himself up to the pitch of feeling that if he could not give vent to his thoughts he would break up into a thousand articulate bits. And the Vieux Port had offered him a haven in its frowsy, thickly-peopled heart where he could exist *en pension* proletarian of a sort and try to create around him the necessary solitude to work with pencil and scraps of paper.
 
@@ -788,7 +784,7 @@ Ray loved the life of the docks more than the life of the sea. He had never lear
 
 The port was a fine big wide-open hole and the docks were wide open too. Ray loved the piquant variety of the things of the docks as much as he loved their colorful human interest. And the highest to him was the Negroes of the port. In no other port had he ever seen congregated such a picturesque variety of Negroes. Negroes speaking the civilized tongues, Negroes speaking all the African dialects, black Negroes, brown Negroes, yellow Negroes. It was as if every country of the world where Negroes lived had sent representatives drifting in to Marseilles. A great vagabond host of jungle-like Negroes trying to scrape a temporary existence from the macadamized surface of this great Provençal port.
 
-Here for Ray was the veritable romance of Europe. This Europe that he had felt through the splendid glamour of history. When at last he did touch it, its effect on him had been a negative reaction. He had to go to books and museums and sacredly-preserved sites to find the romance of it. Often in conversation he had politely pretended to a romance that he felt not. For it was America that was for him the living, hot-breathing land of romance. Its mighty business palaces, vast depots receiving and discharging hurrying hordes of humanity, immense cathedrals of pleasure, far-flung spans of steel roads and tumultuous traffic --- the terrible buffalo-tramping crush of life, the raucous vaudeville mob-shouting of a newly-arrived nation of white throats, the clamor and clash of races and the grim-grubbing position of his race among them --- all was a great fever in his brain, a rhythm of a pattern with the time-beat of his life, a burning, throbbing romance in his blood.
+Here for Ray was the veritable romance of Europe. This Europe that he had felt through the splendid glamour of history. When at last he did touch it, its effect on him had been a negative reaction. He had to go to books and museums and sacredly-preserved sites to find the romance of it. Often in conversation he had politely pretended to a romance that he felt not. For it was America that was for him the living, hot-breathing land of romance. Its mighty business palaces, vast *depots* receiving and discharging hurrying hordes of humanity, immense cathedrals of pleasure, far-flung spans of steel roads and tumultuous traffic---the terrible buffalo-tramping crush of life, the raucous vaudeville mob-shouting of a newly-arrived nation of white throats, the clamor and clash of races and the grim-grubbing position of his race among them---all was a great fever in his brain, a rhythm of a pattern with the time-beat of his life, a burning, throbbing romance in his blood.
 
 ::: small-break
 :::
@@ -828,9 +824,9 @@ Dengel's nose was bleeding badly.
 
 "Me! It wasn't no fault a mine. What was I to do, pardner?"
 
-"Jest keep you' mouth shut and do what you done did at the critical moment --- run! What else was there to do when the whole damn ditch a white mens is after one nigger?"
+"Jest keep you' mouth shut and do what you done did at the critical moment---run! What else was there to do when the whole damn ditch a white mens is after one nigger?"
 
-"If them Senegalese had done stand up to it ---" Bugsy began.
+"If them Senegalese had done stand up to it------" Bugsy began.
 
 "They tried to, but what could five men do against an army?"
 
@@ -850,11 +846,11 @@ Upon that a clamorous dispute broke out in Senegalese and French, interspersed w
 
 At this the Senegalese seaman bellowed another protest, punctuated with swearing *merde* on the Anglo-Saxons and all those who liked their civilization, and the proprietor invited him to leave his café if he could not be polite to *him*. The seaman told the proprietor that even though he had been to the United States and made money enough to return to Marseilles and buy a bar, he should not forget that he was only a common blackamoor of the Dakar streets, while he (the seaman) was a *fils des nobles,* belonging to an old aristocratic Senegambian family. The proprietor retorted that there was nothing left to the African nobility but "bull." Ask Europe about that, especially France, which was the biggest white hog in Africa.
 
-The Senegalese started again, as if he had been pinched behind, to the defense of the protectress of his country. But the proprietor brought down *La Race Negre* on him. This was a journal for the "Defense de la race Negre," published by a group of French West Africans in Paris. The journal was displayed conspicuously for sale in the café, although some colored visitors had told the proprietor they did not think it was good for his business to sell it there.
+The Senegalese started again, as if he had been pinched behind, to the defense of the protectress of his country. But the proprietor brought down *La Race Negre* on him. This was a journal for the "Defense de la race Negre" published by a group of French West Africans in Paris. The journal was displayed conspicuously for sale in the café, although some colored visitors had told the proprietor they did not think it was good for his business to sell it there.
 
 But the proprietor had a willful way. He was rather piqued that the café was not doing so well since the first opening days. Before he bought it the clients were all white, and now no whites went there except the broken-down girls of the Ditch. He remarked white people peeping in at the door and not entering when they saw the black boys. The handful of well-dressed Senegalese who went there said they were sure the whites did not enter not because of prejudice, but because the black boys lounging all over the café were dirty, ragged, and smelly. The proprietor stressed his feeling that it was all a matter of prejudice. White people, no matter of what nation, did not want to see colored people prosper.
 
-Also, the proprietor was intransigent about *La Race Negre* because he had been rebuked for selling it by a flabby bulk of a man who had once been an official out in one of the colonies, and who now had something to do with the welfare of the *indigenes* in Marseilles. The white gentleman had told the proprietor that the Negroes who published *La Race Negre* were working against France and such a journal should be suppressed and its editors trapped and thrown into jail as criminals. The proprietor of the bar replied that he was not in West Africa, where he had heard the local authorities had  forbidden the circulation of the *Negro World*, but in Marseilles, where he hoped to remain master in his own café. As the proprietor said that the gentleman from the colonies left the café brusquely and unceremoniously without saying good-by. The patron exploded: "He thought he was in Africa. He wanted to know everything about me. Wanted to see my papers. Like a policeman. If it wasn't on account of my business I would have shown him my black block. Even wanted to know how I made my money in America. I told him I would never have made it in France.
+Also, the proprietor was intransigant about *La Race Negre* because he had been rebuked for selling it by a flabby bulk of a man who had once been an official out in one of the colonies, and who now had something to do with the welfare of the *indigenes* in Marseilles. The white gentleman had told the proprietor that the Negroes who published *La Race Negre* were working against France and such a journal should be suppressed and its editors trapped and thrown into jail as criminals. The proprietor of the bar replied that he was not in West Africa, where he had heard the local authorities had forbidden the circulation of the *Negro World*, but in Marseilles, where he hoped to remain master in his own café. As the proprietor said that, the gentleman from the colonies left the café brusquely and unceremoniously without saying good-by. The patron exploded: "He thought he was in Africa. He wanted to know everything about me. Wanted to see my papers. Like a policeman. If it wasn't on account of my business I would have shown him my black block. Even wanted to know how I made my money in America. I told him I would never have made it in France.
 
 "That was like a cracker now," he continued. "I never had a white man nosing into my business like that in America. But these French people are just like detectives. They want to know everything about you, especially if you're a black. I'm going to let them see I'm not a fool."
 
@@ -872,7 +868,7 @@ He read a list of items:
 <li>Of flagellation.</li>
 <li>Of youths castrated for theft.</li>
 <li>Of native chiefs punished by mutilation.</li>
-<li>Of the scourge of depopulation ...</li>
+<li>Of the scourge of depopulation....</li>
 </ul>
 
 "That's how the Europeans treat Negroes in the colonies," said the barkeeper. The protesting seaman appeared crushed under the printed accounts. The barkeeper launched a discourse about Africa for the Africans and the rights of Negroes, from which he suddenly shot off into a panegyric of American culture. He had returned from America inspired by two strangely juxtaposed ideals: the Marcus Garvey Back-to-Africa movement and the grandeur of American progress. He finished up in English, turning toward the English-speaking boys:
@@ -881,7 +877,7 @@ He read a list of items:
 
 "Ain't no such thing!" exclaimed Banjo. "Marcus Garvey was one nigger who had a chance to make his and hulp other folks make, and he took it and landed himself in prison. That theah Garvey had a white man's chance and he done nigger it away. The white man gived him plenty a rope to live, and all he done do with it was to make a noose to hang himse'f. When a ofay give another ofay the run of a place he sure means him to make good like a Governor or a President, and when a darky gets a chance------I tell you, boss, Garvey wasn't worth no more than the good boot in his bahind that he done got."
 
-"Garvey was good for all Negroes," the barkeeper turned upon Banjo,---"Negroes in America and in Europe and in Africa. You don't know what you're talking about. Why, the French and the British were keeping the *Negro World*, Garvey's newspaper, out of Africa. It was because Garvey was getting too big that they got him."
+"Garvey was good for all Negroes," the barkeeper turned upon Banjo,---“Negroes in America and in Europe and in Africa. You don't know what you're talking about. Why, the French and the British were keeping the *Negro World*, Garvey's newspaper, out of Africa. It was because Garvey was getting too big that they got him."
 
 "There was nothing big left to him, if you ask me," said Banjo. "I guess he thought like you, that he was Moses or Napoleon or Frederick Douglass, but he was nothing but a fool, big-mouf nigger."
 
@@ -901,7 +897,7 @@ Banjo made a kissing noise with his lips and looked cross-eyed at the barkeeper.
 
 "Monkey you' grandmother's blue yaller outa the red a you' charcoal-black split coon of a baboon moon!" cried Bugsy, shaking off his rag of a coat. "I'll fight any nigger foh monkeying me."
 
-<p>"'Scuse me, buddy, I thought you said you was American. I didn't know you come from them Wesht Indies country. Put you' coat on. You and me and Ginger and Malty am just like we come from the same home town. We ain't nevah agwine to fight against one another."</p>
+"’Scuse me, buddy, I thought you said you was American. I didn't know you come from them Wesht Indies country. Put you' coat on. You and me and Ginger and Malty am just like we come from the same home town. We ain't nevah agwine to fight against one another."
 
 "But you' friend there, he's West Indian, too." The little wiry belligerent Bugsy was cooling down as quickly as he had warmed up.
 
@@ -971,7 +967,9 @@ Latnah rolled up the newspapers in a bundle and put them in a corner. They smoke
 
 "I got something for you," Latnah said to Banjo. "Bet you no guess."
 
-"American cigarettes---or English?" asked Banjo. "No."
+"American cigarettes---or English?" asked Banjo.
+
+"No."
 
 "Oh, I can't guess. What is it?"
 
@@ -1029,7 +1027,7 @@ Banjo, passing through with Ray, saw him and remarked, "He's a back-home, sure t
 
 The flute-boy told his story. He had fine white teeth and red gums, and contentedly displaying them, he told his story of the "broad" and the Ditch, told it heartily as many other colored boys before him had done.
 
-He began with how he had quit the "broad" after disputing with an officer. The "broad" was something like the one that brought Banjo to Marseilles. One of those rare slow-cruising American tramps that sometimes look in on Marseilles. The galley crew was Negro, with the flute-boy the only "blond" among them. Another of the crew was a West African déportée named Taloufa, who, slated to be paid off at a European port, had chosen Marseilles as the least troublesome.
+He began with how he had quit the "broad" after disputing with an officer. The "broad" was something like the one that brought Banjo to Marseilles. One of those rare slow-cruising American tramps that sometimes look in on Marseilles. The galley crew was Negro, with the flute-boy the only "blond" among them. Another of the crew was a West African *deportée* named Taloufa, who, slated to be paid off at a European port, had chosen Marseilles as the least troublesome.
 
 The flute-boy and Taloufa were great chums. They were the most interesting persons of the ship. Taloufa came from a colony of British West Africa, had attended a mission school there, and was intelligent. The flute-boy came from the Cotton Belt country, but his people had moved to New Jersey when he was a kid. He went to school in New Jersey and had finished with a high-school diploma. It was his first trip away from the States. Before he had sailed only coastwise, between New York and New England and New York and the South.
 
@@ -1067,7 +1065,7 @@ The flute-boy was overwhelmed with a peacock feeling. They were just a step from
 
 *"Ici on nique-nique beaucoup,"* said the fishy white with a nasty smirk, bringing palm and fist together in a disgusting manner to emphasize his words. And he showed his find into Boody Lane.
 
-It was a few yards of alleyway with a couple of drinking-dens, a butcher shop, and hole-in-the-wall rooms where the used-up carnivora of the city find their final shelter. Dismal, humid rooming-houses inhabited by youthful scavengers of proletarian life---Provençales, Greeks, Arabs, Italians, Maltese, Spaniards, and Corsicans.
+It was a few yards of alleyway with a couple of drinking-dens, a butcher shop, and hole-in-the-wall rooms where the used-up carnivora of the city find their final shelter. Dismal, humid rooming-houses inhabitated by youthful scavengers of proletarian life---Provençales, Greeks, Arabs, Italians, Maltese, Spaniards, and Corsicans.
 
 A slimy garbage-strewn little space of hopeless hags, hussies, touts, and cats and dogs forever chasing one another about in nasty imitation of the residents. The hub of low-down proletarian love, stinking, hard, cruel. A ditch abandoned by the city to pernicious manure, harmless-appearing on the surface. Yet ignorant seamen tumbling into it had been relieved of hundreds and thousands of francs, and many of the stupid, cold-blooded murders of the quarter might be traced there. The little trick of hat-snatching was practiced there and the uninitiate, fancying a bawdy joke, might follow that gesture to the loss of his money or his life.
 
@@ -1143,7 +1141,7 @@ Goosey said that his friend Taloufa had a fine guitar.
 
 "No. Banjo is bondage. It's the instrument of slavery. Banjo is Dixie. The Dixie of the land of cotton and massa and missus and black mammy. We colored folks have got to get away from all that in these enlightened progressive days. Let us play piano and violin, harp and flute. Let the white folks play the banjo if they want to keep on remembering all the Black Joes singing and the hell they made them live in."
 
-"That ain't got nothing to do with me, nigger," replied Banjo. "I play that theah instrument becaz I likes it. I don't play no Black Joe hymns. I play lively tunes. All that you talking about slavery and bondage ain't got nothing to do with our starting up a li'l' orchestra."
+"That ain't got nothing to do with me, nigger," replied Banjo. "I play that theah instrument becaz I likes it. I don't play no Black Joe hymns. I play lively tunes. All that you talking about slavery and bondage ain't got nothing to do with our starting up a li'l' orchestry."
 
 "It sure has, though, if you want me and my friend Taloufa in with you. We aren't going to do any of that black-face coon stuff."
 
@@ -1169,7 +1167,7 @@ They all laughed heartily.
 
 "Chuts! All that race talking," continued Bugsy, "is jest a mess a nothing. That saloon-keeper is race talking all the time, and he is robbing his countrymen them, too, giving them more rotten stuff to drink than the white man. He's wearing gold spectacles with a gold chain, and looking so like he can't see natural; but mark me, when the white man done get through with him, he'll sure enough find his own eyesight and be walking around here like any other nigger."
 
-More laughter, and Banjo asked: "Where do we go from here? The Ditch is getting ready to eat, and I feel like heavy loading. Whose the money guy tonight?"
+More laughter, and Banjo asked: "Where do we go from here? The Ditch is getting ready to eat, and I feel like heavy loading. Who's the money guy tonight?"
 
 "I got a little money today," Ray said. "You can all come up to my dump."
 
@@ -1242,9 +1240,7 @@ Taloufa had taught them a rollicking West African song, whose music was altogeth
 <p class="indent">Oh, stay, Carolina, stay!</p>
 :::
 
-That was the refrain, and all the verses were a repetition, with very slight variations, of the first verse.
-
-Taloufa had a voluptuous voice, richly colored like the sound of water lapping against a bank. And he chanted as he strummed the guitar:
+That was the refrain, and all the verses were a repetition, with very slight variations, of the first verse. Taloufa had a voluptuous voice, richly colored like the sound of water lapping against a bank. And he chanted as he strummed the guitar:
 
 ::: poem
 <p class="indent">Stay, Carolina, stay....</p>
@@ -1269,7 +1265,7 @@ I took her on a swim and she swim more than me,
 
 <p class="indent">Stay, Carolina, stay,</p>
 <p class="indent">Stay, Carolina, stay....</p>
-::::
+:::
 
 "Don't blow on the flute so hard; you kinder kill the sound a the banjo," said Banjo to Goosey.
 
@@ -1281,7 +1277,7 @@ I took her on a swim and she swim more than me,
 
 So Goosey played the solo. And when Banjo, Taloufa, and Malty took up the refrain, Bugsy, stepping with Dengel, led the boys dancing. Bugsy was wiry and long-handed. Dengel, wiry, long-handed, and long-legged. And they made a striking pair as abruptly Dengel turned his back on Bugsy and started round the room in a bird-hopping step, nodding his head and working his hands held against his sides, fists doubled, as if he were holding a guard. Bugsy and all the boys imitated him, forming a unique ring, doing the same simple thing, startlingly fresh in that atmosphere, with clacking of heels on the floor.
 
-It was, perhaps, the nearest that Banjo, quite unconscious of it, ever came to an aesthetic realization of his orchestra. If it had been possible to transfer him and his playing pals and dancing boys just as they were to some Metropolitan stage, he might have made a bigger thing than any of his dreams.
+It was, perhaps, the nearest that Banjo, quite unconscious of it, ever came to an æsthetic realization of his orchestra. If it had been possible to transfer him and his playing pals and dancing boys just as they were to some Metropolitan stage, he might have made a bigger thing than any of his dreams.
 
 ::: poem
 <p>I took her on a ride and she rode more than me,</p>
@@ -1344,7 +1340,7 @@ The swarthy sailor who had gone out returned with his girl and bought her a liqu
 "They have killed my comrade! They have killed my comrade!" he cried. Two bicycle policemen came sprinting from the waterfront. From out of the sinister houses and bistros the same curious crowd was gathering again, but there was not a witness who had seen the murderer nor could tell whence the shots came. The four sailors stood over their prostrate comrade, the swarthy one who had bought the girl the *cointreau*. The bullets, really intended for the round one, had clean finished him.
 
 
-## IX. Taloufa's Shirt-Tail
+## IX. Taloufa's Shirt-tail
 
 Taloufa came from the Nigerian bush. He had attended a mission school where he learned reading, arithmetic, and writing. He was taken to Lagos by a minor British official. And when the Englishman was returning to England he took Taloufa along as a "boy." Taloufa was thirteen years old at that time. For nearly three years he served his master in a Midland town. Then he got tired of it, full fed up of seeing white faces only. He ran away to Cardiff, where he found more contentment among the hundreds of colored seamen who live in that port. And young, fresh, and naïve, he became a great favorite among the port girls. He shipped to sea as a "boy," making Cardiff his home. He was there during the riots of 1919 between colored and whites, and he got a brick wound in the head.
 
@@ -1362,7 +1358,7 @@ However, Taloufa had no immediate intention of returning to West Africa. It was 
 
 He had at once fallen in with the idea of Banjo's orchestra. Unlike Goosey, he was not squeamish about the choice of music. He loved all music with a lilt, and especially music that was heady with sensuousness. Banjo found it easy to work along with him. If Taloufa had a little word to say about Back-to-Africa, Banjo would listen deferentially, and for his answer refer him to Ray.
 
-"I ain't educated, buddy. Ask mah pardner, Ray."
+"I ain't edjucated, buddy. Ask mah pardner, Ray."
 
 The day following their big musical night, Banjo took Taloufa down to look the breakwater over. Returning from Joliette to the Vieux Port in the afternoon, they stopped in a bistro of the Place de Lenche for a cool guzzle of wine. The Place de Lenche is midway between Joliette and the Bum Square. The Quartier Réservé slopes up a somber crisscross of alleys to its edge, where it ends.
 
@@ -1378,7 +1374,7 @@ Not a muscle of the Chinese youth's face twitched as the girl went slowly, reluc
 
 A policeman then coming down from the Place de Lenche, bicycle in hand, rushed over, and apprehended the Chinese. Immediately the girl picked herself up and grabbed the arm of the youth, crying to the policeman: "Leave him alone! Leave him alone!" The policeman left them a little shamefacedly as the gang of spectators that had quickly gathered laughed derisively.
 
-<span xml:lang="fr" class="foreign">"Sale vache au roulette,"</span> said the Chinese boy, and putting the girl before him he said, "Go on," and began kicking her all the way down into the Ditch. And subdued, without a whine, she went. A little knot of pasty-faced kids frisked about and, laughing, cried: <span xml:lang="fr">"Chinois! Chinois!"</span>
+<span xml:lang="fr" class="foreign">"Sale vache au roulette,"</span> said the Chinese boy, and putting the girl before him he said, "Go on," and began kicking her all the way down into the Ditch. And subdued, without a whine, she went. A little knot of pasty-faced kids frisked about and, laughing, cried: *"Chinois! Chinois!"*
 
 "She honors and obeys her boss all right," Taloufa remarked, dryly.
 
@@ -1388,13 +1384,13 @@ Taloufa went to the Antilles Restaurant for dinner. Banjo had taken a dislike fo
 
 Taloufa had not gone Back-to-Africa in ideas only, but also in principle ... and nature. He put up at the Antilles because it was a hotel primarily for Negroes (although it did not at all exclude the little pinks of the Ditch who went there for chocolate trade and brought in business), owned by a Negro couple.
 
-The Antilles Restaurant was right off the Bum Square. It was situated in one of the narrowest, dampest, and most rubbishy of the alleys, but as you entered it you were stirred by the warm cheerfulness of the little oblong place. With its high narrow benches and painted walls it had something of the aspect of a Greenwich Village den. And, if you knew anything of the cooking of the West Indies with its rice-and-Congo-peas dishes, fish fried in cocoanut oil and annatto-colored sauces, you would be charmed by the pepper-pot flavor of the place.
+The Antilles Restaurant was right off the Bum Square. It was situated in one of the narrowest, dampest, and most rubbishy of the alleys, but as you entered it you were stirred by the warm cheerfulness of the little oblong place. With its high narrow benches and painted walls it had something of the aspect of a Greenwich Village den. And, if you knew anything of the cooking of the West Indies with its rice-and-Congo-peas dishes, fish fried in cocoanut oil and annatto-colored sauces, you would be charmed by the pepper-pot flavor of the place....
 
 The customers were colored seamen, soldiers from Martinique and Guadeloupe, a few from Madagascar, and three brown girls. During the dinner a brown, jolly-faced soldier played an accordion while a Martinique guide and sweetman, who was sweet in the Ditch for every purchasable thing, was shaking a steel pipe, about the size of a rolling-pin, containing something like beans or sand grains. The curious thing went beautifully with the accordion.
 
-They played the "beguine," which was just a Martinique variant of the "jelly-roll" or the Jamaican "burru" or the Senegalese "bombé." The tall, big-boned *patrone* started the dancing. She radiated energy like a boiler giving off steam. She danced with a whopping sergeant, talking all the time the Martinique dialect in a deep voice of the color and flavor of unrefined cane sugar. She was easily the central figure, making the girls look like dancing attendants. It was an eye-filling ensemble of delicious jazzing, and the rhythm of it went tickling through the warm blood of Taloufa, who was still smacking his lips over his sausage-and-rice, tempered with a bottle of old Bordeaux.
+They played the "beguin," which was just a Martinique variant of the "jelly-roll" or the Jamaican "burru" or the Senegalese "bombé." The tall, big-boned *patrone* started the dancing. She radiated energy like a boiler giving off steam. She danced with a whopping sergeant, talking all the time the Martinique dialect in a deep voice of the color and flavor of unrefined cane sugar. She was easily the central figure, making the girls look like dancing attendants. It was an eye-filling ensemble of delicious jazzing, and the rhythm of it went tickling through the warm blood of Taloufa, who was still smacking his lips over his sausage-and-rice, tempered with a bottle of old Bordeaux.
 
-"Beguine," "jelly-roll," "burru," "bombé," no matter what the name may be, Negroes are never so beautiful and magical as when they do that gorgeous sublimation of the primitive African sex feeling. In its thousand varied patterns, depending so much on individual rhythm, so little on formal movement, this dance is the key to the African rhythm of life....
+"Beguin," "jelly-roll," "burru," "bombé," no matter what the name may be, Negroes are never so beautiful and magical as when they do that gorgeous sublimation of the primitive African sex feeling. In its thousand varied patterns, depending so much on individual rhythm, so little on formal movement, this dance is the key to the African rhythm of life....
 
 In company with a pretty Provençale, the Arab-black girl came in. Her hair stood up stiff, thick and exciting. Her mouth was like a full-blown bluebell with a bee on its rim, and her eyes were everywhere at once, roving round as only Arab eyes can. She had disappeared since the night of her glorious performance at the "Shake-That-Thing" festival and was just this day returned to Marseilles again.
 
@@ -1408,11 +1404,11 @@ Not understanding, but guessing that Banjo wanted to get Taloufa away, the girl 
 
 "You gotta carry on without me tonight," Taloufa said in a thick, ripe-brown voice, slowly, pointlessly fingering his guitar.
 
-"Get outa that," said Banjo. "You ain'ta gwine to drop a fellah flat like that. Come and give us a hand. You got all the balance a the night foh sweet flopping. Kay's got two ofays with him and I wanta turn loose some'n' splendacious foh them. Them's English and might hulp us some. A fellah nevah know his luck. Theyse done some moh running around the wul' jest lak you and me and Malty, and they knows every knowingest place in this white man's Europe."
+"Get outa that," said Banjo. "You ain'ta gwine to drop a fellah flat like that. Come and give us a hand. You got all the balance a the night foh sweet flopping. Ray's got two ofays with him and I wanta turn loose some'n' splendacious foh them. Them's English and might hulp us some. A fellah nevah know his luck. Theyse done some moh running around the wul' jest lak you and me and Malty, and they knows every knowingest place in this white man's Europe."
 
 "But I've got this sweet business with me," objected Taloufa.
 
-"Man, tell her you'll see it later. I'll fix it up with her. This is Marcellus. Everything wait on you down to Time himse'f when youse gotta roll on you."
+"Man, tell her you'll see it later. I'll fix it up with her. This is Marcelles. Everything wait on you down to Time himse'f when youse gotta roll on you."
 
 It was not so easy to get Taloufa away from the girl, but Banjo managed it, making eloquent promises of returning him to the Antilles.
 
@@ -1438,7 +1434,7 @@ The old bistro shook with everybody's laughter.
 
 "Which one a them was it?" demanded Malty.
 
-"That saucy-lipped, shakem-shimmying sweet mam-ma."
+"That saucy-lipped, shakem-shimmying sweet mamma."
 
 "The dawggonest, hardest, and dearest piece a brownness in this bum hussy," said Bugsy.
 
@@ -1512,9 +1508,9 @@ He had some money and they went into a little open-all-night café. Malty strumm
 ::: poem
 <p>I love her oh, oh, oh....</p>
 <p>I love her so, so, so....</p>
-<p>I love the little-brown soul of her,  </p>
-<p>I love the classy-town stroll of her.  </p>
-<p>And every move she makes is like a picture to me,  </p>
+<p>I love the little-brown soul of her, </p>
+<p>I love the classy-town stroll of her. </p>
+<p>And every move she makes is like a picture to me, </p>
 <p>I love her to mah haht and I love her on mah knee.</p>
 
 :::
@@ -1577,7 +1573,7 @@ He went off with Taloufa and the policeman. He knew the house where the Algerian
 
 When they returned empty-handed to Ginger and Malty on the quay, Ginger sat right down on the pavement and gurgled.
 
-"I knowed you wouldn't find a dimmitty dime," he droned. "When one a them gals make a getaway she pass that dough tutswit to her p-i, and he transfer it to a safe spot."
+"I knowed you wouldn't find a dimmity dime," he droned. "When one a them gals make a getaway she pass that dough tutswit to her p-i, and he transfer it to a safe spot."
 
 "I'm going back to the hotel," said Taloufa. "I am tired."
 
@@ -1644,7 +1640,7 @@ United Snakes. The simile struck Ray's imagination, giving him a terrible vision
 
 Ray kicked his shins and whispered: "Watch out the *patron* doesn't hear you. It'll start a roughhouse and spoil everything and you know he hasn't much time for you."
 
-Banjo growled a low-down defiance. "Well, I don't care a raw damn who don't want to tell anything, pardner. I gotta personal piece to tell without any trimmings at all and I don't care ef you publish it in the Book of Life itself and hand it to Big Massa as a prayer."
+Banjo growled a low-down defiance. "Well, I don't care a raw damn who don't want to tell anything, pardner. I gotta personal piece to tell without any trimmings atall and I don't care ef you publish it in the Book of Life itself and hand it to Big Massa as a prayer."
 
 "You ain't got any shame, not to mention race pride, for you don't understand that," said Goosey.
 
@@ -1670,7 +1666,7 @@ A smiling scepticism greeting him blandly from all faces, he glanced round humor
 
 ::: poem
 <p>Aunty I didn't do it,</p>
-<p>Aunty I didn't do it,  </p>
+<p>Aunty I didn't do it, </p>
 <p>Aunty I didn't do it oh....</p>
 <p class="indent">Water, stay, oh!</p>
 :::
@@ -1751,7 +1747,7 @@ The sergeant said:
 
 "Monkey ran nimbly up the tree and, leaping from branch to branch and looking round him, he declared he could not find any hole. Impatiently leopard climbed the tree and pointed to the hole. 'It is there!'
 
-"Monkey turned backside way and curled up his tail against the hole. 'I don't see it.'
+"Monkey turned backsideway and curled up his tail against the hole. 'I don't see it.'
 
 "Leopard leaped over by monkey, shoved him aside, and pointing in the hole said, 'There it is!'
 
@@ -1786,7 +1782,9 @@ The sergeant said:
 ::: small-break
 :::
 
-"Now lemme tell you-all one story," said Bugsy. "One time down home in Alabam' there was a white
+"Now lemme tell you-all one story," said Bugsy.
+
+"One time down home in Alabam' there was a white
 man's nigger whose name was Sam. He was a house darky and he was right there on the right side a the boss and the missus. But Sam wasn't noneatall satisfied to be the bestest darky foh the boss folks. He aimed to be the biggest darky ovah all the rest a darkies. So Sam started in to profitsy and done claimed he could throw the fust light on anything that was going to happen.
 
 "Sam had some sort of a way-back befoh-slavery connection with thunder and lightning and he could predick when it was gwine to rain. But all the same he couldn't put himself ovah the field niggers, ’causen there was a confidential fellah among them who was doing a wonderful business in hoodoo stuff. That other conjure man had Sam going something crazy.
@@ -1803,7 +1801,7 @@ man's nigger whose name was Sam. He was a house darky and he was right there on 
 
 "'But you gotta,' the boss said. 'I done put a bet on you and I know you can tell anything.'
 
-Sam shook his head and, looking at the pot, said, 'This coon is caught today.'
+"Sam shook his head and, looking at the pot, said, 'This coon is caught today.'
 
 "'Hurrah!' the boss cried. 'I knowed mah nigger could tell anything.' And he let the coon out from under the pot.
 
@@ -1841,9 +1839,9 @@ Banjo continued: "That young cracker was jest lousy with money. When he started 
 
 "Looks like---the Prince of Wales---why, he's A number one---a sweet potato in the skin."
 
-"I've traveled as much as you, Banjo, but you done seen a tall lot a high life that I only know in pictures," said Malty in a tone of admiration.
+"Ise traveled as much as you, Banjo, but you done seen a tall lot a high life that I only know in pictures," said Malty in a tone of admiration.
 
-Banjo carried on: "We had six mens all dressed up in mourning like white gen'men going to a ball to wait on us. Man! I ain't nevah seen no feed spread like that ’cep'n' when I was working on a millionare yacht. And after we ate we jumped into an atmobeel for Montmartre. And we sure did do Montmartre some:---Paradese, Tabarin, Cha'noir, Mohlang Rouge. And in every one a them there was darkies with ofays. But that cracker was game. In every bar we went in he treated every darky that would have a drink on him.
+Banjo carried on: "We had six mens all dressed up in mourning like white gen'men going to a ball to wait on us. Man! I ain't nevah seen no feed spread like that ’cep'n' when I was working on a millionare yacht. And after we ate we jumped into an atmobile for Montmartre. And we sure did do Montmartre some:---Paradese, Tabarin, Cha'noir, Mohlang Rouge. And in every one a them there was darkies with ofays. But that cracker was game. In every bar we went in he treated every darky that would have a drink on him.
 
 "We finished up the night in one a the swellest pulluluxe joints in Paree. Man! I had everything befoh and ovah me. It was just like it had been in all them other places. They was all foh me. And that young cracker wouldn't miss a thing------"
 
@@ -1863,11 +1861,11 @@ Banjo went on: "He was one thoroughmost-going baby, and jest so nice and nachera
 
 "No, it isn't. We got to drop those slavery names among ourselves, too."
 
-Banjo began whistling "Shake That Thing." Abruptly he stopped and turned to Ray. "What do you say about my story for a big write-up, pardner?"
+Banjo began whistling "Shake That Thing." Abruptly he stopped and turned to Ray. "What do you say about *my* story for a big write-up, pardner?"
 
 "First-rate."
 
-"All right, then. Go to it and use all you want."
+"All right, then. Go to it and usem all you want."
 
 "I've got a personal-experience one, too," said Ray, "not nearly as rich as yours, but I'll tell it if you fellows want to hear." They did.
 
@@ -1901,11 +1899,11 @@ While Ray was talking, two white beach fellows entered the café.
 
 "Then where was you all this time? In jail?" Ginger asked.
 
-"You guessed it first shot," said the white, "only it wasn't in this damned frog hole. Was over there," he jerked his thumb toward the boy, "in Africa---Algeria."
+"You guessed it first shot," said the white, "only it wasn't in this damned frog hole. Was over there," he jerked his thumb toward the bay, "in Africa---Algeria."
 
-"In the A-rabs country?" said Ginger. "How did you likeem?"
+"In the A-rabs country?" said Ginger. "How did you likem?"
 
-"Not me," the Irish fellow brought his palms up as a sign of disapproval. "Them babies over there ain't no-ways like you-all. Be Christ, they ain't got no religion and won't ever have any, it seems to me, so long as they believe that Mohammed is the law and that Jesus ain't born yet, and that some day he's going to be born, if ever he is, of a white man. Oh, Lord! if I didn't have a hell of a time in that country. I stowed away over there, thinking I'd meet up with fellows like you-all, and I found there nothing but red ones that wasn't human at all. And then I landed in prison and the white ones was worse. They wouldn't even give me water to drink. I was burning up all inside and I felt like I'd catch fire and blaze, for I'd been drinking hard. For two days I never had a drop of water. I cried and begged to see the chief warden, and when he did come at last and I begged him for water, he spit in my face."
+"Not me," the Irish fellow brought his palms up as a sign of disapproval. "Them babies over there ain't noways like you-all. Be Christ, they ain't got no religion and won't ever have any, it seems to me, so long as they believe that Mohammed is the law and that Jesus ain't born yet, and that some day he's going to be born, if ever he is, of a white man. Oh, Lord! if I didn't have a hell of a time in that country. I stowed away over there, thinking I'd meet up with fellows like you-all, and I found there nothing but red ones that wasn't human at all. And then I landed in prison and the white ones was worse. They wouldn't even give me water to drink. I was burning up all inside and I felt like I'd catch fire and blaze, for I'd been drinking hard. For two days I never had a drop of water. I cried and begged to see the chief warden, and when he did come at last and I begged him for water, he spit in my face."
 
 "Good God!" exclaimed Ray.
 
@@ -1935,7 +1933,7 @@ Brazenly the gigolos made their signs for the delectation of the tourists. Such 
 
 Two gentlemen in golf clothes, very English-looking and smoking cigarettes, were spending a long time before a shop window, apparently absorbed in a plaster-of-Paris advertisement of a little dog with its nozzle to a funnel. It was a reproduction of the popular American painting that assails the eye in all the shopping centers of the world; under it was the legend: *La voix de son Maître*. The gentlemen were intent on it. A short distance from them were two sailors with large crimson pommels on their jauntily fixed caps, extra-fine blue capes, and their hands thrust deep in their pockets. Glancing furtively at the gentlemen, who were tongue-licking their lips in a curious, gentlemanly way, one of the sailors approached with a convenient cigarette butt. As they were exchanging lights, two passing cocottes bounced purposely into them and kept going, hip-shimmying and smirking, looking behind.... Nothing doing.
 
-A small party of English shouldered Ray against the corner, talking animatedly in that overdone accent they call the Oxford. Ray remarked again, as he often had before, how the pronunciation of some of the words, like "there" "here" and "where," was similar to that of the Southern Negro.
+A small party of English shouldered Ray against the corner, talking animatedly in that overdone accent they call the Oxford. Ray remarked again, as he often had before, how the pronunciation of some of the words, like "there," "here" and "where," was similar to that of the Southern Negro.
 
 Two policemen were standing near and as the party passed one of them spat and said, "Les sale Anglais." Ray started and, looking from the policeman who had spewed out his salival declaration of contempt to the English group crossing the street, he grinned. Just the evening before (he had read in the morning newspaper) an Englishwoman and her escort were nearly lynched by a theater crowd. Police intervened to save them. The woman had tried to push her way too hastily through the crowd *while talking English*. Commenting on it, the local paper had said such incidents would not happen if the post-war policy of the Anglo-Saxons were not to treat France as if she were a colony.
 
@@ -2062,13 +2060,13 @@ The woman made the change right, saying that she had been mistaken, and the boys
 
 "You English certainly love to play with that word 'principle,'" said Ray.
 
-The white [man] laughed slightly, reddening around the ears. "These people make you pay à l'Anglaise every time they hear you talk English," he said. "I don't like to be always paying for that. It's irritating. And I irritate them, too, in revenge, letting them know they are cheating. Maybe one cause of it is that these little businesses are always changing hands. About a year ago I was in a little bar behind the Bourse. Six months later I saw the proprietor at Toulon, where he had bought another bar, and the other day I saw him at Nice, where he had just taken over a third after selling out at Toulon. I prefer going to an honest bourgeois brasserie. And even then you've got to look out for the waiters if they think you're a greenhorn. Just yesterday one of them brought my friend change for a fifty after he had given him a hundred-franc note. My friend doesn't speak French, and when I called the bluff he had it all ready for me right on the tip of his tongue like that bistro woman: 'Pardon. I've made a mistake!'"
+The white laughed slightly, reddening around the ears. "These people make you pay *à l'Anglaise* every time they hear you talk English," he said. "I don't like to be always paying for that. It's irritating. And I irritate them, too, in revenge, letting them know they are cheating. Maybe one cause of it is that these little businesses are always changing hands. About a year ago I was in a little bar behind the Bourse. Six months later I saw the proprietor at Toulon, where he had bought another bar, and the other day I saw him at Nice, where he had just taken over a third after selling out at Toulon. I prefer going to an honest bourgeois brasserie. And even then you've got to look out for the waiters if they think you're a greenhorn. Just yesterday one of them brought my friend change for a fifty after he had given him a hundred-franc note. My friend doesn't speak French, and when I called the bluff he had it all ready for me right on the tip of his tongue like that bistro woman: 'Pardon. I've made a mistake!'"
 
 Curiously, the song kept singing in Ray's head:
 
 ::: poem
 <p>Everybody's doing it,</p>
-<p>Everybody's doing it ...</p>
+<p>Everybody's doing it....</p>
 :::
 
 "I get along with the little bistros, all right," said Ray. "They take me for Senegalese and treat me right. But whenever I'm with fellows speaking English they've got to pay for it just like you. I never make any trouble when the others pay, especially American fellows. They don't know, the price is ridiculously cheap to *them*, coming from a dry country. But when *I've* got to pay for it, I kick like hell. I'll be damned if I'm going to be a sucker for these hoggish *petits commerçants*. I know it's the dollar complex these people have that makes them like that, but I'm no dollar baby. I don't ever see enough francs, much less dollars. And they can get bloody insulting sometimes when you call their hand. For instance, I found out the woman who did my laundry was overcharging Banjo and the boys whenever they could afford to have their clothes done. The next time they were getting their laundry I went with them to straighten it out, and she got mad and shouted, 'Dollah, dollah,' and refused to do any more for us. What the hell do we boys know about dollars?"
@@ -2107,7 +2105,7 @@ They had reached Joliette, where the Britisher said he must turn back.
 
 "Oh no! They're bums just like us---he and his friend. You know I don't pal around with rough-trade business, though I appreciate them."
 
-"Youse one nuts of a black beggar, pardner. But wha'd'y'u mean bums like we is? You ain't telling me they ain't sitting on an independent bank roll?"
+"Youse one nuts of a black beggar, pardner. But wha'd'y'u mean bums like we is? You ain't telling me they ain't sitting on a independent bank roll?"
 
 "No, they ain't. They're dickey bums, just panhandling through life like us, without any ambition for a steady job. But they only bum the swells. The one that just left us pulls the gentleman stuff, and his partner hands them the raw colonial brass. It's the gentleman stuff that does the best business, however."
 
@@ -2237,7 +2235,7 @@ A moment's hesitation, too slight for her to remark, and he said, "Norfolk, miss
 
 "Norfolk! Why, I'm from Richmond and I know Norfolk very well. What part do you come from? I have relatives there. Do you know the Smith family?"
 
-"Sure, miss. I useta work as a chauffeur foh one  them. That they one was ... he was ... I think he was...."
+"Sure, miss. I useta work as a chauffeur foh one a them. That they one was ... he was ... I think he was...."
 
 "Was it Mr. Charlie?"
 
@@ -2262,7 +2260,7 @@ Banjo pulled his hat off and made a fine darky acknowledgment. The fight was fin
 ::: small-break
 :::
 
-On the l'Estaque road Banjo caught a tramcar going to Joliette. He boarded it and, arriving in the square he bought copies of the Paris editions of the *New York Herald* and the *Chicago Tribune*. He got another tramcar going back toward the pier, and thus eliminated taxicab fare. Five dollars at forty francs apiece to be divided up among us, he mused. That'll give twenty-five francs apiece to mah buddies and fifty for this good-luck darky that done pulled the trick off.
+On the l'Estaque road Banjo caught a tramcar going to Joliette. He boarded it and, arriving in the square, he bought copies of the Paris editions of the *New York Herald* and the *Chicago Tribune*. He got another tramcar going back toward the pier, and thus eliminated taxicab fare. Five dollars at forty francs apiece to be divided up among us, he mused. That'll give twenty-five francs apiece to mah buddies and fifty for this good-luck darky that done pulled the trick off.
 
 After delivering the papers he caught the tramcar again and stopped off at a café on the Quai d'Arenc, where his pals were waiting for him. The Irish boy was not there. He also had struck something good and had taxied off with a passenger who wanted to be shown the *quartier réservé*.
 
@@ -2278,7 +2276,7 @@ He gave the boys twenty-five francs apiece. Dividing up was a beach boys' rite. 
 
 "You don't know anything about the West Indies, them, breddah," said Malty. "Mah mudder could cook you a pot a rice and peas seasoned with the lean of corned pork that'd knock anything you got in Dixie stiff cold."
 
-"Chuts! Rice is coolie grub," said Banjo. "I ain't much on it ’cep'n when I want a change a chop suey. I would give all the rice and peas in the wul' foh one good platter a corn pone and chicken------"
+"Chuts! Rice is coolie grub," said Banjo. "I ain't much on it ’cep'n' when I want a change a chop suey. I would give all the rice and peas in the wul' foh one good platter a corn pone and chicken------"
 
 "Corn pone!" sneered Malty. "Tha's coon feeding------"
 
@@ -2286,7 +2284,7 @@ He gave the boys twenty-five francs apiece. Dividing up was a beach boys' rite. 
 
 "Mah mammy useta call it corn pone," said Banjo, "and tha's good enough foh me."
 
-"I was gwine ta say," continued Malty, "that I had moh'n was good foh mah belly a that theah corn pone when I was way down in Charleston and Savannah, and it couldn't hold a candle against our owna banana pone."
+"I was gwineta say," continued Malty, "that I had moh'n was good foh mah belly a that theah corn pone when I was way down in Charleston and Savannah, and it couldn't hold a candle against our owna banana pone."
 
 "Banana-what-that?" exclaimed Banjo. "You mean banana fritters."
 
@@ -2308,7 +2306,7 @@ He gave the boys twenty-five francs apiece. Dividing up was a beach boys' rite. 
 
 Bugsy's witticism brought a roar of laughter and spurred Banjo to a pronunciamento on the touts of the Ditch.
 
-"What do them poah ofay trash in the Ditch know about doing the stuff in the big-style way it's done back home?" declared Banjo. "Why, them nothing up there can't even bring you a change a suit outa what them gals is giving them! Why, they can't eat a decent meal! But a man who is subsequential to a three-franc throw, says I, ain't got no business to wear a pants. I nevah seen such a lotta mangy p-i in all mah life. A fellah doing that back home gotta show himself a man ehvery-time. Him gotta come strutting swell and blowing big. He's gotta show he ain't nobody's ah-ah business. I knowed a fellah named Jerco in Harlem. Hi-ee! but he was one strutting fool. I remember one night I was with some white guys in a buffet flat in Harlem. But they was cheap skates and only buying beer for the house. The madam sent out to find Jerco, and when that nigger blowed in theah them cheap ofays jest woke right up. The piano-player was half asleep. Jerco brushed him one side and made that piano cry a weeping 'blues.' He ordered whisky and he ordered wine. It wasn't no time before he had the whole house going and the ofays coming across the right way. There was a li'l' dog sleeping under a table. Jerco woke him up and told the madam to feed him. And when the dog finished eating he started to dance. And that was how the 'dog-walk' started."
+"What do them poah ofay trash in the Ditch know about doing the stuff in the big-style way it's done back home?" declared Banjo. "Why, them nothing up there can't even bring you a change a suit outa what them gals is giving them! Why, they can't eat a decent meal! But a man who is subsequential to a three-franc throw, says I, ain't got no business to wear a pants. I nevah seen such a lotta mangy p-i in all mah life. A fellah doing that back home gotta show himself a man ehvery time. Him gotta come strutting swell and blowing big. He's gotta show he ain't nobody's ah-ah business. I knowed a fellah named Jerco in Harlem. Hi-eee! but he was one strutting fool. I remember one night I was with some white guys in a buffet flat in Harlem. But they was cheap skates and only buying beer for the house. The madam sent out to find Jerco, and when that nigger blowed in theah them cheap ofays jest woke right up. The piano-player was half asleep. Jerco brushed him one side and made that piano cry a weeping 'blues.' He ordered whisky and he ordered wine. It wasn't no time before he had the whole house going and the ofays coming across the right way. There was a li'l' dog sleeping under a table. Jerco woke him up and told the madam to feed him. And when the dog finished eating he started to dance. And that was how the 'dog-walk' started."
 
 This time the boys' laughter shook the place so hard that it knocked over a bottle which carried a glass to the floor, both of them breaking. The *patrone* called "Attention!" and came from behind the counter to pick the pieces up. Banjo offered to pay, but she refused to let him. She was laughing herself, although she did not understand.
 
@@ -2316,7 +2314,7 @@ Bugsy's Chinese pie was splendid stuff after the sandwiches. And when the boys f
 
 The boys stopped to admire her and the building. A little farther on they came upon a small pinch-faced white boy with a hunk of bread so hard that he was softening it under a hydrant to be able to eat it.
 
-"Look at that poah kid!" said Banjo. "Starving, and we just done ate mo'h'n we could finish! Oh, Gawd! what a life! Some stuffing till they're messing up themsel's all ovah, and some drinking cold water to kill pain in the guts.... Heah! Come heah, kid!"
+"Look at that poah kid!" said Banjo. "Starving, and we just done ate moh'n we could finish! Oh, Gawd! what a life! Some stuffing till they're messing up themsel's all ovah, and some drinking cold water to kill pain in the guts.... Heah! Come heah, kid!"
 
 "Wachu gwina do? Don't give the white bastard a damn thing!" Bugsy cried.
 
@@ -2328,7 +2326,7 @@ The boy saw Banjo beckon, and went to him. He did not understand English. Banjo 
 
 "I don't give a low-down drilling about that," replied Banjo. "The kid was hungry and I done give him a raise. I know more'n you do, perhaps, Bugsy, that being black ain't the same as being white, but---Ain't I right, pardner?"
 
-Banjo not finding words to express exactly what he felt, broke off and appealed to Ray.
+Banjo, not finding words to express exactly what he felt, broke off and appealed to Ray.
 
 "Sure you are. I was going to give the kid something mahself, but you were before me."
 
@@ -2338,7 +2336,7 @@ Banjo not finding words to express exactly what he felt, broke off and appealed 
 
 "I'll slap the sass outa you, you mean little cocoanut-dodger," cried Banjo, "ef you call me any white man's nigger," and he gave Bugsy a poke in his jaw that sent him sprawling.
 
-Bugsy got up frothy at the corners of his mouth, which was always a biological peculiarity with him, but now in his wrath it was more pronounced. He opened a large pocket knife and cried, "I'll cut you all ways and don't miss you throat."
+Bugsy got up frothy at the corners of his mouth, which was always a biological peculiarity with him, but now in his wrath it was more pronounced. He opened a large pocket knife and cried, "I'll cut you all ways and don't miss you' throat."
 
 "Try it, nigger," said Banjo, quietly enough. "Because you lick that theah South African Jew boy, you think youse got a chance against me?"
 
@@ -2389,7 +2387,7 @@ Latnah called Bugsy and shifted, without getting up, to a small unoccupied table
 
 Bugsy was very glad that Latnah was piqued and ready to hear him unburden himself about Banjo.
 
-"You jest now finding out he's a dirty spade and ain't no good?" he said. "I knowed it long time. If Banjo had had plenty a money he'd never speak to a cullud person. I know that."
+"You jest now finding out he's a dirty spade and ain't no good?" he said. "I knowed it long time. If Banjo had a had plenty a money he'd never speak to a cullud person. I know that."
 
 "But why?" Latnah demanded. "He black man."
 
@@ -2397,7 +2395,7 @@ Bugsy was very glad that Latnah was piqued and ready to hear him unburden himsel
 
 "I know Banjo little mad, but I no think he love white more than colored. No, he just like everything without thinking. He *Negre*; he can't love the white."
 
-"You don't know that nigger like I does. He ain't lak me and you. He is a sore-back nigger and sure got white fevah. I done listen at him talking and I knows he ain't got no use foh your kind.... Why, did you evah see him when he made that big raise off a them boys with the music on that City Line boat? You bet you didn't. And now you ain't seeing him, either, since Taloufa done paid and got his suit out and give him a big raise befoh going away------"
+"You don't know that nigger like I does. He ain't lak me and you. He is a sore-back nigger and sure got white fevah. I done listen at him talking and I knows he ain't got no use foh your kind.... Why, did you evah see him when he made that big raise off a them boys with the music on that City Line boat? You bet you didn't. And now you ain't seeing him, either, since Taloufa done paid and got his suit out and gived him a big raise befoh going away------"
 
 "Oh, Taloufa gone away?"
 
@@ -2422,9 +2420,9 @@ While Banjo had temporarily got up strutting and looked good to the Ditch again,
 
 And now, in her changed estate, she did not withhold a smile from Banjo passing by more dandified than ever and looking his handsomest. Banjo, who never bore rancor for any length of time against anybody or anything, fell again.
 
-"Chère Blanche!" That was her name, and someone had chalked it up on the rough, weather-beaten gray door of her dark little hole-in-the-wall.
+"Chère Blanche!" That was her name, and some one had chalked it up on the rough, weather-beaten gray door of her dark little hole-in-the-wall.
 
-Bugsy, of course, had Banjo wrong. Banjo was no ofay-lover. He simply would not see life in divisions of sharp primary colors. In that sense he was color-blind. The colors were always getting him mixed up, shading off, fading out, running into one another so that it was difficult to perceive which was which. Any pleasing color of the moment's fancy might turn Banjo crazy for a while.
+Bugsy, of course, had Banjo wrong. Banjo was no ofay-lover. He simply would not see life in divisions of sharp primary colors. In that sense he was color-blind. The colors were always getting him mixed up, shading off, fading out, running into one another so that it was difficult to perceive which was which. Any pleasing color of the moment's fancy might turn Banjo crazy for awhile.
 
 Bugsy was wrong indeed. Banjo would put no ofay before Malty, much less Ray. If he had Latnah tangled up and lost in the general color scheme, it was because she was a woman, and he took all women as one---as they came---roughly, carelessly, easily.
 
@@ -2444,7 +2442,7 @@ She shrugged. "What is it you want?"
 
 "You might sing what you were whistling. Do you know the words?"
 
-*"Putain! C'est ça?* Sure I know 'Carmen.' I see it every season. I never miss it. 'Carmen,' 'Bohème,' 'Mignon' ... I love them all. But 'Carmen' the most. I saw it three times one season, the artiste who played Carmen was so wonderful."
+*"Putain! C'est ça?* Sure I know 'Carmen.' I see it every season. I never miss it. 'Carmen,' 'Bohême,' 'Mignon' ... I love them all. But 'Carmen' the most. I saw it three times one season, the artiste who played Carmen was so wonderful."
 
 "Let's hear you sing it. I love it, too," said Ray.
 
@@ -2496,7 +2494,7 @@ Banjo grabbed Latnah's wrist. "What in hell-fire you come here messing with the 
 
 Now Latnah understood. It humiliated her. She crumpled under Banjo's jibe. He had spoken in a bantering way, but his words were cruel; they ate into her.
 
-"By-by, mamma." Banjo touched her shoulder playfully---"and don't nevah you pull off no moh of that hen-scratching stuff on me."
+"By-by, mamma." Banjo touched her shoulder playfully---“and don't nevah you pull off no moh of that hen-scratching stuff on me."
 
 "Touch me again and I stick you!" She whipped her little dagger out of her bosom.
 
@@ -2517,9 +2515,7 @@ Poor Lonesome Blue was tongue-tied and witless. Since his first imprisonment, he
 
 "Here is ole Lonesome Blue again," cried Banjo. "Always exposing himself when you least expect, scarifying like a haunts."
 
-"Why don't you get outa it, mah boy?" said Ginger.
-
-"Seeing as youse messed up you'self in this Frenchman's town, why don't you ketch you a broad and get outa it? Look how you stand."
+"Why don't you get outa it, mah boy?" said Ginger. "Seeing as youse messed up you'self in this Frenchman's town, why don't you ketch you a broad and get outa it? Look how you stand."
 
 Lonesome Blue was in a crumpled tangle of rags, his toes poking through a poor proletarian pair of Provençal *pantoufles*, his face scabby and wearing a perpetually soured expression, as if some implacable, invisible demon had a clutch on the back of his neck.
 
@@ -2531,9 +2527,9 @@ Lonesome Blue was in a crumpled tangle of rags, his toes poking through a poor p
 
 "Wha' you wanta drink?" Ginger asked.
 
-"Not a damn thing to drink with our gang," said Banjo. "Ain't none of us gwine encourage Lonesome Blue to lay around heah and die. If we got any money, let's give it tohm. But let him keep to himself until he's so lonely that he'll sure get right outa this Frenchman's town. I don't know what youse hanging around here foh. The consul ain't evah gwine to do anything for you again, and the police will git a hold a you every-time them ten days am finished."
+"Not a damn thing to drink with our gang," said Banjo. "Ain't none of us gwine encourage Lonesome Blue to lay around heah and die. If we got any money, let's give it tohm. But let him keep to himself until he's so lonely that he'll sure get right outa this Frenchman's town. I don't know what youse hanging around here foh. The consul ain't evah gwine to do anything for you again, and the police will git a hold a you everytime them ten days am finished."
 
-"That's the truth," said Goosey. "I quit my ship and have never gone to any consul since. And I don't intend to. When the consul put you on that ship, Lonesome, it would have been better you had gone. You made a   big mistake."
+"That's the truth," said Goosey. "I quit my ship and have never gone to any consul since. And I don't intend to. When the consul put you on that ship, Lonesome, it would have been better you had gone. You made a big mistake."
 
 "A nigger is a bohn mistake," declared Banjo, laughing. "When Gawd made the white man, he put a little stuff in his haid for him to correct his mistakes. And so when the white man invented writing and pencil, he put an eraser on that pencil to rub out mistakes. But Gawd nevah gived the nigger no brain-stuff foh'm to correct his mistakes, and so the nigger kaint invent anything to correct his mistake.
 
@@ -2575,7 +2571,7 @@ The joke went over the heads of all the boys excepting Ray and Goosey. Ray smile
 
 "Enough you' grandmammy!" cried Banjo. "Quit you' bellyaching blah and get along from here. A joke is a joke------"
 
-"Yes, but white people don't make jokes like that about themselves," maintained Goosey. "Especially the one-hundred-per-cent Yankees. You fellows don't know anything about the race movement. Ray knows better, yet he holds in with you. You don't know why the white man put all his dirty jokes on to the race. It's because the white man is dirty in his heart and got to have dirt. But he covers it up in his race to show himself superior and put it on to us. The Yankees used to make jokes out of the Germans. Then when the Germans got strong enough to stop that, they got it out of the Irish and Jews. When the Irish and Jews got too rich and powerful in politics, they turn to Italian and Negroes."
+"Yes, but white people don't make jokes like that about themselves," maintained Goosey. "Especially the one-hundred-per-cent Yankees. You fellows don't know anything about the race movement. Ray knows better, yet he holds in with you. You don't know why the white man put all his dirty jokes on to the race. It's because the white man is dirty in his heart and got to have dirt. But he covers it up in his race to show himself superior and put it on to us. The Yankees used to make jokes out of the Germans. Then when the Germans got strong enough to stop that, they got it out of the Irish and Jews. When the Irish and Jews got too rich and powerful in politics, they turn to Italians and Negroes."
 
 "That ain't right on the Irish, me man," said Kid Irish. "There's barrels o' Irish jokes going around."
 
@@ -2638,7 +2634,7 @@ They found five francs for Lonesome Blue, and as he was limping off from the caf
 
 "No, I'm going to police headquarters or to the American consulate with Lonesome. If they expel him, why don't they send him home to America? This jailing of a man again every ten days after he is out seems the most abominable thing to me. And a man like Lonesome. Sick and nutty and not able to help himself. How can a civilized government do that? Is there no international law for deportées?"
 
-"I tell you, pardner, as you best friend," said Banjo, "if I was you I'd keep away from all them gov'ment people, whether theyse French or Americans. I ain't nevah fooled round them. What you want to go and get mixed up with them for, all on account of this dumb Alabama darky------"
+"I tell you, pardner, as you' best friend," said Banjo, "if I was you I'd keep away from all them gov'ment people, whether theyse French or Americans. I ain't nevah fooled round them. What you want to go and get mixed up with them for, all on account of this dumb Alabama darky------"
 
 "I ain't from Alabam'------"
 
@@ -2665,15 +2661,15 @@ It was twilight and Ray was hurrying along the Rue de la République toward Joli
 
 In the Place Sadi Carnot, Ray was accosted by a staggering seaman with a card in his hand.
 
-"Is this the---the---Bru---Bru---Bru---Brutish-Amuriccan Bar?" he asked in a drunken stutter, punching with his finger a card that he held.
+"Is this the---the---Bru---Bru---Bru---Brutish-Amurican Bar?" he asked in a drunken stutter, punching with his finger a card that he held.
 
-Ray looked at it. An advertisement of the British and American Bar with its delightful symbolic trademark  --- a Union Jack and Stars and Stripes united upon a Tricolor. It also bore a plan of Marseilles, with a long red line like a serpent indicating the route from the quays to the establishment in the Place de la Bourse.
+Ray looked at it. An advertisement of the British and American Bar with its delightful symbolic trademark---a Union Jack and Stars and Stripes united upon a Tricolor. It also bore a plan of Marseilles, with a long red line like a serpent indicating the route from the quays to the establishment in the Place de la Bourse.
 
 "No," said Ray, "this is not the British-American Bar, but you keep straight on until you reach the end of this street. Then you are at the Vieux Port and anybody will show you the Bar."
 
 "Thank yer, mite," and the seaman staggered onward, repeating, "Bru---Bru---Bru---Bru---Brutish-Amurican Bar...."
 
-On the same street, where the Boulevard des Dames crosses it, Ray had another rencontre, this time a surprising one --- three American Negro seamen from an American freighter, one of whom was a waiter he had known on the railroad.
+On the same street, where the Boulevard des Dames crosses it, Ray had another rencontre, this time a surprising one---three American Negro seamen from an American freighter, one of whom was a waiter he had known on the railroad.
 
 Ray's old friend insisted that he should turn back with them. They went to the Senegalese Bar. Banjo was there, having returned from Joliette by the short way. Ray introduced the seamen to him, the *patron*, and a handsome Senegalese boxer.
 
@@ -2705,7 +2701,7 @@ The atmosphere of the cabaret, when the boys got there, was heavily charged with
 
 He had never known black people to act like that when white persons entered a Negro place of pleasure. On such occasions Negroes could assume a simple dignity as remote from white behavior as primitive African sculpture is from the conventionalism of a civilized drawing-room. He had never remarked a vulgar gesture. Primitive peoples could be crude and coarse, but never vulgar. Vulgarity was altogether a scab of civilization.
 
-The boys squeezed together round a table and had some drinks. The Senegalese was right. None of the girls wanted to dance with them. It was purely a matter of good business. Ray understood and he was glad to get away from the place. Cockney was not a musical accent to his ears, nor was there any aesthetic pleasure in the sight of those white caps on hard-boiled, over-shaved heads. But it hurt him that these black boys, coming off the ship after a long hard trip should tumble into this.
+The boys squeezed together round a table and had some drinks. The Senegalese was right. None of the girls wanted to dance with them. It was purely a matter of good business. Ray understood and he was glad to get away from the place. Cockney was not a musical accent to his ears, nor was there any æsthetic pleasure in the sight of those white caps on hard-boiled, over-shaved heads. But it hurt him that these black boys, coming off the ship after a long hard trip should tumble into this.
 
 Not far from the British-American Bar was another. The head waiter was a boxing enthusiast and was friendly with Ray and the Senegalese. Ray told the boys to wait for him in the square while he went to the bar to talk to the head waiter. It was a more expensive bar than the British-American.
 
@@ -2717,7 +2713,7 @@ Back in the square with his comrades, Ray said he knew of one other place where 
 
 "Damn the white man's bars!" he said. "Let's go back to the Ditch."
 
-"When I enlisted in the army during the war," said Banjo, "mah best buddy said I was a fool nigger. He said the white man would nevah ketch him toting his gun unless it was to rid the wul' of all the crackers, and I done told him back that the hullabaloo was to make the wul' safe foh democracy and there wouldn't be no crackers when the war was 'ovah and ended,' as was done said by President Wilson, as crackers didn't belong in democracy. But mah buddy said to me I had a screw loose, for President Wilson wasn't mo'h'n a cracker. He was bohn one and he was gwineta live and die one, and that a cracker and a Democrat was one and the same thing. And mah buddy was sure right. For according to my eyesight, and Ise one sure-seeing nigger, the wul' safe foh democracy is a wul' safe foh crackerism."
+"When I enlisted in the army during the war," said Banjo, "mah best buddy said I was a fool nigger. He said the white man would nevah ketch him toting his gun unless it was to rid the wul' of all the crackers, and I done told him back that the hullabaloo was to make the wul' safe foh democracy and there wouldn't be no crackers when the war was 'ovah and ended,' as was done said by President Wilson, as crackers didn't belong in democracy. But mah buddy said to me I had a screw loose, for President Wilson wasn't moh'n a cracker. He was bohn one and he was gwineta live and die one, and that a cracker and a Democrat was one and the same thing. And mah buddy was sure right. For according to my eyesight, and Ise one sure-seeing nigger, the wul' safe foh democracy is a wul' safe foh crackerism."
 
 "I was just waiting for one of those Americans to make a move against us," said the Senegalese boxer. "I would like to murder one of them. I have my gun."
 
@@ -2762,9 +2758,9 @@ When the boys reached the Place de la Bourse again they were suddenly surrounded
 
 Ray laughed. "Justice, like equality, *mon vieux*, does not exist in the mathematics of life. It's a man's world, you might say a white man's world and ... 'a man's a man for a that.'"
 
-Two sailors, arm in arm, their white caps set far back on their heads, came out of the British-American Bar and moved in a slow drunken roll across the square, chanting, as if they were rooting for a team: "*We are Americans*....*We are Americans...."
+Two sailors, arm in arm, their white caps set far back on their heads, came out of the British-American Bar and moved in a slow drunken roll across the square, chanting, as if they were rooting for a team: *"We are Americans.... We are Americans...."*
 
-The African Bar was jammed full when the boys got back there. Smoke hung in gray chunks in the hot, strong-smelling air. Under it the player-piano was spitting out a "Charleston" recently arrived in Marseilles, while Martinique, Madagascans, and Senegalese soldiers, dockers, *maquereaux*---and, breaking the thick dark mass in spots, a white soldier or docker---were jazzing with one another and with the girls of the Ditch.
+The African Bar was jammed full when the boys got back there. Smoke hung in gray chunks in the hot, strong-smelling air. Under it the player-piano was spitting out a "Charleston" recently arrived in Marseilles, while Martinique, Madagascan, and Senegalese soldiers, dockers, *maquereaux*---and, breaking the thick dark mass in spots, a white soldier or docker---were jazzing with one another and with the girls of the Ditch.
 
 A Senegalese, squeezed up against the bar, with his wrist in a sling, called to Banjo as the boys pushed themselves in:
 
@@ -2786,7 +2782,7 @@ The boys pushed into the dance.
 
 Ray had met a Negro student from Martinique, to whom the greatest glory of the island was that the Empress Josephine was born there. That event placed Martinique above all the other islands of the Antilles in importance.
 
-"I don't see anything in that for you to be so proud about," said Ray. "She was not colored."
+"I don't see anything in that for *you* to be so proud about," said Ray. "She was not colored."
 
 "Oh no, but she was Créole, and in Martinique we are rather Créole than Negro. We are proud of the Empress in Martinique. Down there the best people are very distinguished and speak a pure French, not anything like this vulgar Marseilles French."
 
@@ -2806,7 +2802,7 @@ They were in a café on the Canebière. That evening Ray had a rendezvous at the
 
 "I can't see that," said the student.
 
-"You are like many Negro intellectuals who are belly-aching about race," said Ray. "What's wrong with you all is your education. You get a white man's education and learn to despise your own people. You read biased history of the whites conquering the colored and primitive peoples, and it thrills you just as it does a white boy belonging to a great white nation.
+"You are like many Negro intellectuals who are bellyaching about race," said Ray. "What's wrong with you-all is your education. You get a white man's education and learn to despise your own people. You read biased history of the whites conquering the colored and primitive peoples, and it thrills you just as it does a white boy belonging to a great white nation.
 
 "Then when you come to maturity you realize with a shock that you don't and can't belong to the white race. All your education and achievements cannot put you in the intimate circles of the whites and give you a white man's full opportunity. However advanced, clever, and cultivated you are, you will have the distinguishing adjective of 'colored' before your name. And instead of accepting it proudly and manfully, most of you are soured and bitter about it---especially you mixed-bloods.
 
@@ -2854,7 +2850,7 @@ At the African Bar the conversation turned on the hostile feeling that existed b
 
 "You don't understand," said the *patron*. "I wasn't in the North alone. I was in the old slave states also. I have traveled all over America and I tell you the American Negro is more go-getting than Negroes anywhere else in the world---the Antilles or any part of Africa. Just as the average white American is a long way better off than the European. Look at all these fellows here. What can they do if they don't go to sea as firemen? Nothing but stay here and become *maquereaux*. The Italians hog all the jobs on the docks, and the Frenchman will take Armenians and Greeks in the factories because they are white, and leave us. The French won't come straight out and tell us that they treat us differently because we are black, but we know it. I prefer the American white man. He is boss and he tells you straight where he can use you. He is a brute, but he isn't a hypocrite."
 
-The student, perplexed, realizing that from the earnestness of the cafe proprietor's tone there was truth in what he said, appealed to Ray in face of the contradictory facts.
+The student, perplexed, realizing that from the earnestness of the café proprietor's tone there was truth in what he said, appealed to Ray in face of the contradictory facts.
 
 "You are both right," Ray said to the student. "All the things you say about the Negro in the States are facts and what he says about the Negro's progress is true. You see race prejudice over there drives the Negroes together to develop their own group life. American Negroes have their own schools, churches, newspapers, theaters, cabarets, restaurants, hotels. They work for the whites, but they have their own social group life, an intense, throbbing, vital thing in the midst of the army of whites milling around them. There is nothing like it in the West Indies nor in Africa, because there you don't have a hundred-million-strong white pressure that just carries the Negro group along with it. Here in Europe you have more social liberties than Negroes have in America, but you have no warm group life. You need colored women for that. Women that can understand us as human beings and not as wild over-sexed savages. And you haven't any. The successful Negro in Europe always marries a white woman, and I have noticed in almost every case that it is a white woman inferior to himself in brains and physique. The energy of such a Negro is lost to his race and goes to build up some decaying white family."
 
@@ -2890,7 +2886,7 @@ Six distinguished whites entered the café, putting an end to the conversation. 
 
 "Oh, Ray, this is where you ran away to hide yourself, leaving all the artists to mourn for their fine model."
 
-"But she is American," the Ivory Coast student, pop-eyed at the woman's friendly manner, whispered to the patron.
+"But she is American," the Ivory Coast student, pop-eyed at the woman's friendly manner, whispered to the *patron*.
 
 "Sure," he answered, in malicious triumph. "Did you think there were no human relations between white and black in America, that they were just like two armies fighting against each other all the time?"
 
@@ -2920,7 +2916,7 @@ He ordered some drinks, cognac and port wine, which they all had standing at the
 
 "We'll go and have dinner and see the 'Blue Cinema' afterward," said the leader.
 
-Sitting on the terrace, a Senegelese in a baboon attitude was flicking his tongue at everything and everybody that passed by. He reclined, lazily contented, in a chair tilted against the wall. One of the girls, following the party as they came out, called him by name and, leaning against the chair, fondled him. He smiled lasciviously, his tongue strangely visible in his pure ebony face.
+Sitting on the terrace, a Senegalese in a baboon attitude was flicking his tongue at everything and everybody that passed by. He reclined, lazily contented, in a chair tilted against the wall. One of the girls, following the party as they came out, called him by name and, leaning against the chair, fondled him. He smiled lasciviously, his tongue strangely visible in his pure ebony face.
 
 Ray, turning his head, saw in the face of the woman the same disgust he felt. Those monkey tricks were the special trade-marks of the great fraternity of civilized touts and gigolos, born and trained to prey on the carnal passions of humanity.
 
@@ -2947,7 +2943,7 @@ After the dinner the younger American created a problem. He was of middle build,
 
 "Most certainly I am. Am I not one of the party? There isn't anything I am not old enough to see, if I want to. Do you want to discriminate against me because I am a woman?"
 
-"They'll let her in any place if we pay the price," said the Britisher.
+"They'll let her in in any place if we pay the price," said the Britisher.
 
 "But she can't go if he is going." The young man looked at Ray.
 
@@ -2959,9 +2955,12 @@ After the dinner the younger American created a problem. He was of middle build,
 
 "My friend has done his bit for the honor of the Great Nordic race," the remaining American remarked.
 
+::: small-break
+:::
+
 Nobody thought that the "Blue Cinema" would be really entertaining. The leader was blasé and desired anything that was merely different. But they were all curious, except the gentlemen bums, who had seen the show several times as guides and were indifferent. It was very high-priced, costing fifty francs for each person.
 
-The fee of admission was paid. In the large dim hall they were the only audience.
+The fee of admission was paid. In the large dim hall they were the only audience....
 
 Before the first reel had finished the leader asked the young woman if she preferred to go.
 
@@ -2971,7 +2970,7 @@ There was no brutal, beastly, orgiastic rite that could rouse terror or wild-ani
 
 The "Blue Cinema" struck them with the full force of a cudgel, beating them down into the depths of disgust. Ray wondered if the men who made it had a moral purpose in mind: to terrify and frighten away all who saw it from that phase of life. Or was it possible that there were human beings whose instincts were so brutalized and blunted in the unsparing struggle of modern living that they needed that special stimulating scourge of ugliness. Perhaps. The "Blue Cinema," he had heard, was a very flourishing business.
 
-He was sitting against a heavy red velvet curtain. Toward the end of the show the curtain was slightly agitated, as if someone on the other side had stirred it. He caught the curtain aside and saw some half a dozen Chinese, conspicuous by their discolored teeth and unlovely bland smiles, standing among a group of girls in a kind of alcove-room which the curtain divided from the cinema hall. The woman of the party saw them, too, before Ray could pull the curtain back, and gave a little scream. The Chinese there did not surprise Ray. He knew that they were hired to perform like monkeys. There were other houses that specialized in Arabs, Corsicans, and Negroes when they were in demand.
+He was sitting against a heavy red velvet curtain. Toward the end of the show the curtain was slightly agitated, as if some one on the other side had stirred it. He caught the curtain aside and saw some half a dozen Chinese, conspicuous by their discolored teeth and unlovely bland smiles, standing among a group of girls in a kind of alcove-room which the curtain divided from the cinema hall. The woman of the party saw them, too, before Ray could pull the curtain back, and gave a little scream. The Chinese there did not surprise Ray. He knew that they were hired to perform like monkeys. There were other houses that specialized in Arabs, Corsicans, and Negroes when they were in demand.
 
 As they were leaving the lady president of affairs appeared and suggested their seeing also the tableaux vivants.
 
@@ -2987,7 +2986,7 @@ As they were leaving the lady president of affairs appeared and suggested their 
 
 "I suggested leaving in the beginning, but you insisted on staying it out; I didn't expect you to scream. Did you enjoy it?"
 
-"It was so ugly," she said, adding: "I think I'll go to the hotel. You men can stay, but I'm finished for tonight."
+"It was *so* ugly," she said, adding: "I think I'll go to the hotel. You men can stay, but I'm finished for tonight."
 
 The leader laughed and asked the American to take her home.
 
@@ -2995,7 +2994,7 @@ The leader laughed and asked the American to take her home.
 
 "You'd better not go alone. The taxis are not safe this time of night," said Ray.
 
-"I don't care whether you need an escort or not. I am taking you to the hotel," said the American.
+"I don't care whether you need an escort or not. *I* am taking you to the hotel," said the American.
 
 They walked to the main street and Ray hailed a green Mattei taxicab. "They are run by a big company and are safe," he said. "The unsafe ones here hang around the shady places---just as in New York and Chicago. Some of the private drivers are touts, and as you never know which is which, I always recommend my friends to ride with the Trust."
 
@@ -3031,7 +3030,7 @@ The leader was curious to know what "kelt" meant.
 
 Banjo and Ray exchanged glances and grinned.
 
-"That's a word in black freemasonry," explained Ray,  "but I don't object to initiating you if Banjo doesn't."
+"That's a word in black freemasonry," explained Ray, "but I don't object to initiating you if Banjo doesn't."
 
 "Shoot," said Banjo.
 
@@ -3077,15 +3076,15 @@ Ray guessed at once that the leader of the party had proposed to take Banjo alon
 
 "Boody Lane in your seat. You're a damn fool to go. What about the orchestra? Aren't you going to fool with that any more?"
 
-"The orchestry! What you wanta remember it now for? You'd fo'hgotten it as well as I and everybody did, becausen theah was so many other wonderful things in this sweet poht to take up our time. All the same, pardner, Ise jest right in with the right folkses now to hulp me with an orchestry."
+"The orchestry! What you wanta remember it now for? You'd fohgotten it as well as I and everybody did, becausen theah was so many other wonderful things in this sweet poht to take up our time. All the same, pardner, Ise jest right in with the right folkses now to hulp me with an orchestry."
 
 "Help my black hide. You'll get nothing but a drunken bath outa those people, and it's better you get that way in the Ditch than where you're going. They can't help themselves, much less you. You can think about an orchestra, but they can't think about anything. They don't want to. I know it's no good your going with them. I'm sorry I introduced you to them."
 
-"Hi, pardner, what's eating you? You jealous of a fellah just becausen they done took me in instead a you?"
+"Hi, pardner, what's eating you? You jealous of a fellah just becausen they done took me instead a you?"
 
 "You big bonehead. He wanted me to go, and it was after I refused he asked you. I know those people. I'm sure I can stand them better than you by being a charming, drunk, unthinking fool. But I couldn't stand them sober and thinking just a little bit. You won't be able to stand them drunk or sober. I know it. You'll cut a hell of a hog before you know what's happening.
 
-"How do you think I've been traveling round so much without having any money? I wasn't a steady seaman like you. I did it by getting on to people like those for a while. I could carry on---for a while. But I always got tired and quit. I can't see you carrying on with them for any time at all---can't imagine you ever being funny with that big lump of a buffalo."
+"How do you think I've been traveling round so much without having any money? I wasn't a steady seaman like you. I did it by getting on to people like those for a while. I could carry on---*for a while.* But I always got tired and quit. I can't see you carrying on with them for any time at all---can't imagine you ever being funny with that big lump of a buffalo."
 
 "Well, I'm gwina try it, all the same, pardner. I know them folks mahself just like you does. I been around Paree with one a them once, a dandy hoojah. Didn't I tell you about it?"
 
@@ -3096,6 +3095,9 @@ Ray guessed at once that the leader of the party had proposed to take Banjo alon
 "I don't want to go and they wouldn't want two of us, crazy. One black boy is just odd enough for a little diversion. But what do you want to quit us for? What about Latnah?"
 
 "You know she is mad at me. Nearly stick me with a dagger. I leave her to Malty and you."
+
+::: small-break
+:::
 
 Perhaps Banjo did not know how great his influence was over the beach boys. His going away with his instrument left them leaderless and they fell apart. And as a psychological turn sometimes foreshadows a material change, or *vice versa*, even in obscure isolated cases, the boys felt that something was happening and realized that it was becoming very difficult for them to gain their unmoral bohemian subsistence as before.
 
@@ -3149,9 +3151,7 @@ Banjo had returned to the Vieux Port about a fortnight after he had left it, to 
 
 One evening when he was playing at the Rendezvous Bar, he fell in with two Senegalese whom he had not known before. They invited him to a bistro in a narrow, shady lane near the St. Charles Railroad Station, where many Arabs and Negroes and white touts lived. The Senegalese ordered plenty of wine and expensive cognacs and liqueurs. They treated some bistro girls to drinks. They danced while Banjo played.
 
-After midnight one of the Senegalese left the bistro---to arrange a little affair, he said. When he did not return in half an hour the other Senegalese went in search of him. None of them ever returned. The *patrone* of the bistro said Banjo would have to pay for the drinks, and the amount was a hundred and ten francs. He had on the suit that Taloufa had redeemed for him and looked prosperous, but he had only two francs in money.
-
-The woman seized his instrument and thus Banjo lost his magic companion.
+After midnight one of the Senegalese left the bistro---to arrange a little affair, he said. When he did not return in half an hour the other Senegalese went in search of him. None of them ever returned. The *patrone* of the bistro said Banjo would have to pay for the drinks, and the amount was a hundred and ten francs. He had on the suit that Taloufa had redeemed for him and looked prosperous, but he had only two francs in money. The woman seized his instrument and thus Banjo lost his magic companion.
 
 "Imagine them two cannibals playing me a cheap trick like that," commented Banjo. And he laughed. "The cannibals them learning the dirty li'l' ofay tricks quick enough. I've been made a fool of by many a skirt, but it's the first time a mother-plugger done got me like this and, by Gawd! they had to come black like the monkey them is to do it. Yessah-boy."
 
@@ -3191,7 +3191,7 @@ Thus Banjo opened a way to work on the docks. And Sarka, who hoped to go to Amer
 
 At the African Bar it was gossiped that Sarka had taken on the English-speaking hands in place of the Senegalese because he touched a five-franc graft every day from each of them. Besides, they were always swilling wine together in the evenings and it was the gang that paid. Banjo was Sarka's friend and chief man, of course, and the gossip excluded him from the daily graft, but it was well known that he had given a bribe of fancy stuff to gain Sarka's good will.
 
-Dengel told Banjo all about the gossip and Banjo replied: "I ain't worrying about them niggers' evil lip. They c'n talk their jawbone loose. Ise used to niggers talking. What's giving a man a shièrt? Back home wese every jackman used to scrambling foh buying jobs. Peckawoods and niggers. It's all the same. A shiert! Five francs! That ain't no money. I done buy moh jobs than I can count up in the States. I buy them offn white mens and I buy them offn niggers. Them was big-money days when every man was after the other fellah's skin. Oh, Lawdy! Life is a game a skin; black skin, white skin, sweet skin and all skin and selling one another is living it."
+Dengel told Banjo all about the gossip and Banjo replied: "I ain't worrying about them niggers' evil lip. They c'n talk their jawbone loose. Ise used to niggers talking. What's giving a man a shiert? Back home wese every jackman used to scrambling foh buying jobs. Peckawoods and niggers. It's all the same. A shiert! Five francs! That ain't no money. I done buy moh jobs than I can count up in the States. I buy them offen white mens and I buy them offen niggers. Them was big-money days when every man was after the other fellah's skin. Oh, Lawdy! Life is a game a skin; black skin, white skin, sweet skin and all skin and selling one another is living it."
 
 Sarka did not boss his new gang very long. There were cross-currents of rivalry and jealousy on the docks between Italians, Arabs, Maltese, and Negroes. Sarka got into a knife fight with two Italians, and when they were separated, he and one of his opponents had to be rushed to the hospital, dangerously wounded and streaming blood. It was that that sent Banjo down to working in coal.
 
@@ -3265,7 +3265,7 @@ Ray thought the letter might have a little more influence if it wore the obvious
 
 He got the letter done and gave it to Lonesome Blue, and he waited for the result at the African Café. In the late afternoon Lonesome came to the bar with twenty francs, a good pair of second-hand shoes, a serviceable old suit that had been given to him at the Consulate, plus a changed manner.
 
-"I give that there letter a your'n to one a them consuls," he told Ray. "I don't know which one, causen I don't know them differently. And he went up to that shipping-master's office and gave him all that was coming to him, indeed he did. I was outside, but I was sure listening, and I heared the shipping-master said I hadn't acted like a knowed I was a colored boy for quitting a ship after he done put me on it and when there is many skippers as don't want no colored mens. And the consul said he didn't care about that, I was American and had to be sent on back home."
+"I give that there letter a your'n to one a them consuls," he told Ray. "I don't know which one, causen I don't know them differently. And he went up to that shipping-master's office and gived him all that was coming to him, indeed he did. I was outside, but I was sure listening, and I heared the shipping-master said I hadn't acted like a knowed I was a colored boy for quitting a ship after he done put me on it and when there is many skippers as don't want no colored mens. And the consul said he didn't care about that, I was American and had to be sent on back home."
 
 Ray told Lonesome that it wasn't just because he was American that the consul had spoken like that. It was because his was a special case for there were many stranded Americans abroad, white ones, that consuls did not worry themselves about.
 
@@ -3273,7 +3273,7 @@ Ray told Lonesome that it wasn't just because he was American that the consul ha
 
 "Look here, Lonesome," said Ray. "I always knew that you were the damnedest foolest nigger-head that ever was crazy. It is not because of any organization that the consul is going over the chief clerk's head and giving you another chance. Let me tell you this, as you don't seem to know it. The two go-getting things in this white man's civilization are force and cunning. When you have force or power you make people do things. When you haven't you use cunning.
 
-"You're the poorest kinky-head I ever did see. I put my nicest manner in a letter to get you out of this damned fix you're in, you come shooting off your mouth full a bull about the Unia movement. Don't think I like frigging round officials. I hate it. The movement you need is something in your block to move you away from here. You're too damnation dumb for this Frenchman's town, which is about the meanest place for any fool who's got no more in his bean than in his block ---"
+"You're the poorest kinky-head I ever did see. I put my nicest manner in a letter to get you out of this damned fix you're in, you come shooting off your mouth full a bull about the Unia movement. Don't think I like frigging round officials. I hate it. The movement you need is something in your block to move you away from here. You're too damnation dumb for this Frenchman's town, which is about the meanest place for any fool who's got no more in his bean than in his block------"
 
 "Oh, quit you' lecturing and let's drink up this twenty francs," said Lonesome.
 
@@ -3281,7 +3281,7 @@ Ray told Lonesome that it wasn't just because he was American that the consul ha
 
 Ray left the café with something of the mixed feelings of Banjo and the chief clerk at the consulate toward Lonesome. He felt that it was men like Lonesome, stupid, and utterly repulsive in their stupidity, who made petty officials the mean creatures of bureaucracy that they were.
 
-He hated with all his soul the odor of bureaucratic places, and right then he felt intensely hostile toward Lonesome as the cause of his coming in contact with them. He was no welfare-worker and had rather wanted to do as Banjo had advised --- leave Lonesome alone. But he was unable to rid himself of the insistent thought that, as he was qualified, it was the decent thing for him to do it. He pondered the fact that his education and a different culture had made an attitude that was positively logical for Banjo inhumanly cowardly for him. Banjo's back was instinctively turned away from the Lonesome trail that leads you straight along to the Helping-Hand brotherhood of Christian charity with all its sanctimonious cant. And though Ray sometimes had to follow the Lonesome trail a little, he felt deep down in his heart that Banjo's way was the better one and that he would rather lose himself down that road and be happy even to the negation of intellect.
+He hated with all his soul the odor of bureaucratic places, and right then he felt intensely hostile toward Lonesome as the cause of his coming in contact with them. He was no welfare-worker and had rather wanted to do as Banjo had advised---leave Lonesome alone. But he was unable to rid himself of the insistent thought that, as he was qualified, it was the decent thing for him to do it. He pondered the fact that his education and a different culture had made an attitude that was positively logical for Banjo inhumanly cowardly for him. Banjo's back was instinctively turned away from the Lonesome trail that leads you straight along to the Helping-Hand brotherhood of Christian charity with all its sanctimonious cant. And though Ray sometimes had to follow the Lonesome trail a little, he felt deep down in his heart that Banjo's way was the better one and that he would rather lose himself down that road and be happy even to the negation of intellect.
 
 "I think I'll leave this burg this very evening," Ray said aloud to himself. He felt a forceful urge to go, and go at once, as if he feared that something else would happen to dampen the hot, hectic, riotous rooting and scramble of the Ditch that he wished to preserve. He wanted always to think of it as he personally preferred it.
 
@@ -3301,7 +3301,7 @@ In his little *chambre noire* in a lodging-house of the Ditch Banjo was bearing 
 
 "We got to get him into hospital," Ray said to Malty.
 
-He rushed out to find a taxicab. He found one in the Rue de la Loge whose chauffeur he knew. He had once been a sailor at Toulon and Ray had become acquainted with him during a winter he spent there. He had been of service to Ray in giving him the low-down in that interesting sailor town, and Ray had returned it by teaching him the right English phrases for his frequent picking up trips to Nice and Marseilles, where he met the right sort of tourists that helped eke out his wage pittance.
+He rushed out to find a taxicab. He found one in the Rue de la Loge whose chauffeur he knew. He had once been a sailor at Toulon and Ray had become acquainted with him during a winter he spent there. He had been of service to Ray in giving him the low-down in that interesting sailor town, and Ray had returned it by teaching him the right English phrases for his frequent pick-up trips to Nice and Marseilles, where he met the right sort of tourists that helped eke out his wage pittance.
 
 He had finished his compulsory service and was now, among other things, a chauffeur at Marseilles, where his English was invaluable to him as a chauffeur-guide on the docks and in the town. He greeted Ray familiarly when they met, but they were no longer friends. For Ray was always with the beach boys and the Senegalese and the chauffeur belonged to the touting set of the Ditch who hated the beach boys and the Senegalese, especially as their special field was being invaded and disorganized by the blacks.
 
@@ -3325,7 +3325,7 @@ Ray stayed with him until he was settled. As soon as Banjo was relieved, a littl
 
 "You thought right, maybe," said Ray. "The little street leading up here is called Montée du Saint Esprit, which means Going up to the Holy Ghost."
 
-"Don't mention that theah haunsting name, pardner, because I ain't noneatall ready for him yet."
+"Don't mention that theah hauntsing name, pardner, because I ain't noneatall ready for him yet."
 
 Ray told Banjo about Lonesome Blue.
 
@@ -3337,7 +3337,7 @@ As for Lonesome Blue, Ray fully sympathized with Banjo's belief that he was a br
 
 When Ray left the ward the chauffeur was gone, although he had not been paid. A couple of days later Ray saw him and asked how much was owed. The chauffeur replied: "Nothing at all. You were my good comrade once and now you help a comrade who is sick and you are poor. I don't demand anything for the taxi."
 
-He invited Ray into a café for a drink and told him that he was going to get married in a short time. The chauffeur had a girl in Boody Lane from whom he got money, and he mentioned another in one of the maisons fermés. The girl he was going to marry came from the country. He boasted that she wore her hair long and did not use rouge.
+He invited Ray into a café for a drink and told him that he was going to get married in a short time. The chauffeur had a girl in Boody Lane from whom he got money, and he mentioned another in one of the *maisons fermés.* The girl he was going to marry came from the country. He boasted that she wore her hair long and did not use rouge.
 
 One day Ray saw them on a café terrace in the Rue de la République and he was introduced. The girl was all the chauffeur had said besides being heavy, simple and possessed of no noticeable charm. Ray supposed that the chauffeur after dealing so much in ready-made attractive girls desired for a wife a type that was radically different. He was buying a piece of ground and a cottage in one of the suburbs and wanted Ray to ride out with him and his fiancée to see it, but Ray declined, pleading a rendezvous.
 
@@ -3365,9 +3365,9 @@ The Hôtel Dieu (so the hospital is named) presented the aspect of a gloriously 
 
 Banjo enjoyed his chicken feed and asked what was new in the Ditch. Malty told of some Indian seamen (coolies, he called them) who had come straggling down to the African Café from one of the love shops the night before. They complained that all their money was taken away from them and that they were turned out of the place. They had approached the police in the street, who pretended they could not understand them. So they had gone to the African Bar to ask if any of the blacks would interpret for them.
 
-"I acks them," said Malty, "why they ’lowed them kelts to get holt a that good money a theirs. And the best explanation one (they all speaks a turr'ble jabberway) he says because the kelts was such good spohts,   kidding and laughing with them."
+"I acks them," said Malty, "why they ’lowed them kelts to get holt a that good money a theirns. And the best explanation one (they all speaks a turr'ble jabberway) he says because the kelts was such good spohts, kidding and laughing with them."
 
-"Laugh," said Ray. "Nobody in this Ditch knows how to laugh. These people can't laugh. They smirk at the color of money and the fools think that is laugh-ing. They can't laugh, for their mouths are too tight and their lips too thin. We Negroes can throw a real laugh because we have big mouths."
+"Laugh," said Ray. "Nobody in this Ditch knows how to laugh. These people can't laugh. They smirk at the color of money and the fools think that is laughing. They can't laugh, for their mouths are too tight and their lips too thin. We Negroes can throw a real laugh because we have big mouths."
 
 "That can be true," said Malty, "but them Indians ain't much different to me. When they show their teeth
 it's like a razor blade. I don't like it noneatall and I don't trust no coolie laughing."
@@ -3375,7 +3375,7 @@ it's like a razor blade. I don't like it noneatall and I don't trust no coolie l
 Malty's metaphor was striking. He had often felt even more physically uncomfortable among Indians.
 Next to Negroes, the Asiatic people with whom he always felt at ease and among whom he always loved to be, were the Chinese.
 
-"I can't forgive the mean cruelty of this Ditch," continued Ray. "Why the licensed houses with the police  marching up and down before them if the seamen can't have any protection? Are the places licensed for the  benefit of the touts or the clients? Men coming off a ship after days and weeks at sea must need women. And the Ditch is the most natural place for the average seaman. I can understand a man getting in a pickle by a bad pick-up on the street. But when he is robbed in the licensed places I ask what's the good of them? You might as well have no licensed place at all, as in John Bull's and God's own, so that if you get caught in a sex trap you could take it as a private affair and not blame it on the authorities, as the fellows do that get bitten here."
+"I can't forgive the mean cruelty of this Ditch," continued Ray. "Why the licensed houses with the police marching up and down before them if the seamen can't have any protection? Are the places licensed for the benefit of the touts or the clients? Men coming off a ship after days and weeks at sea must need women. And the Ditch is the most natural place for the average seaman. I can understand a man getting in a pickle by a bad pick-up on the street. But when he is robbed in the licensed places I ask what's the good of them? You might as well have no licensed place at all, as in John Bull's and God's own, so that if you get caught in a sex trap you could take it as a private affair and not blame it on the authorities, as the fellows do that get bitten here."
 
 "Ain't all the fellahs blaming nobody, pardner?" laughed Banjo. "This heah Lincoln Agrippa, otherwise Banjo, is one no-blame business. Of cohse, someathem houses is jest a trap-hole and them pohlice no better'n a gang a cut thwoat p-i's. But it's the mens them that make the stuff such hard business. I know more about it than you does, pardner, ’cause Ise been moh low-down rough-house than you. And you don't know nothing of all what a pants-wearing bastard will do between welching on a bargain and running off and not coming across. Tha's why the womens carry guns in them ahmpits and keep a lot a touts foh protecting them. You mustn't fohget that their business ain't no picnic. It is hard labor."
 
@@ -3421,7 +3421,7 @@ Banjo assented. "It's a sure thing I ain't making no preparation for the boneyar
 
 "It was no that made me angry," said Latnah, "no she herself. I was mad when Bugsy tell me you like white more than colored and that you were so lucky getting money, and every time you get it you waste all with the white and don't remember friends. And she after you again jest because you make a big raise------"
 
-"That Bugsy is the meanest monkey-chaser I evah seen," cried Banjo. "Bugsy hate white folks like p'ison and all a them look the same to him without any difference. He got mad at me ’causen I done gived five francs to a poah hungry white kid. But all the stuff he been handing out about me is bull. Of cohse I know mah limentations and I know I kain't nevah wear that there crown of glory as a pure-and-holy race saint. But I know what I is, what I feel, and what I loves, and I ain't nevah yet foheget that Ise cullud and that cullud is cullud and white is some'n' else."
+"That Bugsy is the meanest monkey-chaser I evah seen," cried Banjo. "Bugsy hate white folks like p'ison and all a them look the same to him without any difference. He got mad at me ’causen I done gived five francs to a poah hungry white kid. But all the stuff he been handing out about me is bull. Of cohse I know mah limentations and I know I kain't nevah wear that there crown of glory as a pure-and-holy race saint. But I know what I is, what I feel, and what I loves, and I ain't nevah yet fohget that Ise cullud and that cullud is cullud and white is some'n' else."
 
 "I no could imagine you really love the white more than the colored," said Latnah.
 
@@ -3445,11 +3445,11 @@ The gang fed at an Italian feeding-place. There was a grand pouring of red wine,
 ::: small-break
 :::
 
-Banjo bought a second-hand instrument at a bargain. He got it at one-half the amount that he owed at the restaurant where his original companion was held. He redeemed his clothes from the Mont de Piété. He made sweet music for the boys again, but the old spontaneous, carefree happiness was not in the new gang.
+Banjo bought a second-hand instrument at a bargain. He got it at one-half the amount that he owed at the restaurant where his original companion was held. He redeemed his clothes from the Mont de Piété. He made sweet music for the boys again, but the old spontaneous, care-free happiness was not in the new gang.
 
 For one thing, Banjo was no longer a homeless drifter. He was safe. He had no need to worry about his keep. He would soon be sent back home. It was splendid that he had a few francs to help the boys during the cold days when ships were scarce and panhandling was worthless. But he could not share his eats at the hotel with them. If he ate outside, he could not let one of them have the benefit of his hotel meal. And he could not take any of them up to his room. When the mistral blew the freezing Atlantic gusts into the Mediterranean and it was too shivering cold in the box car for the boys, Latnah would sneak some of them up to her box on the roof and Ray allowed others the floor of his *chambre noire*, which he shared with the Egyptian who worked as a watchman on the docks. But Banjo could not help.
 
-One afternoon Goosey, with Ray, Latnah, and Malty, was sitting on the terrace before his hotel when a tall, slim black boy with straight jet-shiny hair came up to them. He looked like a Somali. The boy was one of the gang with whom Goosey and Bugsy had gone to work in the up-country factory. He spoke to Goosey and told him that Bugsy was very ill in a lodging-house in one of the alleys back from Boody Lane. They had both come back just that week to the Ditch. He had told Bugsy to go to the hospital, but he had refused, saying he didn't like a hospital for he was afraid that they might make away with him there. The boy had been getting milk for him, which was all that he would take. But he had talked all night long the night before. The boy had been to the docks for a half a day's work, and when he went home in the afternoon he had found Bugsy very quiet and strange. He thought he ought to be compelled to go to the hospital, and so he had come to ask Goosey's help.
+One afternoon Goosey, with Ray, Latnah, and Malty, was sitting on the terrace before his hotel when a tall, slim black boy with straight jet-shiny hair came up to them. He looked like a Somalie. The boy was one of the gang with whom Goosey and Bugsy had gone to work in the up-country factory. He spoke to Goosey and told him that Bugsy was very ill in a lodging-house in one of the alleys back from Boody Lane. They had both come back just that week to the Ditch. He had told Bugsy to go to the hospital, but he had refused, saying he didn't like a hospital for he was afraid that they might make away with him there. The boy had been getting milk for him, which was all that he would take. But he had talked all night long the night before. The boy had been to the docks for a half a day's work, and when he went home in the afternoon he had found Bugsy very quiet and strange. He thought he ought to be compelled to go to the hospital, and so he had come to ask Goosey's help.
 
 The boys and Latnah started off for the Ditch. On the way they picked up Banjo. Bugsy was lying in one of those little *chambres noires* that are among the distinctive human contributions to Mediterranean cities of blessed sunlight and beautiful sea and blue sky, where the tourists go for health and play. You find them in Marseilles in all the third and fourth class hotels. Rooms built, it would seem, particularly to exclude the sun. Rooms without windows open to the air and only a transom hole giving on the corridor. If you are too poor to take a room with a window, you might be able to afford one of these. They are suffocating enough in the center of the city, but in the Ditch, where the great army of dock workers live, and where the air is always humid and the alleys are never free of garbage, they are fetid dens.
 
@@ -3563,7 +3563,7 @@ The waiter turned sullenly away.
 
 "But the way you jumped on him, saying you were not a servant like him. I was astonished ... for you have worked as a servant yourself."
 
-"That's no reason why I should be sentimental about stupid servants, Crosby. In fact, my experience puts me in a better position than you to understand and discriminate. I worked as a menial because I was obliged to, and I gave good service and was treated fairly enough without being either familiar or sycophantic. I was not a menial born like this fellow. Some people are born menial-minded and they are not limited to any one class of society. In America there are good darkies who find their paradise in domestic service. But there are Negroes who do it strictly from necessity and they are as different from the good darkies and your Swedish and Irish servant cows as I am from this slimy garçon. I think you're a sentimental radical, Crosby---"
+"That's no reason why I should be sentimental about stupid servants, Crosby. In fact, my experience puts me in a better position than you to understand and discriminate. I worked as a menial because I was obliged to, and I gave good service and was treated fairly enough without being either familiar or sycophantic. I was not a menial born like this fellow. Some people are born menial-minded and they are not limited to any one class of society. In America there are good darkies who find their paradise in domestic service. But there are Negroes who do it strictly from necessity and they are as different from the good darkies and your Swedish and Irish servant cows as I am from this slimy garçon. I think you're a sentimental radical, Crosby------"
 
 "I thought *you* were a proletarian," he cut in.
 
@@ -3585,9 +3585,9 @@ The waiter turned sullenly away.
 
 "I love life---when it shows lovable aspects."
 
-"The docks, for example, you seem so fond of them. And that day I went down with you I heard the white dockers tutoyer you and you didn't mind."
+"The docks, for example, you seem so fond of them. And that day I went down with you I heard the white dockers *tutoyer* you and you didn't mind."
 
-"Oh, that was different! That is the dockers' natural language. They take me as one of them and don't worry about distinctions. But this garçon does all the time. He has one way of talking to the girls who sit here a long time to sell themselves and pay him a fat tip for it; he has another for me and another for his respectable clients. He tutoyer me just like the herd of petty officials of the departments---the post office, the hospital, the identity-card bureau, even in the stores. When I ask them not to tutoyer me, they become angry cats and want to scratch. You see, that's their way with the Senegalese. They do it in the manner of the Southerners who 'nigger' the blacks in Dixie. In England all the common working-people say 'darky,' but it is friendly; you feel that, and don't mind. But all the educated people say 'nigger' and I loathe them."
+"Oh, that was different! That is the dockers' natural language. They take me as one of them and don't worry about distinctions. But this *garçon* does all the time. He has one way of talking to the girls who sit here a long time to sell themselves and pay him a fat tip for it; he has another for me and another for his respectable clients. He *tutoyer* me just like the herd of petty officials of the departments---the post office, the hospital, the identity-card bureau, even in the stores. When I ask them not to *tutoyer* me, they become angry cats and want to scratch. You see, that's their way with the Senegalese. They do it in the manner of the Southerners who 'nigger' the blacks in Dixie. In England all the common working-people say 'darky,' but it is friendly; you feel that, and don't mind. But all the educated people say 'nigger' and I loathe them."
 
 "But perhaps they, too, don't know better."
 
@@ -3617,7 +3617,7 @@ For the first time Ray noticed in the lapel of the student's coat a fleur-de-lys
 
 "Well, you'd do better to read the *Action Française* than *Humanité*. You're literary, and the editor, Daudet, is our greatest living *littérateur*. He writes the best and wittiest things about French writers, living and dead. If you read the *Action Française* you'll be keeping in touch with the best things in French literature."
 
-"Perhaps," said Ray. "I really read the *Action Française* --- sometimes, but I can't stand the paper when you Daudet makes political propaganda over the suicide or murder of his fifteen-year-old boy. That makes your *Action Française* an obscene thing for me. You know, although the Anglo-Saxon countries are so hypocritical, no editor or political leader could do that in England or America and put it over on his public. Maybe it is because the Anglo-Saxon publics are less intelligent and more sentimental than the French. Anyway, you couldn't play party politics with them on such a morbid issue."
+"Perhaps," said Ray. "I really read the *Action Française*---sometimes, but I can't stand the paper when your Daudet makes political propaganda over the suicide or murder of his fifteen-year-old boy. That makes your *Action Française* an obscene thing for me. You know, although the Anglo-Saxon countries are so hypocritical, no editor or political leader could do that in England or America and put it over on his public. Maybe it is because the Anglo-Saxon publics are less intelligent and more sentimental than the French. Anyway, you couldn't play party politics with them on such a morbid issue."
 
 "But you think that way because you don't understand French politics," said the student. "The boy's murder was a political act. The police murdered him. You don't know the French police."
 
@@ -3663,9 +3663,9 @@ Mais tu seras châtié si tu tues en dehors de ces circonstances.
 
 Le Sénégalais Yssima appartient à une catégorie humaine où il est d'usage, paraît-il, quand on doit mourir de ne pas mourir seul. Le point d'honneur consiste à en 'expédier' le plus possible avant d'être soi-même expédié.
 
-Si cela est vrai, on voit où peuvent conduire certaines blagues de chambrées. Pour tout dire franchement, il n'est pas prudent de faire des soldats avec des hommes dont l'âme contient encore des replis inexplorés et pour qui notre civilisation est un vin trop fort. Sous les bananiers originels, Yssima était sans doute un brave noir, en parfaite harmonie avec la morale de sa race et les lois de la nature. Transplanté, déraciné, il est devenue un fou sanguinaire.
+Si cela est vrai, on voit où peuvent conduire certaines blagues de chambrées. Pour tout dire franchement, il n'est pas prudent de faire des soldats avec des hommes dont l'âme contient encore des replis inexplorés et pour qui notre civilisation est un vin trop fort. Sous les bananiers originels, Yssima était sans doute un brave noir, en parfaite harmonie avec la morale de sa race et les lois de la nature. Transplanté, déraciné, il est devenu un fou sanguinaire.
 
-Je ne veux tirer de cet horrible fait divers aucune conclusion. Je dis que de semblables aventures (qui ne sont d'ailleurs pas isolées) devraient nous faire réfléchir sérieusement ...
+Je ne veux tirer de cet horrible fait divers aucune conclusion. Je dis que de semblables aventures (qui ne sont d'ailleurs pas isolées) devraient nous faire réfléchir sérieusement....
 :::
 
 Suddenly and strangely Ray felt a hard hatred for Crosby that seemed inexplicable, and yet was not. He had fallen into a mood in which the whole white world of civilization appeared like an obscene phenomenon. And Crosby sitting there by him was a freak because he was not indecent. He was too fine a type, something too real for Ray's frame of mind. His presence became unbearable.
@@ -3687,7 +3687,7 @@ She cut in between them and, her feminine curiosity rising over her passion for 
 
 When Banjo stopped playing, she rushed up to him and asked for the same thing again. Just at that moment a tout entered and whispered something to the Jelly-roll *patrone* of the bistro, who held up her hand and called: "Listen! If any of you have guns or any other weapons, give them to me, for there's going to be a *rafle* tonight."
 
-The touts handed over their guns and knives to her. Of the colored men, only a mulatto, a Martiniquan, had a revolver, which he gave to the woman. She put the weapons in a drawer of the counter and locked it. A boy who was a stranger to the quarter asked her; "You always know when the police are going to operate down here?"
+The touts handed over their guns and knives to her. Of the colored men, only a mulatto, a Martiniquan, had a revolver, which he gave to the woman. She put the weapons in a drawer of the counter and locked it. A boy who was a stranger to the quarter asked her: "You always know when the police are going to operate down here?"
 
 "Sure. That's understood," she said. She was near the entrance, and stepping out into the narrow alley she said, with a raucous laugh, "That for the police."
 
@@ -3705,7 +3705,7 @@ In the Bum Square he met Latnah. Her manner was strangely preoccupied. Ray asked
 
 "Then I have stuff," Latnah said. "We go."
 
-They went up to her little place. She spread the colored coverlet on the floor and threw down two little cushions for pillows. She brought out a basket of oranges and dates. And they sat down together on the rug. A little brass plate, lamp, tube and, the iodine-like paste strangely fascinating in its somnolent thickness. Latnah prepared for the ritual.
+They went up to her little place. She spread the colored coverlet on the floor and threw down two little cushions for pillows. She brought out a basket of oranges and dates. And they sat down together on the rug. A little brass plate, lamp, tube, and the iodine-like paste strangely fascinating in its somnolent thickness. Latnah prepared for the ritual.
 
 "Take fruit. It good with fruit," she said.
 
@@ -3723,7 +3723,7 @@ They went up to her little place. She spread the colored coverlet on the floor a
 
 "You don't? I always wonder, Latnah, what you really are. Except for the Chinese, I don't feel any physical sympathy for Orientals, you know. I always feel cold and strange and far away from them. But you are different. I feel so close to you."
 
-"My mother was Negresse," said Latnah. "Sudanese or Abyssinian --- I no certain. I was born at Aden. My father I no know what he was nor who he was."
+"My mother was Negresse," said Latnah. "Sudanese or Abyssinian---I no certain. I was born at Aden. My father I no know what he was nor who he was."
 
 Latnah picked an orange clean of its white covering and handed a half of it to Ray. He put his tube down and slipped a lobe into his mouth. The incense of the rite rose and filled the little chamber, drifting on its atmosphere like a magic canopy. Drowsily Ray remembered Limehouse and those days of repose in the quiet dens there.
 
@@ -3739,7 +3739,7 @@ A little resting from the body's aching and the mind's trouble in sweet dreaming
 
 Oh, the tropical heat of earth and body glowing in the same rhythm of nature ... sun-hot warmth wilting the blood-bright hibiscus, drawing the rich creaminess out of the lush bell-flowers, burning green fields and pasture lands to crispy autumn color, and driving the brown doves and pea doves to cover cooing under the fan-broad cooling woodland leaves.
 
-But he dreamed instead of Harle ... the fascinating forms of Harlem. The thick, sweaty, syrup-sweet jazzing of Sheba Palace ... Black eyes darting out of curious mauve frames to arrest the alert prowler ... little brown legs hurrying along ... with undulating hips and voluptuous caressing motion of feminine folds.
+But he dreamed instead of Harlem ... the fascinating forms of Harlem. The thick, sweaty, syrup-sweet jazzing of Sheba Palace.... Black eyes darting out of curious mauve frames to arrest the alert prowler ... little brown legs hurrying along ... with undulating hips and voluptuous caressing motion of feminine folds.
 
 ## XXIV. The Chauffeur's Lot
 
@@ -3807,7 +3807,7 @@ He had once recounted to Ray how he had been arrested in a raid, when the police
 
 The affair had been very amusing for Ray, just as it had been amusing for him to give the chauffeur all the tips and hints and cues he knew that he could follow up to gain something. In his picturesque uniform, old and overworked symbol of a free and reckless way of living, the chauffeur's ways of eking out his means of enjoying life did not seem at that time unbeautiful.
 
-Living the same life now with more freedom, he appeared loathsome to Ray. Perhaps it was what he was living for that made the difference. For as to how he was living ... there were many luxury-clean people who had become high and mighty by traffic in human flesh. As a Negro Ray was particularly sensible to that fact---that many of the titled and ennobled and fashionable and snobbish gentry of this age have the roots of their fortunes in the buying and selling of black bodies. And had he any reason to doubt that the landlords of Boody Lane and the Ditch as a whole were collecting that prostitute rent to live respectably and educate their children in decency?
+Living the same life now with more freedom, he appeared loathsome to Ray. Perhaps it was what he was living for that made the difference. For as to *how* he was living ... there were many luxury-clean people who had become high and mighty by traffic in human flesh. As a Negro Ray was particularly sensible to that fact---that many of the titled and ennobled and fashionable and snobbish gentry of this age have the roots of their fortunes in the buying and selling of black bodies. And had he any reason to doubt that the landlords of Boody Lane and the Ditch as a whole were collecting that prostitute rent to live respectably and educate their children in decency?
 
 What made the chauffeur so unbearably ugly to him now was that he was trafficking obscenely to scramble out of the proletarian world into that solid respectable life, whence he could look down on the Ditch and all such places with the mean, evil, and cynical eyes of a respectable person.
 
@@ -3845,7 +3845,9 @@ The boys caught up with Sister Geter and the policeman and Ray spoke to her. The
 
 "Yo'-all needs it, too. Mah message is foh you to take it and use. Git converted, git salvation, change you' ways a living in sweet sin. For if you don't the Lawd him will git hold a you and wrastle with you and throw you down on a bed a tribulation and give you the biggest shaking you evah did get."
 
-Banjo began softly whistling, "Shake That Thing." They had arrived in the Place de la Joliette before the Seamen's Bar.
+Banjo began softly whistling, "Shake That Thing."
+
+They had arrived in the Place de la Joliette before the Seamen's Bar.
 
 "Let's go in here for a drink a soda-pop," said Banjo.
 
@@ -3905,7 +3907,7 @@ Banjo, Goosey, Ray, and Jake were going to sup together. Ray suggested they shou
 
 But when the boys came to the restaurant, Jake objected to feeding there because it was next door to a *cabinet d'aisance*---so much next door that if you were a little gone in your cups you could easily mistake one entrance for the other.
 
-"By the britches of Gawd, chappie!" cried Jake, "what done happen to you sence you show Harlem you' black moon. After me telling you that I want to blow to the swellest feed there is, you bring me to a place with a big W.C. sign ovah it. I remember when you was a deal moh whimscriminate. When you couldn't eat the grub on the white man's choo-choo ’causen you was afraid the chef cook done did nastiness to it as he swoh he would. And now---"
+"By the britches of Gawd, chappie!" cried Jake, "what done happen to you sence you show Harlem you' black moon. After me telling you that I want to blow to the swellest feed there is, you bring me to a place with a big W.C. sign ovah it. I remember when you was a deal moh whimscriminate. When you couldn't eat the grub on the white man's choo-choo ’causen you was afraid the chef cook done did nastiness to it as he swoh he would. And now------"
 
 "But just look at that!" cried Goosey. "There's the whole family setting down to eat right in there."
 
@@ -3915,7 +3917,7 @@ Yes. At the lower end of the shop, flanked on either side by cabinets, the famil
 
 "I wouldn't let nobody see me do that work, much less eat in there," said Goosey. "These people don't know any shame."
 
-"Shame you' trap," said Jake. "It ain't no being ashame'. Can we niggers cry shame about any kind a work to make a living in this big wul' of the ofays? It ain't doing the work, but what you make it do with you. You remember, Ray, when you and me was on the road together? When you done finished with that theah pantry hole and I got outa that steaming grave, we couldn't even stomach them lousy quathers. We was crazy to go any place we could fohgit the whole push."
+"Shame you' trap," said Jake. "It ain't no being ashame'. Can we niggers cry shame about any kind a work to make a living in this big wul' of the ofays? It ain't doing the work, but what you make it do with you. You remember, Ray, when you and me was on the road together? When you done finished with that theah pantry hole and I got outa that steaming grave, we couldn't even stomach them lousy quahters. We was crazy to go any place we could fohgit the whole push."
 
 "That was seven years gone, Jake," said Ray. "And in seven years many things can change to nothing according to law. You haven't changed any. You're a good black American. Too American. We had a fellow in our gang called Bugsy. He died here---died with his eyes wide open. He was the toughest black boy I ever knew. Yet when he found out he'd been eating horse meat in his cook-joint, thinking it was beef, he cried------"
 
@@ -3923,7 +3925,7 @@ Yes. At the lower end of the shop, flanked on either side by cabinets, the famil
 
 "One day," continued Ray, "one of my nice liberal friends ran into me here and I happened to tell him about Bugsy and the horse steak. And he was so surprised that a Negro should have prejudices---especially such a delicate sort."
 
-"Ain't a bumbole thing delicate about a man being particular what he's putting away in his guts," said Jake.
+"Ain't a bumbole thing delicate about a man being perticular what he's putting away in his guts," said Jake.
 
 "All the same, Jake, this place, that family. You're in the most civilized country in the world, and you aren't civilized enough to understand."
 
@@ -3959,7 +3961,7 @@ The Bum Square was a close, busy, bustling place when the boys returned there. T
 
 Automatically the piano-panning jumped madly out of the Anglo-American Bar to clash rioting in the square with that of the Monkey Bar.
 
-"Gawd's love!" exclaimed Jake. "Ain't no wonder you fellahs stick in this sweet mud. Fust place I evah  feel mahself in a jazzing circus some'n' lak Harlem. It shoh smells strong."
+"Gawd's love!" exclaimed Jake. "Ain't no wonder you fellahs stick in this sweet mud. Fust place I evah feel mahself in a jazzing circus some'n' lak Harlem. It shoh smells strong."
 
 "Not like Harlem, though," said Ray. "Harlem's smell is like animals brought in from the fields to stable. Here it's rotten-stinking."
 
@@ -4000,7 +4002,7 @@ Right then the Arab girl marched into the café. She bent down with a funny gest
 
 A funeral was winding its way through the Ditch. It was not the chauffeur's, but a policeman's. He had been shot a day before the chauffeur by a Ditch-dweller just let out of prison. In the Ditch they said it was a story of revenge. It was a large funeral. All the big city officials were there or represented, black-bearded, gray-haired men, black-clothed, decorated, beribboned and medaled. The most important ones had orated valiantly over the corpse, praising the valor and virtues of the force.
 
-*Obseques solennelles.*
+*Obsèques solennelles.*
 
 A full turnout of the force. And dutiful comrades in service actively making the way clear for the mourning officials and the immense crowd. Wreath-covered hearse and carriages following, chockful of flowers. From the church on the hill above the quarter, slowly, pompously, and solemnly the mournful army went marching through the Ditch and all the girls along the way crossed themselves and all the touts uncovered.
 
@@ -4012,7 +4014,7 @@ When the noble company had passed far and away out of the Ditch, Ray started off
 
 They went to the hotel in Joliette and waited on the terrace over a couple bottles of beer. And when the impatient Goosey was becoming unbearably fidgety as the time of the boat's departure approached, Banjo came rocking leisurely up to them.
 
-"Good God, man, get some American pep into you and don't act so African," cried Goosey. "Don't you know we've got to move by the white folks' schedule time now? You think the skipper's going to wait on us?"
+"Good God, man, get some American pep into you and don't act so *African*," cried Goosey. "Don't you know we've got to move by the white folks' schedule time now? You think the skipper's going to wait on us?"
 
 "Don't excite you'se'f, yaller boy. Go you' ways without me. I ain't gwine no place."
 
@@ -4020,7 +4022,7 @@ They went to the hotel in Joliette and waited on the terrace over a couple bottl
 
 Lonesome Blue had finally disappeared from the scene. When a ship was found for him he had vanished. The police could not have picked him up again, for he had been furnished papers that gave him immunity. Nobody knew where he had gone.
 
-"Remember you'self, you," said Banjo. "I ain't studying you nor Lonesome nor no consuls when I done finish make up mah mind. There is many moh Gawd's own consuls than theah is in Marceiles and this heah Lincoln Agrippa, call him Banjo, has got moh tricks in his haid than a monkey."
+"Remember you'self, you," said Banjo. "I ain't studying you nor Lonesome nor no consuls when I done finish make up mah mind. There is many moh Gawd's own consuls than theah is in Marcelles and this heah Lincoln Agrippa, call him Banjo, has got moh tricks in his haid than a monkey."
 
 Goosey looked bewildered and scared of going alone. He was shocked by Banjo's sudden desertion and felt cheated of his strong support. His lower lip hung down in a mournful way.
 
@@ -4030,7 +4032,7 @@ Goosey looked bewildered and scared of going alone. He was shocked by Banjo's su
 
 "That hasn't got a thing to do with my going back," said Goosey. "I still hold to my opinion. I know what my race has got to buck up against in this white man's world, if you don't know and Ray with his talent don't want to. I know what I was running away from and if I couldn't make it over here------"
 
-"Couldn't make the point of mah righteous nose!" exclaimed Banjo. "Red-nigger, you kain't make nothing at all but the stuff you was made foh. You done got carried ovah heah by accident. And a li'l' French luck carried you along upstate. But you done flopped so soon as you got left on you' own, ’causen you ain't got no self-makings in you. Get me? You go right on back to them United Snakes that you belongs to with you li'l' pot a French dirt."
+"Couldn't make the point of mah righteous nose!" exclaimed Banjo. "Red-nigger, you kain't make nothing at all but the stuff you was made foh. You done got carried ovah heah by accident. And a li'l' French luck carried you along upstate. But you done flopped so soon as you got left on you' own, ’causen you ain't got no self-makings in you. Get me? You go right on back to them United Snakes that you belongs to with you' li'l' pot a French dirt."
 
 "And you'll hear from me, too, some day," said Goosey. "Some day you'll hear about me orating for my race and telling them about the soil of liberty."
 
@@ -4048,7 +4050,7 @@ With a kind of prayerful gesture Goosey held up his sacred souvenir.
 
 "Except the bloody politicians," said Ray.
 
-"They ain't in our class, pardner. Yessah. The wul' is just keeping right on with that nacheral sweet jazzing of life. And Ise jest gwine on right along jazzing with the wul'. The wul' goes round and round and I keeps right on gwine around with it. I ain't swore off nothing like you. United Snakes nor You-whited Snakes that a nigger jest gotta stand up to everywhere in this wul', even in the thickest thicket in the Congo. I know that theah's a mighty mountain a white divilment on this heah Gawd's big ball. And niggers will find that mountain on every foot a land that the white man done step on. But we niggers am no angels, neither. And I guess that if evah I went down in the bushes in the Congo, even the cannibnals them would wanta mess with mah moon if I leave me careless, and if I runned away to the Nothanmost pole, the icebugs would squash me frozen stiff if I couldn't prohect mahself. I ain't one accident-made nigger like you, Goosey. Ise a true-blue traveling-bohn nigger and I know life, and I knows how to take it nacheral. I fight when I got to and I works when I must and I lays off when I feel lazy, and I loves all the time becausen the honey-pot a life is mah middle name.
+"They ain't in our class, pardner. Yessah. The wul' is just keeping right on with that nacheral sweet jazzing of life. And Ise jest gwine on right along jazzing with the wul'. The wul' goes round and round and I keeps right on gwine around with it. I ain't swore off nothing like you. United Snakes nor You-whited Snakes that a nigger jest gotta stand up to everywhere in this wul', even in the thickest thicket in the Congo. I know that theah's a mighty mountain a white divilment on this heah Gawd's big ball. And niggers will find that mountain on every foot a land that the white man done step on. But we niggers am no angels, neither. And I guess that if evah I went down in the bushes in the Congo, even the canninbals them would wanta mess with mah moon if I leave me careless, and if I runned away to the Nothanmost pole, the icebugs would squash me frozen stiff if I couldn't prohtect mahself. I ain't one accident-made nigger like you, Goosey. Ise a true-blue traveling-bohn nigger and I know life, and I knows how to take it nacheral. I fight when I got to and I works when I must and I lays off when I feel lazy, and I loves all the time becausen the honey-pot a life is mah middle name.
 
 "You got a li'l' book larnin', Goosey, but it jest make you that much a bigger bonehead. You don't know nothing when to use it right from when you should fold it up and put it away like you does a dress suit after a dickty party. You got a tall lot yet to larn, Goosey boy. You go right on back to them theah United Snakes and makem shoot a li'l' snake-bite wisdom into you' and take somathat theah goosiness outa you' moon."
 
@@ -4056,7 +4058,7 @@ The noisy honk-honking of a horn dispersed an idly-gossiping group in the middle
 
 "I done took it in mah haid to come and get you fellahs," he said. "Because after that theah goodest of time last night, I got to thinking you-all might be feeling too sweet in you' skin to get outa it for that unrighteous sea change. So here I is with taxi and everything to make sure you-all don't get left."
 
-"Youse one most faithfully buddy," Banjo grinned. "But Ise jest finish explaining to Goosey heah that Ise most gratiate to the consul foh hulpming me this far along, but I ain't gwine no further. And I was a-telling him like a wise old-timer to dust his feets and make that boat alone befoh it miss him, foh this nigger ain't gwine no place."
+"Youse one most faithfully buddy," Banjo grinned. "But Ise jest finish explaining to Goosey heah that Ise most gratiate to the consul foh hulping me this far along, but I ain't gwine no further. And I was a-telling him like a wise old-timer to dust his feets and make that boat alone befoh it miss him, foh this nigger ain't gwine no place."
 
 "Ain't going!"
 
@@ -4127,7 +4129,7 @@ It was a long way from them to these stranded and lost black creatures of coloni
 
 "Taloufa back in this burg?" exclaimed Banjo.
 
-"You betchu he sure is. And ef you got anything foh helping him, git it ready, for he ain't nothing this time more'n a plumb broke nigger."
+"You betchyu he sure is. And ef you got anything foh helping him, git it ready, for he ain't nothing this time more'n a plumb broke nigger."
 
 The boys found Taloufa at the Seamen's Bar in Joliette, with his guitar, and a bow of colored ribbons decorating it, broke but unbroken. He was talking to an Indian, a thin, gray-haired man.
 
@@ -4146,7 +4148,7 @@ The above-named is permitted to land at this port on condition that he proceeds 
 
 
 ::: letter-signature
-(Signed)  . . . . . . . . . . .
+(Signed) . . . . . . . . . . .
 
 Immigration Officer.
 :::
@@ -4161,7 +4163,7 @@ Colored subjects were not wanted in Britain.
 
 This was the chief topic of serious talk among colored seamen in all the ports. Black and brown men being sent back to West Africa, East Africa, the Arabian coast, and India, showed one another their papers and held sharp and bitter discussions in the rough cafés of Joliette and the Vieux Port.
 
-The majority of the papers were distinguished by the official phrase: *Nationality Doubtful*.
+The majority of the papers were distinguished by the official phrase: Nationality Doubtful.
 
 Colored seamen who had lived their lives in the great careless tradition, and had lost their papers in low-down places to touts, hold-up men, and passport fabricators, and were unable or too ignorant to show exact proof of their birthplace, were furnished with the new "Nationality Doubtful" papers. West Africans, East Africans, South Africans, West Indians, Arabs, and Indians---they were all mixed up together. Some of the Indians and Arabs were being given a free trip back to their lands. Others, especially the Negroes, had chosen to stop off in French ports, where the regulations were less stringent. They were agreed that the British authorities were using every device to get all the colored seamen out of Britain and keep them out, so that white men should have their jobs.
 
@@ -4200,8 +4202,8 @@ Taloufa followed Malty with his guitar. His new piece was a tormenting, tantaliz
 
 ::: poem
 
-<p>Jigaway, boy, jig ... jig, jig, jig, jig, jig, jig, jig</p>
-<p>Jig, jig, jig, black boy ... jig away ... jig away ... </p>
+<p>Jigaway, boy, jig.... jig, jig, jig, jig, jig, jig, jig</p>
+<p>Jig, jig, jig, black boy ... jig away ... jig away....</p>
 
 :::
 
@@ -4243,7 +4245,7 @@ Taloufa followed Malty with his guitar. His new piece was a tormenting, tantaliz
 
 ::: poem
 
-<p>When the lights go out until the stars fade,  </p>
+<p>When the lights go out until the stars fade, </p>
 <p class="indent">Jigaway ... jigaway,</p>
 <p>For that's the bestest thing in the life of a spade,</p>
 <p class="indent">Jigaway ... jigaway.</p>
@@ -4252,8 +4254,8 @@ Taloufa followed Malty with his guitar. His new piece was a tormenting, tantaliz
 
 ::: poem
 
-<p>Jigaway, boy, jig ... jig, jig, jig, jig, jig, jig, jig</p>
-<p>Jig, jig, jig, black boy ... jig away ... jig away ...</p>
+<p>Jigaway, boy, jig, jig, jig, jig, jig, jig, jig, jig,</p>
+<p>Jig, jig, jig, black boy ... jig away ... jig away....</p>
 
 :::
 
@@ -4311,7 +4313,7 @@ While Banjo's words brought him back to social morality, they brought him back o
 
 It seemed a social wrong to him that, in a society rooted and thriving on the principles of the "struggle for existence" and the "survival of the fittest" a black child should be brought up on the same code of social virtues as the white. Especially an American black child.
 
-A Chinese or Indian child could learn the stock virtues without being spiritually harmed by them, because he possessed his own native code from which he could draw, compare, accept, and reject while learning. But the Negro child was a pathetic thing, entirely cut off from its own folk wisdom and earnestly learning the trite moralisms of a society in which he was, as a child and would be as an adult, denied any legitimate place.
+A Chinese or Indian child could learn the stock virtues without being spiritually harmed by them, because he possessed his own native code from which he could draw, compare, accept, and reject while learning. But the Negro child was a pathetic thing, entirely cut off from its own folk wisdom and earnestly learning the trite moralisms of a society in which he was, as a child, and would be, as an adult, denied any legitimate place.
 
 
 Ray was not of the humble tribe of humanity. But he always felt humble when he heard the Senegalese and other West African tribes speaking their own languages with native warmth and feeling.
@@ -4331,17 +4333,17 @@ There was the amusing little song they all sang:
 <p>So glad I'm teasing Brown.</p>
 :::
 
-Among them was never any of the hopeless, enervating talk of the chances of "passing white" and the specter of the Future that were the common topics of the colored intelligentsia. Close association with the Jakes and Banjos had been like participating in a common primitive birthright.
+Among them was never any of the hopeless, enervating talk of the chances of "passing white" and the specter of the Future that were the common topics of the colored intelligentsia. Close association with the Jakes and Banjoes had been like participating in a common primitive birthright.
 
 Ray loved to be with them in constant physical contact, keeping warm within. He loved their tricks of language, loved to pick up and feel and taste new words from their rich reservoir of niggerisms. He did not like rotten-egg stock words among rough people any more than he liked colorless refined phrases among nice people. He did not even like to hear cultured people using the conventional stock words of the uncultured and thinking they were being free and modern. That sounded vulgar to him.
 
 But he admired the black boys' unconscious artistic capacity for eliminating the rotten-dead stock words of the proletariat and replacing them with startling new ones. There were no dots and dashes in their conversation---nothing that could not be frankly said and therefore decently---no act or fact of life for which they could not find a simple passable word. He gained from them finer nuances of the necromancy of language and the wisdom that any word may be right and magical in its proper setting.
 
-He loved their natural gusto for living down the past and lifting their kinky heads out of the hot, suffocating ashes, the shadow, the terror of real sorrow to go on gaily grinning in the present. Never had Ray guessed from Banjo's general manner that he had known any deep sorrow. Yet when he heard him tell Goosey that he had seen his only brother lynched, he was not surprised, he understood, because right there he had revealed the depths of his soul and the soul of his race --- the true tropical African Negro. No Victorian-long period of featured grief and sable mourning, no mechanical-pale graveside face, but a luxuriant living up from it, like the great jungles growing perennially beautiful and green in the yellow blaze of the sun over the long life-breaking tragedy of Africa.
+He loved their natural gusto for living down the past and lifting their kinky heads out of the hot, suffocating ashes, the shadow, the terror of real sorrow to go on gaily grinning in the present. Never had Ray guessed from Banjo's general manner that he had known any deep sorrow. Yet when he heard him tell Goosey that he had seen his only brother lynched, he was not surprised, he understood, because right there he had revealed the depths of his soul and the soul of his race---the true tropical African Negro. No Victorian-long period of featured grief and sable mourning, no mechanical-pale graveside face, but a luxuriant living up from it, like the great jungles growing perennially beautiful and green in the yellow blaze of the sun over the long life-breaking tragedy of Africa.
 
-Ray had felt buttressed by the boys with a rough strength and sureness that gave him spiritual passion and pride to be his human self in an inhumanly alien world. They lived healthily far beyond the influence of the colored press whose racial dope was characterized by pungent "bleach-out," "kink-no-more," skin-whitening, hair-straightening, and innumerable processes for Negro culture, most of them manufactured by white men's firms in the cracker states. And thereby they possessed more potential power for racial salvation than the Negro literati, whose poverty of mind and purpose showed never any signs of enrichment, even though inflated above the common level and given an appearance of superiority.
+Ray had felt buttressed by the boys with a rough strength and sureness that gave him spiritual passion and pride to be his human self in an inhumanly alien world. They lived healthily far beyond the influence of the colored press whose racial dope was characterized by pungent "bleach-out," "kink-no-more," skin-whitening, hair-straightening, and innumerable processes for Negro culture, most of them manufactured by white men's firms in the cracker states. And thereby they possessed more potential power for racial salvation than the Negro *litterati*, whose poverty of mind and purpose showed never any signs of enrichment, even though inflated above the common level and given an appearance of superiority.
 
-From these boys he could learn how to live --- how to exist as a black boy in a white world and rid his conscience of the used-up hussy of white morality. He could not scrap his intellectual life and be entirely like them. He did not want or feel any urge to "go back" that way.
+From these boys he could learn how to live---how to exist as a black boy in a white world and rid his conscience of the used-up hussy of white morality. He could not scrap his intellectual life and be entirely like them. He did not want or feel any urge to "go back" that way.
 
 Tolstoy, his great master, had turned his back on the intellect as guide to find himself in Ivan Durak. Ray wanted to hold on to his intellectual acquirements without losing his instinctive gifts. The black gifts of laughter and melody and simple sensuous feelings and responses.
 
@@ -4349,7 +4351,7 @@ Once when a friend gave him a letter of introduction to a Nordic intellectual, h
 
 His gift! He was of course aware that whether the educated man be white or brown or black, he cannot, if he has more than animal desires, be irresponsibly happy like the ignorant man who lives simply by his instincts and appetites. Any man with an observant and contemplative mind must be aware of that. But a black man, even though educated, was in closer biological kinship to the swell of primitive earth life. And maybe his apparent failing under the organization of the modern world was the real strength that preserved him from becoming the thing that was the common white creature of it.
 
-Ray had found that to be educated, black and his instinctive self was something of a big job to put over. In the large cities of Europe he had often met with educated Negroes out for a good time with heavy literature under their arms. They toted these books to protect themselves from being hailed everywhere as minstrel niggers, coons, funny monkeys for the European audience --- because the general European idea of the black man is that he is a public performer. Some of them wore hideous parliamentary clothes as close as ever to the pattern of the most correctly gray respectability. He had remarked wiry students and Negroes doing clerical work wearing glasses that made them sissy-eyed. He learned, on inquiry, that wearing glasses was a mark of scholarship and respectability differentiating them from the common types.... (Perhaps the police would respect the glasses.)
+Ray had found that to be educated, black and his instinctive self was something of a big job to put over. In the large cities of Europe he had often met with educated Negroes out for a good time with heavy literature under their arms. They toted these books to protect themselves from being hailed everywhere as minstrel niggers, coons, funny monkeys for the European audience---because the general European idea of the black man is that he is a public performer. Some of them wore hideous parliamentary clothes as close as ever to the pattern of the most correctly gray respectability. He had remarked wiry students and Negroes doing clerical work wearing glasses that made them sissy-eyed. He learned, on inquiry, that wearing glasses was a mark of scholarship and respectability differentiating them from the common types.... (Perhaps the police would respect the glasses.)
 
 No getting away from the public value of clothes, even for you, my black friend. As it was, ages before Carlyle wrote *Sartor Resartus*, so it will be long ages after. And you have reason maybe to be more rigidly formal, as the world seems illogically critical of you since it forced you to discard so recently your convenient fig leaf for its breeches. This civilized society is classified and kept going by clothes and you are now brought by its power to labour and find a place in it.
 
@@ -4383,4 +4385,4 @@ Take, for example, certain Nordic philosophers, as the world was more or less No
 ::: small-break
 :::
 
-[Marseilles-Barcelona, 1927-28.]{.i}
+Marseilles-Barcelona, 1927-28.
