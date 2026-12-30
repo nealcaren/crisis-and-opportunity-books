@@ -379,6 +379,10 @@ hr {
     margin-left: 2em;
 }
 
+.verse .indent2 p {
+    margin-left: 4em;
+}
+
 /* Prose passages set in from the margin */
 .inset {
     margin: 1em 0 1em 1.5em;
