@@ -7,6 +7,7 @@ As of 2024, fifteen major novels from the era are no longer under copyright. Dig
 
 | Title                          | Author            | Publication Year | First Edition | New Editions | 
 |-------------------------------|-------------------|:-------------------:|:----: |------ |
+| Cane | Jean Toomer | 1923 | [PDF, later printing](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/cane/cane-liveright-reprint.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/cane/cane.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/cane/cane.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/cane/cane.txt) |
 | By Sanction of Law | Joshua Henry Jones, Jr. | 1924 | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/by-sanction-of-law/by-sanction-of-law-1924.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/by-sanction-of-law/by-sanction-of-law.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/by-sanction-of-law/by-sanction-of-law.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/by-sanction-of-law/by-sanction-of-law.txt) |
 | The Fire in the Flint | Walter White | 1924 | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-fire-in-the-flint/the-fire-in-the-flint-1924.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-fire-in-the-flint/the-fire-in-the-flint.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-fire-in-the-flint/the-fire-in-the-flint.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-fire-in-the-flint/the-fire-in-the-flint.txt) |
 | Not Without Laughter | Langston Hughes | 1930 | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/not-without-laughter/not-without-laughter-1930.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/not-without-laughter/not-without-laughter.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/not-without-laughter/not-without-laughter.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/not-without-laughter/not-without-laughter.txt) |
@@ -39,7 +40,6 @@ Other major Harlem Renaissance novels currently in the public domain:
 
 | Title                          | Author            | Publication Year | Online
 |-------------------------------|-------------------|---------------------|---------------------|
-| Cane                          | Jean Toomer       | 1923                | [Gutenberg](https://www.gutenberg.org/ebooks/60093) |
 | Infants of the Spring         | Wallace Thurman   | 1932[^1]                |
 
 
