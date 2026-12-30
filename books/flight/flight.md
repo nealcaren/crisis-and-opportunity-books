@@ -3,7 +3,7 @@ title: Flight
 author: Walter White
 date: 1926
 original_publication_year: 1926
-original_publisher: "Alfred K. Knopf, Inc."
+original_publisher: "Alfred A. Knopf, Inc."
 reprint_year: 2024
 reprint_notes: Currently in public domain.
 ---
@@ -12,7 +12,7 @@ reprint_notes: Currently in public domain.
 
 # Copyright {.copyright epub:type=copyright-page}
 
-Walter White’s *Home to Harlem* was first published in 1926 by Alfred K. Knopf, Inc. On January 1, 2022, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on a reprint available on the [HathiTrust](https://catalog.hathitrust.org/Record/001188326). 
+Walter White’s *Flight* was first published in 1926 by Alfred A. Knopf, Inc. On January 1, 2022, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on the second printing (July 1926), from a scan available on the [HathiTrust](https://catalog.hathitrust.org/Record/001188326). A small number of printer’s errors have been corrected. 
 
 Cover image is from William E. Scott's *Rainy Night, Etaples,* 1912 (oil on canvas).
 
@@ -25,7 +25,7 @@ For my daughter
 JANE
 
 
-# Chapter <span epub:type="ordinal z3998:roman">I</span>
+# Chapter I
 
 The long train rumbled and swayed, whistle blowing intermittently,
 screeching discordantly, past smoky factory and office buildings,
@@ -37,12 +37,9 @@ of the wooden coaches.
 
 "Union Station&NoBreak;—Atlanty. All out for Atlanty," bawled a grinning Negro
 porter as the train rolled into a long, dingy shed with low-hung roof.
-Eager, laughing Negroes matched boxes and bundle: of varied shapes from
+Eager, laughing Negroes snatched boxes and bundles of varied shapes from
 the racks over the seats or pulled mates to them from under the seats.
 Mimi awoke with a start as Jean shook her gently.
-
-::: {.small-break}
-:::
 
 "We're there, *petite* Mimi," he told her. Through the throng, peering
 vainly through the murky air, redolent of stale banana and orange skins
@@ -59,14 +56,16 @@ dropped from her as she would have discarded a cape, they made their way
 out of the coach in the van of the surging throng.
 
 Incisive Mr. Robertson kissed Mary and Mimi brusquely, shook hands with
-Jean and hustled them through the waiting room labeled "For Coloured" to
-the sidewalk where a horse-drawn surrey was waiting. "No&NoBreak;—No," shouted
-Mr. Robertson as the driver started down the street. "Go around by Pryor
+Jean and hustled them through the waiting-room labeled "For Coloured" to
+the sidewalk where a horse-drawn surrey was waiting.
+
+"No&NoBreak;—No," shouted Mr. Robertson as the driver started down the street. "Go around by Pryor
 Street and from there down Auburn Avenue." To the Daquins he explained:
 "If he'd gone that way he'd have carried you through Decatur and Ivy
-Streets&NoBreak;—that's the slum district&NoBreak;—saloons and houses" He paused
-significantly, looking at Mimi. "Pretty bad," he added. "Lowest kind of
-Negroes." But Mimi did not hear him nor even the newsboy who ran
+Streets&NoBreak;—that's the slum district&NoBreak;—saloons and houses&NoBreak;⸺" He paused
+significantly, looking at Mimi. "Pretty bad," he added. "Lowest kind of Negroes."
+
+But Mimi did not hear him nor even the newsboy who ran
 alongside the cab shouting: "Extry! All about the Japs licking the
 Rooshians! All about th’ big battle!" Because it was *terra incognita* to
 her she tried to see everything as eagerly as she had watched the land
@@ -76,8 +75,7 @@ air. The cab, to the accompaniment of various cluckings, "gid-daps,"
 Belgian block pavement. Mimi sniffed the air eagerly, anticipatorily.
 
 The carriage rumbled and jerked through the ghostly confines of shut
-business houses, turned into Auburn Avenue lined with blowzy boarding
-houses, their porches lined with men and women, a loud, staccato,
+business houses, turned into Auburn Avenue lined with blowzy boarding-houses, their porches lined with men and women, a loud, staccato,
 mirthless laugh occasionally floating on the breeze. Soon the scene
 changed. Black and brown and yellow faces replaced the white, the laughs
 became more frequent, more rich, more spontaneous. The April evening
@@ -94,7 +92,7 @@ was no questioning of its wisdom.
 or three important deals&NoBreak;—had to see you get started off right&NoBreak;⸺"
 floated in Mr. Robertson's crisp tones to Jean.
 
-"You were a darling to come all the way to Atlanta," gushed Mary.
+"You *were* a darling to come all the way to Atlanta," gushed Mary.
 
 "Nothing at all&NoBreak;—nothing at all," declared her father. He pronounced it
 "nothing a-tall."
@@ -114,8 +112,7 @@ his and Mary's and Mimi's most private affairs.
 Money&NoBreak;—money&NoBreak;—money&NoBreak;—how much is it worth?&NoBreak;—how much can I make out
 of it?&NoBreak;—these were the first, last and intermediate stages of Mr.
 Robertson's every thought, every statement, every action. I'll go
-through with it, thought Jean, but I'll never let my soul be turned into
-a money grubber's. The resolution, even though he knew it couldn't
+through with it, thought Jean, but I'll never let my soul be turned into a money-grubber's. The resolution, even though he knew it couldn't
 possibly be carried out completely in this new world he was entering,
 nevertheless gave Jean some comfort. …
 
@@ -156,18 +153,17 @@ Reapers?"
 around town meddlin’ in other folks's business&NoBreak;—I stays at home and
 tends to my own bus'ness."
 
-"'Cose you don't, Mis’ King&NoBreak;—ev'rybody knows you don't gossip. But
+"’Cose you don't, Mis’ King&NoBreak;—ev'rybody knows you don't gossip. But
 what's Lizzie and Jerry Reed been doing?"
 
 "I'll tell you, Mis’ Plummer, though I ain't vouching for the truth of
 it 'cause I wasn't there to see it with my own eyes&NoBreak;—but they tell me
 they saw Lizzie getting in Jerry Reed's automobile down on Auburn Avenue
-late last Tuesday night&NoBreak;—*and he had all the curtains up."*
+late last Tuesday night&NoBreak;—*and he had all the curtains up.*"
 
 "You don't say! A body'd think she'd have mo’ sense than to do her dirt
 so bold like! I always heard that Jerry Reed wouldn't have a girl work
-for him unless he could get fresh with her. The nerve of her she was at
-church last Sunday, struttin’ round just as brazen as any fancy woman!"
+for him unless he could get fresh with her. The nerve of her&NoBreak;—she was at church last Sunday, struttin’ round just as brazen as any fancy woman!"
 
 "Lord, Mis’ Plummer, I don't know what's gettin’ into these coloured
 folks&NoBreak;—they gettin’ mo’ like white folks ev'ry day. Comes from workin'
@@ -181,7 +177,7 @@ Lincoln Mutual Life Insurance Company&NoBreak;—that's the company got them
 swell offices down Auburn Avenue."
 
 "Cath'lics, is they? Any time I hear tell of coloured folks bein'
-anything 'cept Baptists or Methodists I know some white man's been
+anything ’cept Baptists or Methodists I know some white man's been
 tamperin’ with their religion. That's what Booker T. said once and he
 sho’ did know what he was talkin’ 'bout."
 
@@ -193,7 +189,7 @@ try it in Georgia."
 "Is you got a picture, Mis’ Plummer, of any coloured folks no matter
 what kinda religion they got stickin’ their heads in that 'Sacred Heart'
 church out Peachtree Street? White folks talk about Jesus but the only
-Jesus they thinkin’ 'bout's got a white skin. An’ the only heaven they
+Jesus they thinkin’ ’bout's got a white skin. An’ the only heaven they
 want's one got a sign on it ten foot high, 'No Niggers Allowed in
 Here.'"
 
@@ -211,8 +207,7 @@ house. Mrs. Plummer, her potatoes looked after with incredible speed
 considering her size, greeted them as though she were welcoming them
 into her own home.
 
-"Come right in! Come right in! I know you must be as tired as
-all-outdoors. My name's Mrs. Plummer&NoBreak;—I live right down the street and
+"Come right in! Come right in! I know you must be as tired as all-out-doors. My name's Mrs. Plummer&NoBreak;—I live right down the street and
 Mr. Robertson got me to sorter fix things up&NoBreak;—" she poured forth.
 
 "Mrs. King! Mrs. King!" she called. Mrs. King hastened from the kitchen,
@@ -232,7 +227,7 @@ of furniture and to speculate on its probable cost.
 
 Without taking off her hat, Mme. Daquin (Mrs. Plummer called her Mrs.
 Day-queen) rushed from room to room of the two-storied house. On the
-first floor there was a living room, "the parlour," to the left as one
+first floor there was a living-room, "the parlour," to the left as one
 entered the door, back of that the dining-room and then the kitchen. To
 the right were steps leading to the floor above, behind them a small
 room to be used instead of the more formal parlour and dining-room which
@@ -259,7 +254,7 @@ neighbourhood.
 
 Downstairs Mimi sat in the parlour, wearied, but interested in sizing up
 her new home. She was perched in a huge chair, of brilliantly polished
-oak, the seat and back of plum coloured damask. The chandelier was of
+oak, the seat and back of plum-coloured damask. The chandelier was of
 intricately twisted bands of metal painted a dull gold which formed
 weird and awesome designs on the ceiling in the reflections from the
 flickering gas lights. Underneath it there sat an oak table with
@@ -300,7 +295,7 @@ the thin white curtains opening and closing as a faint breeze stirred
 them. Somewhere outside, a voice, throaty but rich, plaintively sang of
 his woes and his "blues":
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 I'm jes’ as misabul as I can be,
 
 I'm unhappy even if I am free,
@@ -323,7 +318,7 @@ dying off abruptly as though the singer was too full for further words,
 stirred them both to the exclusion of all else. Again a voice was heard,
 this time a woman's:
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 
 These men I love, honey,
 
@@ -352,7 +347,7 @@ Robertson, and Jean came back to realities with a start.
 
 Mr. Robertson eyed him suspiciously and then, as the look of apparent
 interest on Jean's face seemed to satisfy him, he continued his
-instructions. No sooner had be begun again, however, before Jean's mind
+instructions. No sooner had he begun again, however, before Jean's mind
 began to wander once more. He hoped fervently the singers would again
 begin but the warm night wrapped them in its vast silence.
 
@@ -365,7 +360,7 @@ and hands washed. Mrs. Plummer tells me she's fixed supper for us and we
 don't want it to get cold. Jean, you and papa'd better do the same thing
 and don't take all night getting back."
 
-Napoleon, Caesar, Alexander never spoke to common soldiers more
+Napoleon, Cæsar, Alexander never spoke to common soldiers more
 brusquely nor with greater assurance that their commands would be
 obeyed. Nor did it occur to Mimi or Jean to protest&NoBreak;—both were too much
 under the domination of this person who would never be familiar to
@@ -409,7 +404,7 @@ tended&NoBreak;—the oleander-bush by the house, which, a generation before, ha
 quartered the slave house servants. It was in bloom now, the ground
 beneath it covered over with salver-shaped white petals. There near it
 was the bed of pansies&NoBreak;—Bernard Dieux, sleeping the long sleep in old
-St. Louis cemetery this year and a half had given him the cuttings. Over
+St. Louis cemetery this year and a half, had given him the cuttings. Over
 to the left was the Cherokee rose in whose shade he had spent many happy
 hours, reading a part of the time, more often just sitting and dreaming.
 Many a day he had sat there or in the cool quietness of the decaying
@@ -449,8 +444,7 @@ revealed in the curves of her rapidly maturing body.
 Jean looked at his daughter, his eyes half filled with joy at her warm
 beauty, half with troubled anxiety. He had seen too much of life to be
 unaware of what his child's delicate and fragile beauty might bring to
-her. At times he had almost wished she were less attractive when he
-walked with her along the streets he watched with envious, jealous eyes
+her. At times he had almost wished she were less attractive&NoBreak;—when he walked with her along the streets he watched with envious, jealous eyes
 the glances Mimi, though not yet fourteen, drew instinctively from the
 men, young and old. He was proud of her, of course&NoBreak;—many girls of
 eighteen or nineteen were not half so well formed. Yet, he feared for
@@ -480,8 +474,9 @@ and stirred it slowly. "Ugh&NoBreak;—it's all cold&NoBreak;—I don't want it!
 grimaced as she pushed the cup away. "You go down, papa, and I'll be
 ready in a few minutes."
 
-Jean took the cup but made no motion of leaving. "Mimi, we're going to
-move away from New Orleans&NoBreak;⸺"
+Jean took the cup but made no motion of leaving.
+
+"Mimi, we're going to move away from New Orleans&NoBreak;⸺"
 
 "Move away? Where? Why? Leave this old house?" the questions tumbled out
 of her mouth, her eyes now wide-awake with surprise.
@@ -491,7 +486,7 @@ more 'progressive’ town where folks get ahead faster&NoBreak;—" His words,
 despite conscious effort to sound matter-of-fact, were tinged with a bit
 of irony, with a fragment of bitterness and pain. "Your mother&NoBreak;⸺"
 
-"Stop calling her my mother!" Mimi half angrily de manded, all the
+"Stop calling her my mother!" Mimi half angrily demanded, all the
 cheerfulness gone from her voice and face. "She's only a step-mother!"
 
 "All right! All right!" Jean hastily agreed. "I can't tell you all of it
@@ -521,7 +516,7 @@ combination to the intricately devised safe called Life, Mimi thought
 for the thousandth time. Fumbling in his aimless way, living in a world
 of his own filled with ghostly figures of silken clad ladies and velvet
 garmented gentlemen&NoBreak;—Mandevilles, Marignys, de Pontalbas and
-Gayarres&NoBreak;—he would never understand nor master, bustle and hurry and
+Gayarres&NoBreak;—he would never understand nor master bustle and hurry and
 pep of the newer years.
 
 She did not consciously think these things as she dressed hurriedly, yet
@@ -546,8 +541,7 @@ uneventful days would have continued, as untouched by the outside world
 as the bayous that bordered the rushing, ever changing Mississippi.
 
 Into these quiet backwaters Mary Robertson had swept. Her coming had
-been like the digging of a channel that linked the sluggish bayou with
-the pellmell hurtling stream nearby. Mimi's mother died when she was
+been like the digging of a channel that linked the sluggish bayou with the pell-mell hurtling stream nearby. Mimi's mother died when she was
 nine. His beloved Margot gone, Jean had floundered about, terrified by
 loneliness, panic-stricken when he found himself the sole keeper and
 guardian and nurse of a perturbingly active child of nine. He felt as
@@ -580,10 +574,9 @@ mottled green.
 
 Mimi used to steal into the room in her night-dress and crouch in the
 shadows back of the door and watch him, fascinated by his varying moods.
-One thing only was constant, as soon as his glass was emptied Jean
+One thing only was constant&NoBreak;—as soon as his glass was emptied Jean
 reached down, hooked the first two fingers of his right hand in the
-handle of the gallon container. Steadying it with his thumb, he raised
-the demi-john up and over with a flip until its bowl rested on his
+handle of the gallon container. Steadying it with his thumb, he raised the demijohn up and over with a flip until its bowl rested on his
 biceps. Pouring his glass full, Jean lowered the jar to the floor again.
 The process was repeated at regular intervals. In time Jean's head would
 sink lower and lower until it rested on the table, his arms his only
@@ -597,8 +590,9 @@ of her own Chicago. Even to herself she sternly denied that this had
 caused her interest in Jean to grow. Her father had used his earnings as
 a physician to speculate in real estate. Through shrewd and clever means
 he had accumulated considerable wealth in Chicago's fast-growing Negro
-settlement on the south side, and this wealth had given him great
-political power among his people. Mary Robertson had no recollection of
+settlement on the south side, and this wealth had given him great political power among his people.
+
+Mary Robertson had no recollection of
 a time when she did not hear from morning to night endless discussions
 of money and of politics. If her father was not talking of the sums he
 had made or expected to make from this piece of property or through that
@@ -619,11 +613,10 @@ Jean, floundering in the abyss of sorrow, was, in his more sober
 moments, beginning to develop a new fear when he met Mary Robertson&NoBreak;—an
 apprehension regarding Mimi.
 
-"I'm a poor excuse for a father, *chérie,"* he told her a score of times a
+"I'm a poor excuse for a father, *chérie,*" he told her a score of times a
 day despite her sincere protestations that he was the best father any
 girl ever had. "Here I am, drinking every night until I'm beastly drunk
-and forgetting Margot would want me to brace up for your sake. I'm no
-good at all you'd be better off if I were dead, too."
+and forgetting Margot would want me to brace up for your sake. I'm no good at all&NoBreak;—you'd be better off if I were dead, too."
 
 Here he would pause for the denial of his words which Mimi never failed
 to furnish. He would listen comfortably while she pointed out his
@@ -651,8 +644,7 @@ neglect.
 He resisted sturdily and successfully her slightly less than tactful
 suggestions that more modern business methods be installed.
 
-"No, Mary, I don't want a big business&NoBreak;—then I'd be only a slave to it,
-just a creature run this way or that by the machine I've created. I get
+"No, Mary, I don't want a big business&NoBreak;—then I'd be only a slave to it&NoBreak;—just a creature run this way or that by the machine I've created. I get
 my living as things are&NoBreak;—and I'm satisfied."
 
 She was too wise to pursue the matter further but his adamant resistance
@@ -688,7 +680,7 @@ belonged.
 To the marriage there arose storms of protest from the relatives and
 friends of both Mary and Jean. He was alternately reviled and pitied for
 marrying an outsider, one who, though respectable and worthy, yet was
-not of Creole blood. "*Le pauvre Jean,"* they wailed, "grief and drink
+not of Creole blood. "*Le pauvre Jean,*" they wailed, "grief and drink
 have weakened his understanding." From Mary's relatives, her father in
 particular, there came an outburst that overshadowed the protest of
 Jean's friends as a tornado outsweeps the gentle breeze of a woman's
@@ -795,8 +787,7 @@ couldn't understand if you tried."
 
 Had Jean sought the manner which most surely would infuriate Mary, he
 could have found none so efficacious as this. Slowly at first, then with
-increasing vigour, she argued, pleaded with him, scorned or ridiculed
-his easygoing ways. She found him adamant and her irritation rapidly
+increasing vigour, she argued, pleaded with him, scorned or ridiculed his easy-going ways. She found him adamant and her irritation rapidly
 changed to excoriation. Morning, noon and night she nagged him. She
 wrote her father, who had invested heavily in an industrial insurance
 company operated by Negroes in Atlanta. His judgment vindicated, Mr.
@@ -819,14 +810,15 @@ the proprietors and waiters and the regular patrons knew of his Negro
 blood. He and Mary had gone once or twice until slight but unmistakable
 hints had been given him that he was welcome but his wife&NoBreak;—"We are most
 sorry but our American guests, on whose continued patronage we are
-largely dependent, object to *une femme de couleur."*
+largely dependent, object to *une femme de couleur.*"
 
 There were stormy, very stormy scenes. Jean, his white hair and waxed
 moustache and goatee bristling, his face an apoplectic crimson, refused
 to listen to the profuse apologies, strode, shoulders back, head high in
 the air, from the places, vowing "never again to darken your doors,
-sir!" This vow he kept and the old places knew him no more. Of greater
-moment, even, were the changes in the Creole quarter. The old families
+sir!" This vow he kept and the old places knew him no more.
+
+Of greater moment, even, were the changes in the Creole quarter. The old families
 were dying off, poverty was forcing others to sell their homes. One by
 one the old houses were razed by boisterous, unfeeling house-wreckers
 and in their places were going up cheap, viciously plain and garishly
@@ -850,18 +842,17 @@ day. "I can't stand to see the changes any longer&NoBreak;—it's too much like
 watching at the bedside of a dearly loved one who rapidly wastes away
 from a loathsome disease."
 
-Then did Mimi know they would someday soon leave New Orleans never to
+Then did Mimi know they would some day soon leave New Orleans never to
 return. The prospect at times frightened her&NoBreak;—at times, with the
 venturesomeness of eager youth, she looked forward to new faces, new
 scenes, new experiences. …
 
-"Good morning, Mme. Daquin," was Mimi's greeting to her stepmother as
-she entered the dining-room and slipped into her place at the table.
+"Good morning, Mme. Daquin," was Mimi's greeting to her step-mother as she entered the dining-room and slipped into her place at the table.
 
 "Morning? It's nearer afternoon," acidulously replied Mme. Daquin. Jean
 winced and looked appealingly at Mimi.
 
-"You're as shiftless and slow as your father" continued Mary. "You know
+"You're as shiftless and slow as your father," continued Mary. "You know
 we'll be busy as can be with packing all this junk your father insists
 we take to Atlanta&NoBreak;⸺"
 
@@ -891,11 +882,11 @@ he has sent his cheque for the house he's giving us and it's all ready
 for us to move into&NoBreak;⸺"
 
 "But what about this house?" Jean broke in, panic in his voice at the
-unexpected imminence of quitting his beloved New Orleans forever.
+unexpected imminence of quitting his beloved New Orleans for ever.
 
 "I've seen to that, too," Mary answered methodically but, withal, a note
 in her voice of pride in her own far-sightedness and efficiency.
-"Laroux, the realestate man on Canal Street, telephoned me yesterday
+"Laroux, the real-estate man on Canal Street, telephoned me yesterday
 he's found a buyer&NoBreak;—a company that plans to build an apartment house
 here&NoBreak;—and Laroux tells me he'll be ready to close the deal by the end
 of the week."
@@ -905,12 +896,13 @@ of the week."
 "Yes, sell *this* house," affirmed Mary before Jean could reply. "I can't
 for the life of me see why you are so crazy about these draughty,
 moth-eaten old places. If I had the money I'd tear all of them down,
-build nice, modern places and make ten-twenty times the money off of
+build nice, modern places and make ten&NoBreak;—twenty times the money off of
 them."
 
 Before Jean could speak Mary swept conqueringly from the room. Mimi
-slipped her hand into Jean's and squeezed it comfortingly, the pair of
-them too full for speech. Ignoring the dreaded telegram, Jean and Mimi
+slipped her hand into Jean's and squeezed it comfortingly, the pair of them too full for speech.
+
+Ignoring the dreaded telegram, Jean and Mimi
 left the cool shadows of the house for the cheery brightness of
 sun-swept Dumaine Street. Oblivious of passers-by, answering salutations
 and the greetings of friends methodically, they walked slowly through
@@ -935,7 +927,7 @@ wishes count?"
 
 Their reveries were unbroken until they heard a noise behind them. From
 beyond a pile of "ovens" a silver crucifix flashed in the sunlight,
-raised high above the tombs. Soon the cortége appeared, winding its slow
+raised high above the tombs. Soon the cortège appeared, winding its slow
 way through the tortuous maze of irregularly built tombs, the "Chant for
 the Dead" rolling out on the still air in lugubrious and chilling
 melody, rising or dropping as the tombs opened or closed in about the
@@ -945,19 +937,16 @@ and Mimi saw it raised high on a level with the crucifix. They stood
 hand in hand until the chanting died down in the distance.
 
 "Mimi, that's how I feel to-day," said Jean softly. "Leaving New
-Orleans, the old houses, the old friends&NoBreak;—it makes me feel as though it
-were I in that coffin "
+Orleans, the old houses, the old friends&NoBreak;—it makes me feel as though it were I in that coffin&NoBreak;⸺"
 
 "Papa, why don't you put your foot down?" burst out Mimi; "tell Mme.
-Daquin you just won't go&NoBreak;—let her go on back to Chicago if she dosen't
-like it&NoBreak;—and you and I stay here and be happy?"
+Daquin you just won't go&NoBreak;—let her go on back to Chicago if she doesn't like it&NoBreak;—and you and I stay here and be happy?"
 
 "It's too late now, *petite* Mimi," he answered. "My word's been
 given&NoBreak;—they're tearing down so many of the old houses&NoBreak;—my old friends
 are dying off, one by one&NoBreak;⸺"
 
-"But you're not old! You're only fifty-two, yet you talk as though you
-were a hundred "
+"But you're not old! You're only fifty-two, yet you talk as though you were a hundred&NoBreak;⸺"
 
 "Sometimes I feel a hundred&NoBreak;—a thousand. Oh, well, I've made my
 decision and I'll stick to it. It wasn't about that I wanted to talk
@@ -997,8 +986,7 @@ could from the embarrassments that blood can bring you."
 want to tell you of some of the stock from which we Daquins come. It's a
 record we're proud of&NoBreak;—we've helped build this Louisiana of ours&NoBreak;—much
 of what we did's been forgotten but it's there, just the same. I'm
-telling you, for when you run up against hard situations later on in
-life and we all do&NoBreak;—the knowledge of what's back of you will give you
+telling you, for when you run up against hard situations later on in life&NoBreak;—and we all do&NoBreak;—the knowledge of what's back of you will give you
 strength and courage."
 
 Mimi said nothing. Jean went on.
@@ -1013,7 +1001,7 @@ sickness and discomfort. Soon after Madeline Hachard&NoBreak;—who called
 herself 'Hachard de St. Stanislas' after she took the veil&NoBreak;—and the
 others opened the doors of their convent, there was need of wives for
 the young men of character and means. Girls of good family were sent to
-the colony&NoBreak;—*les filles a la cassette* they were called. From these
+the colony&NoBreak;—*les filles à la cassette* they were called. From these
 matings sprang many of the great families of Louisiana&NoBreak;—and to one of
 them you and I owe our being. From her who nearly two hundred years ago
 took the long and perilous voyage there comes down to us a path&NoBreak;—at
@@ -1033,7 +1021,7 @@ of whom the less said, the better. Like two great rivers from the same
 mother source, plunging, roaring, or gently purling they flow&NoBreak;—parallel
 much of the way, touching at others, then springing apart to seek their
 way through diverse lands. We of the so-called coloured branch&NoBreak;—many of
-our ancestry of the proud *gens de coleur libre*&NoBreak;—we too have had a large
+our ancestry of the proud *gens de couleur libre*&NoBreak;—we too have had a large
 share in making Louisiana what it is to-day."
 
 "Tell me about some of them, Jean," demanded Mimi eagerly. "Tell me of
@@ -1117,14 +1105,15 @@ They hurried to the gates and home.
 "Remember it&NoBreak;—take comfort in it when you're depressed.&NoBreak;—You're a
 beautiful child&NoBreak;—you'll be a more beautiful woman," he added. "You've
 warm blood in your veins&NoBreak;—the warmth of old, old wine. Here you'd be
-safe but away from New Orleans I don't know&NoBreak;—I don't know. I hope all
+safe but away from New Orleans&NoBreak;—I don't know&NoBreak;—I don't know. I hope all
 will be well with us." 
 
 # Chapter III
 
 Under the efficient management of Mme. Daquin, it was not long before
-they became adjusted physically to their new surroundings in Atlanta. "I
-wish you'd stop calling me 'Madam Daquin,'" she querulously demanded one
+they became adjusted physically to their new surroundings in Atlanta.
+
+"I wish you'd stop calling me 'Madam Daquin,'" she querulously demanded one
 day of Mimi. "I don't want people here being reminded constantly we're
 outsiders or think we're trying to put on airs. Call me 'Mrs. Daquin’ or
 'mamma,’ or, if you insist on being high-toned, call me 'mother.'"
@@ -1145,10 +1134,10 @@ or visible protest. She submitted and that was all.
 what's her name?" On being told she went on: "Mimi? How very cute. Just
 like a stage name or opera."
 
-"That's where it does come from. La Bohème. Do you know the opera?" Mimi
+"That's where it does come from. *La Bohème.* Do you know the opera?" Mimi
 assured her.
 
-"No, I can't say I do no, I don't believe I know that one," Mrs. Hunter,
+"No, I can't say I do&NoBreak;—no, I don't believe I know *that* one," Mrs. Hunter,
 somewhat embarrassed, answered. She did not feel altogether sure that
 Mimi wasn't trying either to poke fun at her or test her learning.
 
@@ -1159,7 +1148,7 @@ Yet not sure of herself, Mrs. Hunter felt it necessary that she justify
 herself before this queer infant.
 
 "We don't get much chance here to see good plays or hear such music as
-comes this way. The only play I've seen was "Ben Hur and Mr. Hunter has
+comes this way. The only play I've seen was 'Ben Hur' and Mr. Hunter has
 never forgiven me for climbing up the back stairs to the peanut gallery
 at the Grand Opera House where the coloured people sit. That was grand,
 though, and almost worth the quarrel I had with Mr. Hunter about going."
@@ -1219,9 +1208,7 @@ I'm dead,'" she somewhat incorrectly quoted. "But my husband and his
 daughter, they're Catholics&NoBreak;⸺"
 
 "Oh, indeed!" exclaimed Mrs. Hunter, her eyebrows making a rapid ascent
-until they seemed to mingle with the hairs that straggled down from
-beneath her elaborate coiffure. Mrs. Hunter's ears were not so keen as
-Mrs. Plummer's the news regarding the religious beliefs of the Daquins
+until they seemed to mingle with the hairs that straggled down from beneath her elaborate *coiffure*. Mrs. Hunter's ears were not so keen as Mrs. Plummer's&NoBreak;—the news regarding the religious beliefs of the Daquins
 had not reached her. Now she uttered the exclamation as though Mrs.
 Daquin had said: "My husband and his daughter have leprosy!" or "They
 suffer from epileptic fits."
@@ -1239,8 +1226,7 @@ husband following her lead.
 
 
 
-"My dear, on Tuesday of next week I'm entertaining my club, the
-Fleurde-Lis&NoBreak;—Mr. Hunter calls it 'the eating brigade’ but that's
+"My dear, on Tuesday of next week I'm entertaining my club, the Fleur-de-Lis&NoBreak;—Mr. Hunter calls it 'the eating brigade’ but that's
 because he's jealous, we don't let any men attend our affairs except
 once a year. You must come, for there you'll meet the right
 people&NoBreak;—it's fatal to get mixed up with the wrong crowd," she smilingly
@@ -1258,7 +1244,7 @@ the words shut off as they were about to be said but knew the flood
 would not be long in coming. She was right.
 
 "What are you and Mimi going to do about attending church, Jean?" began
-Mrs. Daquin. "There's no coloured Catholic church here and you saw from
+Mrs. Daquin. "There's no coloured Catholic church here&NoBreak;—and you saw from
 Mrs. Hunter's manner that&NoBreak;—er&NoBreak;—well, we aren't going to get along as
 well here as we might if&NoBreak;—" The abrupt ending of her uncompleted
 sentence and the eloquent silence which followed it were sufficient.
@@ -1304,8 +1290,7 @@ elaborately. She spent an hour arranging her hair in the style of the
 day, brushed back from the forehead high over a "rat" that made her head
 appear as though soldiers had thrown up breastworks, carefully smoothed
 over. From behind this amazing rampart peeped coyly a lacy hat perched
-perilously on the back of the head. Mrs. Daquin's modified leg o'-mutton
-sleeves, her lightly fitting waist with high neck supported by
+perilously on the back of the head. Mrs. Daquin's modified leg-o'-mutton sleeves, her tightly fitting waist with high neck supported by
 whale-bone stays, her long skirt flaring wide and with a train were all
 of the latest design, as were the half-mittens of black lace from which
 Mrs. Daquin's fingers, short and round, emerged shyly like little fat
@@ -1323,18 +1308,15 @@ else's arrival prior to her own.
 
 She was not wrong. In the warm April afternoon the door and windows were
 open. As they ascended the steps there floated out to them the hum of
-well-bred voices, pitched at just the right angle. Mrs. Hunter rushed to
-greet them and from the sudden stilling of the animated conversation
+well-bred voices, pitched at just the right angle. Mrs. Hunter rushed to greet them&NoBreak;—and from the sudden stilling of the animated conversation
 Mimi knew the talk had been about her step-mother and herself. They were
 conducted around the large living-room and presented to each of the
 carefully dressed women who sat in a circle whose circumference was only
-a little less than that of the room. "Pleased to meet you's" "Happy to
-form your acquaintance's," "My compliments" and "How do you do's"
+a little less than that of the room. "Pleased to meet you's," "Happy to form your acquaintance's," "My compliments" and "How do you do's"
 greeted Mrs. Daquin; "What a pretty little girl's," and "How cute's"
 were Mimi's portion.
 
-The ordeal ended, Mrs. Daquin subsided into a chair near Mrs. Hunter's
-standing approximately at the point where they had started on their
+The ordeal ended, Mrs. Daquin subsided into a chair near Mrs. Hunter's, standing approximately at the point where they had started on their
 circumnavigation of the room. The buzzing conversation began again. Mimi
 listened to the exchange of recipes and ideas, discussions of the best
 manner in which jams and jellies and rolls should be prepared, gentle
@@ -1353,7 +1335,7 @@ itself startlingly with her own observation.
 A slender, very slender, woman with lips which she pressed together
 closely whenever she began or ended a sentence was talking.
 
-" … it seems Mrs. Adams has been going to the Grand Opera House and
+“ … it seems Mrs. Adams has been going to the Grand Opera House and
 buying seats in the orchestra, 'passing’ for white, and seeing all the
 plays that've been coming here. Well, the other day, as she was going
 in, some coloured person saw her and went and told the manager. She
@@ -1398,7 +1380,7 @@ simply, taking Mimi's hand.
 
 Through the buzz of conversation, through the games of flinch (these
 gentle ladies got a delicious sense of near-wickedness from this simple
-game played with pasteboard cards which were not playing-cards), even
+game played with pasteboard cards which were *not* playing-cards), even
 through the stir created by the announcement that refreshments would be
 served in the dining-room, Mimi and Hilda sat there and talked. They
 began with questions of each other, about school, about their childhood,
@@ -1473,7 +1455,7 @@ doesn't want to."
 
 "Does he know you're&NoBreak;—that you like him so?" asked Mimi.
 
-"Ooh-no!" gasped Hilda. "But he *is* different⸺" she ended. …
+"Ooh&NoBreak;—no!" gasped Hilda. "But he *is* different&NoBreak;⸺" she ended. …
 
 That night Mimi told Jean of the things she had seen and heard during
 the afternoon. To her piquant recital of the things said and done and to
@@ -1486,8 +1468,7 @@ could see the women and their mannerisms, he listened eagerly.
 adored Atlanta&NoBreak;—reminded her of her Chicago&NoBreak;—and so different from
 that sleepy old New Orleans!" Mimi grimaced. …
 
-"I'm happy you've found Hilda," Jean told her. "You need the
-companionship of young people when you're as old as I it won't be so
+"I'm happy you've found Hilda," Jean told her. "You need the companionship of young people&NoBreak;—when you're as old as I it won't be so
 easy to find somebody whose ideas fit in with your own."
 
 "How are things going at the office?" asked Mimi, remembering that she
@@ -1546,7 +1527,7 @@ when with her own people.
 "Her own people." The phrase interested her. In New Orleans she had
 thought all people were hers&NoBreak;—that only individuals mattered. But here
 there were sharp, unchanging lines which seemed to matter with
-extraordinary power. This one was white that one black. Even though the
+extraordinary power. This one was white&NoBreak;—that one black. Even though the
 "white" one was swarthy while the "black" one might be as fair as the
 whitest of the white.
 
@@ -1557,8 +1538,7 @@ churches attended in the main only by coloured people who were mulattoes
 or quadroons, others only by those whose complexions were quite dark. At
 Mrs. Hunter's the uniform lightness of skin had impressed itself upon
 her. And when she had sought to make overtures to Mrs. Plummer's girl,
-Iwilla (Mrs. Plummer had told Mrs. Daquin proudly her daughter had a
-Biblical name it was taken from the verse, "I will arise and go unto my
+Iwilla (Mrs. Plummer had told Mrs. Daquin proudly her daughter had a Biblical name&NoBreak;—it was taken from the verse, "I will arise and go unto my
 Father"), Mrs. Plummer had called her child into the house and Mimi had
 heard her being scolded: "How many times I got to tell you to leave
 these yaller children alone? First thing you know, you'll be coming home
@@ -1657,7 +1637,7 @@ soon evaporated in the warm surge of reconciliation.
 This very friendship in a manner prevented Mimi's acceptance into the
 fold of complete conformity. Mrs. Adams was invited to all the parties
 and she in turn did her share of entertaining. But always there was an
-air of detachment in her social relations she seemed merely to be going
+air of detachment in her social relations&NoBreak;—she seemed merely to be going
 through the motions of things which did not greatly interest her, if
 indeed she did not derive a kind of quiet amusement from the frantic
 efforts to out-entertain each other.
@@ -1709,7 +1689,7 @@ And in combination with these reminders of tropic warmth and colour was
 Mimi's air, piquant, vaguely mysterious and seductive. Not that she was
 aware of all this, nor did she do other than laugh when Hilda compared
 her to some other girl, always to the disparagement of the other one.
-There were other pretty ones several of them, in fact, more beautiful
+There were other pretty ones&NoBreak;—several of them, in fact, more beautiful
 than Mimi. Yet, none of them possessed the combination which was hers
 and, not having lived in Atlanta all her life and thus newer to the eye,
 Mimi without apparent volition drew to her side most of the younger men.
@@ -1736,7 +1716,7 @@ of him to Hilda.
 "I don't think much of your friend, Hilda," she said. "He didn't say
 anything and he seems to have an awfully good opinion of himself."
 
-"No&NoBreak;—No, Mimi, you mustn't say that," Hilda quickly defended him.
+"No&NoBreak;—no, Mimi, you mustn't say that," Hilda quickly defended him.
 "That's just his way&NoBreak;—you just wait until you know him and you'll think
 differently."
 
@@ -1745,7 +1725,7 @@ almost sure I don't want to know him."
 
 "It's too bad he's going away. He told me his father's going to let him
 go away and work this summer and then enter school up North next fall.
-Oh, dear! I don't know what I'll do he thinks I'm nothing but a little
+Oh, dear! I don't know what I'll do&NoBreak;—he thinks I'm nothing but a little
 girl but he's only seventeen and I'm going on fifteen."
 
 The despair of unrequited love in her voice&NoBreak;—and what pangs of love can
@@ -1803,9 +1783,7 @@ shouted, more angry than ever as he felt the realization coming to him
 that he had stirred up an argument which might not end as easily as he
 had supposed.
 
-"Come on back, lady," a voice from the rear called.
-
-"'Tain't no use having no argument and he's got the law on his side."
+"Come on back, lady," a voice from the rear called. "'Tain't no use having no argument and he's got the law on his side."
 
 This unasked-for advice only served to make Mrs. Daquin and Mimi, who
 remained silent but who longed to join the argument, more adamant.
@@ -1813,7 +1791,7 @@ remained silent but who longed to join the argument, more adamant.
 "You want me to stop the car and call a cop?" her tormentor queried
 belligerently.
 
-"You can do whatever you please I will not move!" was her answer. …
+"You can do whatever you please&NoBreak;—I will not move!" was her answer. …
 
 Muttering something about "biggity niggers," the conductor retreated to
 the rear of the car, defeated.
@@ -1834,7 +1812,7 @@ chance in the courts." …
 
 On another occasion one of Jean's associates whose skin was brown but
 whose wife's was fair, assisted his own wife in boarding a car. A crowd
-of whites jumped down from the vehicle and pummeled him viciously before
+of whites jumped down from the vehicle and pummelled him viciously before
 his wife could explain that she too was a Negro. …
 
 Jean bought for their use a horse and surrey and thereafter they never
@@ -1887,8 +1865,7 @@ of unemployment had caused a marked loafing of whites and Negroes
 followed by a long series of petty crimes. Saloons and dives and "social
 clubs" sprang up like mushrooms and throve. A bitter political campaign
 was waged, its central issue the question of disenfranchisement of
-Negroes and "Negro domination." A play, "The Clansmen," a distorted
-picture of Reconstruction filled with venom and hatred, came to Atlanta
+Negroes and "Negro domination." A play, "The Clansman," a distorted picture of Reconstruction filled with venom and hatred, came to Atlanta
 and stayed during this time of strain, and whipped into fury bitterness
 between white and black. Some crimes against women were reported, others
 were not chronicled. A man named Turnadge committed a crime terrible in
@@ -1915,8 +1892,7 @@ he looked grimly at Jean and demanded, in what was almost a snarl: "What
 do you want, Daquin?"
 
 "I came to see you about some notes, Mr. Stewart," Jean answered,
-troubled, "but&NoBreak;—I wonder why you've changed you're usually so pleasant
-and today you're&NoBreak;—why, you're&NoBreak;⸺"
+troubled, "but&NoBreak;—I wonder why you've changed&NoBreak;—you're usually so pleasant and to-day you're&NoBreak;—why, you're&NoBreak;⸺"
 
 "There's reason enough, Daquin. You've read the papers. Why don't you
 better-class Negroes do something to stop your criminals from attacking
@@ -1987,8 +1963,7 @@ of dynamite and none of us can tell when some fool's liable to set it
 off. We can only hope for the best," Mr. Stewart ended piously.
 
 Jean did not know that after he had left the bank, having forgotten the
-business matter which had brought him there, so engrossed had he become
-in his conversation that a little group of men had gone to the cashier's
+business matter which had brought him there, so engrossed had he become in his conversation, that a little group of men had gone to the cashier's
 desk and demanded that Mr. Stewart tell them what Jean had said. This
 Mr. Stewart did not do&NoBreak;—he did not know how Jean's words and thoughts
 might be taken. …
@@ -2014,7 +1989,7 @@ what do those matter in the long run? Why can't people be just people
 and stop all this meanness?"
 
 "That isn't the point right now, Mimi," he explained. "I suppose it's
-silly but I'm worried&NoBreak;—this thing's mighty serious, and it may be you
+silly but I'm worried&NoBreak;—this thing's mighty serious and it may be you
 and I and the rest of us may see some pretty dark scenes. Oh, why did I
 ever leave New Orleans? I'd never have had all this trouble&NoBreak;—at least,
 it wouldn't have been so terrifying&NoBreak;⸺"
@@ -2033,8 +2008,8 @@ of the wild orange, the honeysuckle, the roses, fragrant pines. He could
 close his eyes and see the delicate pink and white of the oleanders,
 could hear the soft-throated cries of the hucksters, many of them with
 huge gold ear-rings and brilliantly coloured dresses, their heads bound
-with gay headkerchiefs. *"Belles des figues!* *Belles des figues!* 
-*Pralines, pistache! Pralines, Pacanes!"* they called. A violent nostalgia assailed
+with gay headkerchiefs. "*Belles des figues! Belles des figues!
+Pralines, pistache! Pralines, Pacanes!*" they called. A violent nostalgia assailed
 him, its accompaniment a bitter distaste for the harsh scenes of his new
 home. …
 
@@ -2103,7 +2078,7 @@ inflamed with the news stories she had read, she screamed. Someone
 telephoned for the police. Newspapers got wind of the story, rushed
 "extras" on the street bearing letters five inches high, "ANOTHER WOMAN
 ASSAULTED." Before the police could reach her house, the woman
-telephoned it was all a mistake she had only been hysterical. In the
+telephoned it was all a mistake&NoBreak;—she had only been hysterical. In the
 meantime, too late to be stopped, presses had begun to rumble and roar
 and belch forth flaming sheets of alarm, the ink smearing in its
 freshness. Others followed, "SECOND ASSAULT," "THIRD ASSAULT," "FOURTH
@@ -2150,8 +2125,7 @@ A Negro was seen walking down Marietta Street, one of the five
 thoroughfares focusing in Five Points, unaware apparently of the scene
 he was approaching. Mimi saw him and wanted to shout a warning to him.
 It would have been fruitless&NoBreak;—the roar was too great and her voice
-would have been as the falling of a single drop of water on the shore
-while nearby boomed the surf. It would have been almost suicidal&NoBreak;—the
+would have been as the falling of a single drop of water on the shore while near-by boomed the surf. It would have been almost suicidal&NoBreak;—the
 pack might easily have turned on them. Nevertheless she wanted to cry
 out to this unknown man to flee. It was too late. One man in the crowd
 spied him just as Mimi saw him, just as she uttered a little scream of
@@ -2174,13 +2148,13 @@ words, "I too am a Negro!" …
 
 "Come on, Mimi, we've got to get out of this!"
 
-Jean's words made her uncover her face. From nearby Decatur Street,
-thoroughfare of saloons and dives, of pawn-shops and rooming-houses, of
+Jean's words made her uncover her face. From near-by Decatur Street,
+thoroughfare of saloons and dives, of pawnshops and rooming-houses, of
 cheap restaurants and tailor shops, there came the crash of breaking
 glass.
 
 "They're breaking into the pawnshops to get weapons," was Jean's correct
-conjecture. Here&NoBreak;—there everywhere the howling mobs rushed. Street cars
+conjecture. Here&NoBreak;—there&NoBreak;—everywhere the howling mobs rushed. Street cars
 were stopped, Negroes pulled from them, stabbed, kicked, beaten to
 death. Few shots were fired&NoBreak;—the quarters were too close&NoBreak;—some member
 of the mob might get hurt.
@@ -2216,7 +2190,7 @@ peered into his face in the dim light.
 
 In terror, Jean lapsed into French.
 
-*"Mon Dieu!"* he cried, in dismay.
+"*Mon Dieu!*" he cried, in dismay.
 
 "'Scuse me, brother! I thought you were a nigger!" apologized Jean's
 tormentor, handing Jean his hat. …
@@ -2239,8 +2213,7 @@ the Negro turned down Auburn Avenue and soon was lost in its shadows. …
 The mob rushed up, gathered around the victim, peered indecisively down
 the street where the Negro had fled, discussed and voted against
 following him as the street led to the Negro section. A cry went up.
-Another victim had been sighted. Off it sped its death cry again in full
-volume. Down the street and home scurried Jean and Mimi, weak with
+Another victim had been sighted. Off it sped, its death cry again in full volume. Down the street and home scurried Jean and Mimi, weak with
 fright and the horror of the scenes they had witnessed. …
 
 All during Sunday and Monday the three remained at home. Reports came to
@@ -2416,10 +2389,9 @@ Mrs. Lewis? Yes, it's sad, in a way, to see our little Mimi become a
 young woman right before your very eyes. Yes, she did look nice … and
 she's a dear&NoBreak;—Mr. Daquin and I adore her.&NoBreak;—Oh, thank you so much, Mr.
 Thompson.&NoBreak;—Where's Mrs. Thompson?&NoBreak;—There she is! My dear, that was a
-beautiful gift you sent. I was just thanking your husband for it but I
-want to thank you both. …
+beautiful gift you sent. I was just thanking your husband for it but I want to thank you both. …"
 
-"Here, there, everywhere Mrs. Daquin nodded or flung a cheerful,
+Here, there, everywhere Mrs. Daquin nodded or flung a cheerful,
 religiously proper phrase. Jean and Mimi owe all this to me, she was
 thinking. It was I who brought them into a civilized community. …
 
@@ -2459,8 +2431,7 @@ Carl grinned.
 turned away.
 
 Hilda had stood there, saying nothing, but fighting to keep her eyes
-free from tears. She felt the electrical current that flashed between
-the two of her friends heavily charged with antagonism&NoBreak;—but Hilda was
+free from tears. She felt the electrical current that flashed between the two of her friends&NoBreak;—heavily charged with antagonism&NoBreak;—but Hilda was
 too wise to let that ill feeling reassure her. His five years’ absence
 had not changed Carl&NoBreak;—she knew he cared no more for her now than he did
 then. And here was Mimi, the only girl with whom she had ever felt
@@ -2472,8 +2443,7 @@ reassurances of herself Hilda felt the first bitterness in her heart
 against her friend, the first twinges of jealousy. Her pride was hurt,
 it was true, but beneath that and far deeper was the pain caused by the
 sudden realization that Carl had never been, was not now, and never
-would be interested in her. She wanted to cry, to dash madly through the
-woods nearby, to get away from everybody and everything and cry until no
+would be interested in her. She wanted to cry, to dash madly through the woods near-by, to get away from everybody and everything and cry until no
 more tears would come.
 
 All this raced through her mind at Mimi's words. She smiled bravely.
@@ -2568,9 +2538,7 @@ time?" Mimi found herself taking delight in siding with Mr. Hunter
 against Carl.
 
 "I don't know," Carl answered, a faint note of bafflement, almost of
-despair, creeping into his voice. "All my life I've been just what you
-called me a kicker. I've tried to conform&NoBreak;—but all the time I find
-myself saying: 'Is that so?’ when some greybeard starts to lecture me.
+despair, creeping into his voice. "All my life I've been just what you called me&NoBreak;—a kicker. I've tried to conform&NoBreak;—but all the time I find myself saying: 'Is *that* so?' when some greybeard starts to lecture me.
 And most of the things that everybody accepts as axiomatic, as truths
 never to be questioned, seem to me false and absolutely without value.
 In college I ran across a passage one day from Spinoza that fits it
@@ -2600,15 +2568,13 @@ something fine about it. The burden of the conversation of the other
 boys of her acquaintance usually was: "When I'm making such-and-such a
 number of dollars" or "When I'm a doctor and have established a big
 practice." Carl interested her much more than she had believed he would.
-Indeed, she had not thought about his interesting her. There was some,
-thing of her own spirit in his defiance of local mores, his words made
+Indeed, she had not thought about his interesting her. There was something of her own spirit in his defiance of local *mores*, his words made
 her realize just how deeply she herself had sunk into the rut of
 conventional standards.
 
 "But why can't you write or do whatever you want to do and at the same
 time work in your father's insurance business?" she asked
-sympathetically. "We're living in a material world&NoBreak;—money is
-necessary&NoBreak;—and you don't have to sell your soul simply to earn a
+sympathetically. "We're living in a material world&NoBreak;—money *is* necessary&NoBreak;—and you don't have to sell your soul simply to earn a
 living, do you?"
 
 "The whole thing gives me a pain and I hate it&NoBreak;—I hate it!" was his
@@ -2651,7 +2617,7 @@ was maliciously trying to take Carl&NoBreak;—her, Hilda's, Carl&NoBreak;—awa
 her. She knew this wasn't true, she hated herself for her distrust of
 her friend. But back she went each time to that same distrust which
 bordered dangerously near hatred. It was like meeting a person afflicted
-with some facial or bodily affliction, a harelip or a glass eye,
+with some facial or bodily affliction, a hare-lip or a glass eye,
 determining not to notice the deformity, yet fascinatedly unable to keep
 one's gaze from returning to the very thing one determined not to watch.
 
@@ -2674,16 +2640,14 @@ other side of the shield?"
 
 "That's the only reason I came back here," Carl eagerly replied, the
 look of morbid unrest changing quickly to one of alert cheerfulness.
-"When I get most pessimistic about our own folks all I need to cheer me
-up is to look at unhappiness of white people. You ever notice that no
+"When I get most pessimistic about our own folks all I need to cheer me up is to look at the unhappiness of white people. You ever notice that no
 matter how hard the luck he may be in, the Negro can laugh and sing and
 forget all his worries? They call it shiftlessness and laziness but,
 Lord, when I see the terribly unhappy way these white people live, so
 busy making money and keeping 'the nigger in his place,’ I think we're
 mighty well off. Say, would you like to go with me sometime to a
 camp-meeting or some of these other places where you'll see the thing
-that's kept the Negro from being wiped out&NoBreak;—this thing they call
-'spirit’ or 'soul of the race'?"
+that's kept the Negro from being wiped out&NoBreak;—this thing they call 'spirit’ or 'soul' of the race?"
 
 "I'd love to," answered Mimi as they walked back towards where Hilda was
 sitting. Hilda was able to manage a smile but Mimi noticed all during
@@ -2711,8 +2675,7 @@ spontaneous humanity of the people of whom she was now a part. In New
 Orleans she had been stirred by the music which had a distinctive Negro
 note but which had been influenced to a definite extent by French songs
 that made it a sort of Africanized French. Here she felt much more
-vividly the rhythmic surge and sweep of the Negro music untouched by
-other influences the ecstatic pouring forth of melodies that often were
+vividly the rhythmic surge and sweep of the Negro music untouched by other influences&NoBreak;—the ecstatic pouring forth of melodies that often were
 not melodies but a wild and intoxicating thing that made little chills
 run up and down her spine and filled her eyes with tears. With Carl she
 came upon new phases of this life in out-of-the-way places which had
@@ -2727,7 +2690,7 @@ poignantly simple melody so strange she thought herself yet asleep.
 Drawn by the music, she dressed hastily and hurried to see from whence
 it came. In the street a strange sight met her eyes. A crowd of Negro
 convicts, clad in the broad-striped and ill-fitting garb of rough
-material, huge balls or iron attached to their ankles by heavy chains,
+material, huge balls of iron attached to their ankles by heavy chains,
 were tearing up the street with synchronized strokes of their pickaxes.
 Up and down the sidewalks strode the guards, sawed-off shotguns on their
 shoulders. One of these was a stalwart fellow with stooped shoulders,
@@ -2763,14 +2726,14 @@ giant metronome there came a grunting "Hunh!" as the shining points of
 the pickaxes were plunged into the red clay. There was little rhyme and
 little melody in the song, but rhythmically it was without flaw.
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 Oh, she ast me&NoBreak;—hunh!&NoBreak;—in de parlour&NoBreak;—hunh!
 
-An’ she cool me hunh!&NoBreak;—wid her fan&NoBreak;—hunh!
+An’ she cool me&NoBreak;—hunh!&NoBreak;—wid her fan&NoBreak;—hunh!
 
-An’ she whispered&NoBreak;—hunh!&NoBreak;—to her mammy-hunh!
+An’ she whispered&NoBreak;—hunh!&NoBreak;—to her mammy&NoBreak;—hunh!
 
-Mammy, I love dat&NoBreak;—hunh!&NoBreak;—dark-eyed man&NoBreak;—hunh!
+‘Mammy, I love dat&NoBreak;—hunh!&NoBreak;—dark-eyed man&NoBreak;—hunh!’
 
 Well, I ast her&NoBreak;—hunh!&NoBreak;—mammy for her&NoBreak;—hunh!
 
@@ -2786,7 +2749,7 @@ An’ de preacher&NoBreak;—hunh!&NoBreak;—made us one&NoBreak;—hunh!
 
 An’ she swore by&NoBreak;—hunh!&NoBreak;—God that'd made her&NoBreak;—hunh!
 
-She'd never love hunh!&NoBreak;—another man&NoBreak;—hunh! … 
+She'd never love&NoBreak;—hunh!&NoBreak;—another man&NoBreak;—hunh! … 
 
 :::
 
@@ -2891,8 +2854,7 @@ measuring-rod of worth in Negro preachers&NoBreak;—the worse the preacher, the
 longer the coat he wore.
 
 But they did not confine their visits to churches. Carl took her to
-parties where usually to the music of a three or four, piece orchestra
-of strings they danced or watched others dance with a lissom grace and
+parties where usually to the music of a three or four-piece orchestra of strings they danced or watched others dance with a lissom grace and
 abandon that intoxicated them like old, rare wines. Among all sorts and
 classes of their own people they rambled, oblivious of the criticism
 that came to them occasionally. The storm was rising though they did not
@@ -2938,17 +2900,18 @@ had a vibrant, warming quality, and that was enough.
 "Remember Dunbar's lines?" Carl asked. Without waiting for a reply he
 recited them softly:
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 
-Cripple Joe, de ole rheumatic, danced that flo’ frum side to middle
+Cripple Joe, de ole rheumatic, danced that flo’ frum side to middle.
+
 Throwed away his crutch an’ hopped it, what's rheumatics 'gainst a
 fiddle?
 
 Eldah Thompson got so tickled dat he lak to los’ his grace,
 
-Had to take bofe feet an’ hold 'em, so's to keep 'em in deir place,
+Had to take bofe feet an’ hold 'em, so's to keep 'em in deir place.
 
-An’ de Christuns an’ de sinnahs got so mixed up on dat flo',
+An' de Christuns an’ de sinnahs got so mixed up on dat flo',
 
 Dat I don't see how dey's pahted ef de trump had chonced to blow.
 
@@ -2981,7 +2944,7 @@ combined result of her eagerness and the speed at which Mrs. King was
 hurrying down the street so that she could keep the couple ahead within
 sight.
 
-"That girl's headed straight for trouble carrying on like that!" Mrs.
+"That girl's headed straight for trouble&NoBreak;—carrying on like that!" Mrs.
 King affirmed. "Hurry up, can't you? I want to see where they're going
 *now!*"
 
@@ -3059,7 +3022,7 @@ intended to speak with utmost casualness.
 
 "Why?" Hilda echoed. "Don't you know why?"
 
-"No&NoBreak;—I can't see⸺ Has it anything to do with Carl?" she blurted out,
+"No&NoBreak;—I can't see&NoBreak;⸺ Has it anything to do with Carl?" she blurted out,
 knowing, as she spoke, it had wholly to do with Carl.
 
 Hilda flushed and twisted her hands. Now that it was out, she felt a
@@ -3079,7 +3042,7 @@ all people ought to know there's nothing between Carl and me&NoBreak;⸺"
 
 Hilda silenced her with a raising of her hand.
 
-"Tell me truthfully&NoBreak;—Mimi&NoBreak;—is that true?"
+"Tell me&NoBreak;—truthfully&NoBreak;—Mimi&NoBreak;—is that true?"
 
 Her tone was so earnest, so appealing and fraught with apprehension,
 Mimi was startled.
@@ -3168,7 +3131,7 @@ companionship at once. She felt like a squirrel who had been madly
 racing in one of the barbarous, treadmill cages, rushing, but always
 remaining at the same point. She would give Carl to Hilda&NoBreak;—she smiled
 irrelevantly at the conceit of physically handing over to another one
-who outweighed her by many pounds and end the stupid misunderstandings
+who outweighed her by many pounds&NoBreak;—and end the stupid misunderstandings
 at one time. She smiled again at the gratification of those who had been
 gossiping about her and Carl&NoBreak;—they would smugly congratulate themselves
 that they had caused her to break off her friendship with him, little
@@ -3182,7 +3145,7 @@ mood which enabled her to answer Mrs. Daquin's elaborately casual
 bringing up of the scandal.
 
 "Oh, by the way, Mimi, I've been hearing something about you and Carl
-Hunter that doesn't sound so nice " Mrs. Daquin began.
+Hunter that doesn't sound so nice&NoBreak;⸺" Mrs. Daquin began.
 
 Mimi smiled easily at her, even encouragingly, and went on eating.
 
@@ -3208,7 +3171,7 @@ dance hall one night last week&NoBreak;⸺"
 "What of it? What of it?" Mrs. Daquin's second interrogation was almost
 a thin scream. "Jean, do you hear what your daughter is saying? She
 brazenly admits she and that Hunter boy went to a disreputable, vile
-place and then she asks: "What of it?'"
+place and then she asks: 'What of it?'"
 
 Mrs. Daquin's anger was fast mastering her, despite her previously
 determined plan to retain mastery of the situation through calmness and
@@ -3234,13 +3197,11 @@ Before Jean could reply his wife burst in upon the conversation, able no
 longer to restrain her anger.
 
 "Wrong in it? Mimi, haven't you any sense of decency at all? Even if you
-didn't do anything but what you said, think of what the neighbours will
-say! Think of what "
+didn't do anything but what you said, think of what the neighbours will say! Think of what&NoBreak;⸺"
 
 "I told my father, Mrs. Daquin, what took place, and I'm not in the
 habit of lying to him," Mimi with cold fury, her eyes flaming with
-suppressed anger, said. "Furthermore, I resent your words "even if you
-didn't do anything but what you said.'"
+suppressed anger, said. "Furthermore, I resent your words 'even if you didn't do anything but what you said.'"
 
 The two women glared at each other across the table. But Mrs. Daquin's
 anger was beyond the heeding of the danger signs in Mimi's eyes.
@@ -3254,18 +3215,15 @@ against it with such force all the blood had fled from his knuckles.
 Jean's voice held a note which even Mary in her anger could not help but
 respect and fear.
 
-"But, Jean dear," she pleaded, her tone changing miraculously, "I'm only
-thinking of our good name&NoBreak;⸺"
+"But, Jean dear," she pleaded, her tone changing miraculously. "I'm only thinking of our good name&NoBreak;⸺"
 
 "Damn your good name!" the unfamiliar Jean snapped. "I'm sick and tired
-of your petty bickering with these little folks you're so mad about
-these busybodies so worried keeping track of other people and meddling
+of your petty bickering with these little folks you're so mad about&NoBreak;—these busybodies so worried keeping track of other people and meddling
 into their affairs. As for this present matter, I want it stopped right
 here. Whether Mimi acted right or not, she's told us what's happened and
 that's enough of it. Do you hear me?"
 
-It was a long speech for Jean and it was not often that he permitted
-himself to become so angry: He did not know it but it gave him the
+It was a long speech for Jean and it was not often that he permitted himself to become so angry. He did not know it but it gave him the
 opportunity of expressing his opinion of these aliens, so different to
 those of his own New Orleans whom he missed more and more. And his
 nostalgia was none the less potent and painful because he knew that even
@@ -3295,8 +3253,7 @@ explanation but none was forthcoming. But Mrs. Daquin concluded at this
 unexpected acquiescence that there was more to the incident than
 appeared on the surface. She privately concluded that Mimi had
 effectually hoodwinked Jean and that it was fear and guilt which made
-Mimi so readily consent to the breaking off of the friendship with Carl
-…
+Mimi so readily consent to the breaking off of the friendship with Carl. …
 
 Her interview with Carl was not so easy as Mimi had supposed it would
 be. He came readily enough when she sent for him. He supposed she wanted
@@ -3313,8 +3270,7 @@ added, almost as an afterthought: "I do hate, though, the satisfaction
 we'll give these old tabbies."
 
 "But, Mimi," Carl protested, his face eloquent of the pain within,
-"Hilda's an awfully nice kid and I'm fond of her just as I'm fond of my
-own sister, Mildred. And I'd like to know who saw us at that dance so I
+"Hilda's an awfully nice kid and I'm fond of her&NoBreak;—just as I'm fond of my own sister, Mildred. And I'd like to know who saw us at that dance so I
 could take one good punch at them!" he added with bitterness.
 
 "It wouldn't do any good&NoBreak;—they'd be sure then we'd done something
@@ -3334,8 +3290,7 @@ had before. Before I came to Atlanta I never thought much about 'white
 people’ or 'coloured people.’ I just thought of people as people. And
 then came that terrible night of the riot. After that I hated all white
 people and began to think every Negro was perfect even though my common
-sense told me I was foolish. Now I begin to see the good and the bad, in
-white people and coloured people and that's something."
+sense told me I was foolish. Now I begin to see the good and the bad, in white people and coloured people&NoBreak;—and that's something."
 
 But Carl heard none of the things she was saying. He sat with his face
 in his hands, his shoulders drooping dejectedly. He raised his head as
@@ -3378,7 +3333,7 @@ periods of hope, of despair, of rage against herself, against Mimi,
 against Carl. At times she consoled herself that all affairs of this
 sort took time, that she need but wait and then her own excellencies
 would become so apparent, Carl would see how desirable it would be for
-him to follow up the opening she had made through Mimi's intercession,
+him to follow up the opening she had made through Mimi's intercession.
 
 At other times she reviled herself as a hoyden, a brazen creature, a
 person without shame. Her talk with Mimi assumed gigantic proportions as
@@ -3450,7 +3405,7 @@ talk with him again as they used to, she wanted to ramble from subject
 to subject in that comradely way which she missed now that the talks had
 been ended. The gossip which had partly led to that abrupt severance of
 their companionship had died down, though Mimi knew from experience that
-rumour, apparently dead and forgotten, was many lived and any misstep of
+rumour, apparently dead and forgotten, was many-lived and any misstep of
 the future could and would resurrect all previous reports. She knew they
 could arise again and always did, springing into life with new vigour
 like that mythical being whose name she could never remember who, thrown
@@ -3475,7 +3430,7 @@ regarding the health of those absent and those present; remarks on the
 weather, all the petty chit-chat which serves as the mucilage that holds
 together everyday social relations.
 
-Mimi maneuvred her way from the pew into the aisle, timing it so exactly
+Mimi manœuvred her way from the pew into the aisle, timing it so exactly
 that she reached the end of the seat just as the Hunters were passing up
 the aisle. She greeted them inclusively but her eyes were on Carl. He
 sought to avoid her but as his parents passed on he was left standing
@@ -3488,8 +3443,7 @@ added maliciously.
 Carl flushed and seemed anxious to escape.
 
 "Why should you see me?" he demanded, half angrily. "You practically
-told me to stay away from you just because of some silly old fools
-gossiping "
+told me to stay away from you just because of some silly old fools gossiping&NoBreak;⸺"
 
 "You know that isn't the truth," she corrected him. "But I didn't mean
 for you to avoid me as though I had some sort of contagious disease."
@@ -3500,8 +3454,7 @@ Carl's aggressiveness vanished, a tortured, hurt look in his eyes.
 the kind of friends we were, it's wisest I stay away from you
 altogether."
 
-His earnestness, for some reason she could not explain; created within
-her a vague uneasiness. He went on hurriedly before she could speak, his
+His earnestness, for some reason she could not explain, created within her a vague uneasiness. He went on hurriedly before she could speak, his
 voice lowered to prevent those near overhearing.
 
 "I've done a lot of thinking during the last few weeks and I think you
@@ -3509,17 +3462,16 @@ were right in breaking off our friendship. No, I don't mean on account
 of Hilda&NoBreak;—I wish I did care for her, it would make things easier. But I
 don't and that's all there is to it. I was happy with you, Mimi, because
 you made me content to go along and try to satisfy Dad by working. But
-now I see I was just fooling myself&NoBreak;—I never will be an insurance man "
+now I see I was just fooling myself&NoBreak;—I never will be an insurance man&NoBreak;⸺"
 
 "But, Carl, you've no right&NoBreak;—" Mimi interrupted him.
 
 "Right? What do I care about right? And who's to say what is right for
-me and what isn't? I'm no fool I know pretty well what I'm doing and I
+me and what isn't? I'm no fool&NoBreak;—I know pretty well what I'm doing and I
 know I'm a pretty rotten sort&NoBreak;—you'll know what I mean by that before
 long&NoBreak;—as soon as the anvil chorus starts on me again."
 
-"Why don't you come to see us any more, Carl? You know papa and I'll
-always welcome, you." Neither of them noticed that Mrs. Daquin had not
+"Why don't you come to see us any more, Carl? You know papa and I'll always welcome you." Neither of them noticed that Mrs. Daquin had not
 been included.
 
 "No&NoBreak;—I've caused enough talk about you already," he answered
@@ -3529,7 +3481,7 @@ For many days Mimi thought of the talk she had had with Carl. Naturally
 his mysterious statements of the talk he was certain to create piqued
 her interest. As discreetly as she could, she sought to find out what he
 referred to but with no success until Mrs. Hunter called at the Daquin
-home a week or two later and asked to speak to Mimi, alone. Mrs. Daquin,
+home a week or two later and asked to speak to Mimi, *alone*. Mrs. Daquin,
 bursting with curiosity, regretfully complied with the suggestion that
 she absent herself.
 
@@ -3546,8 +3498,7 @@ directly the question Carl's mother had flung at her.
 "Don't be frightened or worried&NoBreak;—I was so in hopes you did care for
 him. His father and I are terribly worried about him&NoBreak;—he has always
 been a restless, queer sort of a child but as long as you and he were
-friendly he seemed satisfied. Oh, yes, I know the silly talk that was
-going around." she put in as Mimi started to speak, "but nobody who
+friendly he seemed satisfied. Oh, yes, I know the silly talk that was going around," she put in as Mimi started to speak, "but nobody who
 counted ever believed that rot."
 
 "That wasn't the reason we did what we did, Mrs. Hunter," Mimi quickly
@@ -3610,8 +3561,7 @@ particular thought.
 
 The same circumstance had existed during the years in Atlanta, where it
 was considered highly immoral to mention even the most rudimentary facts
-about oneself. Mimi had asked questions but these had been more or less
-skillfully evaded. She had asked only once about certain amazingly
+about oneself. Mimi had asked questions but these had been more or less skilfully evaded. She had asked only once about certain amazingly
 distressing things she noticed in her body and the answer to that query,
 implying as it did that she had said something she should not have
 mentioned, had sealed her lips. But in her own mind she had wondered at
@@ -3622,8 +3572,7 @@ wondered that his own mother and father could be so lacking in control
 over him that she had to appeal to her to help save him.
 
 "I asked Carl at church two weeks ago," she began, Mrs. Hunter meanwhile
-waiting anxiously for Mimi's decision, "why he never came to see us
-anymore and he told me he didn't want to."
+waiting anxiously for Mimi's decision, "why he never came to see us any more and he told me he didn't want to."
 
 "Oh, please, Mimi," the mother pleaded, begging almost piteously for her
 boy, "ask him again and again until he does come. You can save him&NoBreak;—if
@@ -3636,7 +3585,7 @@ Mrs. Hunter rose, her eyes wet with tears. She jabbed them jerkily with
 a tiny square of linen, ludicrously small for one of her bulk, Mimi
 thought irrelevantly even as she pitied the older woman's plight. …
 
-Mrs. Daquin sought skillfully to pry from Mimi the reason for Mrs.
+Mrs. Daquin sought skilfully to pry from Mimi the reason for Mrs.
 Hunter's visit but Mimi evaded her questions and went to her own room.
 Her resentment against Carl increased. It was so silly of him to act as
 he was doing. Mrs. Hunter was an old frump, it was true, but she was a
@@ -3674,7 +3623,7 @@ married man of the town. It was true no proof had been produced of any
 wrongdoing on their part and, as was the usual custom in such affairs,
 the man's connexion with the embryonic scandal had been long since
 forgotten. With the passage of years the blot on her name had grown
-through the very in definiteness of the original rumour. For years she
+through the very indefiniteness of the original rumour. For years she
 had been considered by the good Christians of the town almost as though
 her offence had been that of being "a fancy woman."
 
@@ -3759,7 +3708,7 @@ The figure stopped suddenly.
 Carl stood indecisively at the gate, then opened it and entered. As he
 greeted her a mantle of constraint like a pall fell upon them both.
 
-"Come inside it's rather chilly out here," she remarked.
+"Come inside&NoBreak;—it's rather chilly out here," she remarked.
 
 He followed her into the parlour and sat silent while she adjusted the
 shades and switched on the light.
@@ -3783,16 +3732,14 @@ the subject.
 "What of it? And what's the use of discussing it? These people here
 would talk about Jesus Christ himself."
 
-Mimi watched him closely. Here was a newer and more bitter mood than any
-in which she had hithertoo seen him. And he looked badly, too. His face
+Mimi watched him closely. Here was a newer and more bitter mood than any in which she had hitherto seen him. And he looked badly, too. His face
 was haggard. Under his eyes were dark circles, and the eyes themselves
 were sunken, reddened. Deep lines were in his face. He looked distrait,
 miserable. As she watched, his face became softer and he sank it in his
 hands. In muffled tones he began to speak again.
 
 "Mimi, I'm a weak, vicious creature and no good to myself or anybody
-else. I used to fuss a lot about these people around here who talk about
-other people's affairs I still talk about them and hate them. But, after
+else. I used to fuss a lot about these people around here who talk about other people's affairs&NoBreak;—I still talk about them and hate them. But, after
 all, they're right&NoBreak;—I'm everything vile and low they've said I am&NoBreak;⸺"
 
 "You mustn't talk that way, Carl. You're nothing of the sort."
@@ -3832,8 +3779,7 @@ aright in his voice.
 Mimi, her eyes filled with tears of happiness, could only nod.
 
 "Oh, Mimi darling," Carl half sobbed, and pillowed his face on her
-breast while she pressed him close to her, holding him with all the
-cenderness that had been pent up within her, holding him as though he
+breast while she pressed him close to her, holding him with all the tenderness that had been pent up within her, holding him as though he
 would fly away never to return if she relaxed for an instant the
 tightness of her grasp. …
 
@@ -3843,6 +3789,9 @@ It seemed years later when Carl left.
 door, his voice worried, uncertain.
 
 Mimi only smiled as she kissed him. …
+
+::: {.small-break}
+:::
 
 She had been asleep for a long time when Jean and his wife returned.
 
@@ -3855,10 +3804,8 @@ those, always few in number, who stayed and, by staying, created all
 sorts of difficult and unpleasant or pleasant complications. She
 wondered why nearly everybody she knew or had read about made simple
 little problems into tremendous ones and harried themselves with things
-which, seen later, were of such slight worth. Conscience? Right? Honout?
-Justice? Truth? What were all these except little shibboleths which man
-had created in his own mind like little gods and before which he
-prostrated himself in abject groveling? Truth? She remembered the thing
+which, seen later, were of such slight worth. Conscience? Right? Honour? Justice? Truth? What were all these except little shibboleths which man
+had created in his own mind like little gods and before which he prostrated himself in abject grovelling? Truth? She remembered the thing
 Carl had once quoted to her from Spinoza&NoBreak;—truth is made up of the lies
 grown hoary with age.
 
@@ -3876,18 +3823,15 @@ attracted her most and whom she admired above all others were not
 white&NoBreak;—at least, they were not Anglo-Saxon. They all lived in the
 Creole quarter and Jean had pointed out many of them who had Negro
 blood, some of them knowing it and others in ignorance of it. She had
-not needed Jean's telling her to pick them out there was something
-tangible yet intangible about them which indicated it to the observant
+not needed Jean's telling her to pick them out&NoBreak;—there was something tangible yet intangible about them which indicated it to the observant
 eye&NoBreak;—a warmth, a delicate humanness, an attractiveness which did not
-belong to the women who lived north of Canal Street
+belong to the women who lived north of Canal Street.
 
 And here in Atlanta she had watched them, noting the subtle differences
 even in those like herself whose skins were fair. No wonder that in New
-Orleans in the old days, as she had read in the books of French
-travelers, the men often deserted the balls where their wives and
+Orleans in the old days, as she had read in the books of French travellers, the men often deserted the balls where their wives and
 daughters were, and slipped away to those more resplendent ones where
-quadroon women held sway. Mimi remembered a comparison one of them had
-made between these who had Negro blood with the American women&NoBreak;—"frank,
+quadroon women held sway. Mimi remembered a comparison one of them had made between those who had Negro blood with the American women&NoBreak;—"frank,
 warm-hearted … with manners more interesting than the Americans …
 the roundness and beauty of shape in the women also contrasting with the
 straightness and angularity of American figures."
@@ -3910,8 +3854,7 @@ against the love for Carl which she realized had been in her heart all
 the time, her fretful and worried air left her. She lay in her narrow
 bed and smiled tenderly as she felt again his lips from which his kisses
 at first had fallen upon hers like gentle, soft blows. She stirred
-happily as she felt once more the rough possessiveness to which his lips
-had changed she was not conscious of hurt until now when she realized
+happily as she felt once more the rough possessiveness to which his lips had changed&NoBreak;—she was not conscious of hurt until now when she realized
 her own lips were swollen slightly where he had pressed her close to
 him, while she had yielded happily. She was wondering where it would all
 end as she fell asleep. …
@@ -3941,8 +3884,7 @@ Mimi was happy to hear it&NoBreak;—at least, that was a sign that Jean was not
 dead.
 
 The doctor found her there beside the bed while Mrs. Daquin stood at the
-foot, weeping and wringing her hands, all her efficiency and
-forthrighteousness filed in the face of this phenomenon. He gently led
+foot, weeping and wringing her hands, all her efficiency and forthrighteousness fled in the face of this phenomenon. He gently led
 them from the room.
 
 For hours, it seemed, they waited there. Once the door opened hastily
@@ -4085,8 +4027,7 @@ just about half what they are told to do, so they are told to do twice
 what they need to do," she encouraged him.
 
 "I'm tired, Mimi&NoBreak;—so tired. I think I'll take a little nap now," he
-said after a pause. "I wanted to talk to you because I didn't know how
-serious this attack might be tell you to remember, whatever happened,
+said after a pause. "I wanted to talk to you because I didn't know how serious this attack might be&NoBreak;—tell you to remember, whatever happened,
 you're a Daquin, but now I've heard what the doctor said, that can wait.
 You're a beautiful girl, Mimi, almost too beautiful. But you'll come
 through all right&NoBreak;—just make up your own mind what's the right thing to
@@ -4195,10 +4136,11 @@ her. Without a sound she sank to the floor, unconscious. …
 ::: {.small-break}
 :::
 
-When she awoke she was in bed. Hilda sat near and smiled at her when she
-opened her eyes. "Papa says you must keep quiet, absolutely. Mama is
+When she awoke she was in bed. Hilda sat near and smiled at her when she opened her eyes.
+
+"Papa says you must keep quiet, absolutely. Mama is
 seeing after things and Mr. Hunter is taking care of all the
-arrangements for the funeral⸺"
+arrangements for the funeral&NoBreak;⸺"
 
 The ominous, horrifying word brought a little cry of anguish from Mimi.
 Hilda's eyes filled with tears at her ineptness.
@@ -4214,6 +4156,9 @@ hadn't been to mass for years now but he had never allowed the
 narrowness and prejudice of priests who after all were human and with
 human fear and cowardice and prejudice to destroy his faith. Reverently,
 Mimi made the sign of the cross. …
+
+::: {.small-break}
+:::
 
 The morning passed before she had strength enough to rise. She talked
 over with Mrs. Daquin, Mrs. Adams and Mr. Hunter plans for the funeral.
@@ -4249,8 +4194,7 @@ on her face. She saw to it her eyes bore the appearance of much weeping
 and her general air was that of a Christian martyr about to be thrown to
 the lions. To Mimi she seemed to have donned the atmosphere of the
 sorely tried and heavily bereaved with full attention to the
-effectiveness of details, wearing the role as an accomplished actress
-would. Mimi found all her old antagonism rising again&NoBreak;—Jean's life, she
+effectiveness of details, wearing the rôle as an accomplished actress would. Mimi found all her old antagonism rising again&NoBreak;—Jean's life, she
 reflected bitterly, would have been much happier had his wife expended
 some of that energy now used in simulated grief towards happiness for
 Jean when alive.
@@ -4332,7 +4276,7 @@ the widow and daughter would do now, in what sort of financial
 circumstances the deceased had left them. Mimi heard Carl's name linked
 with her own&NoBreak;—followed by an appreciative chuckle from Mrs. King in
 response to some remark made by her companion which Mimi could not hear.
-It was obvious the women had not seen or heard Mimi reenter the room,
+It was obvious the women had not seen or heard Mimi re-enter the room,
 for the frankness of their comment indicated their assumption they were
 alone. On and on they roamed, by innuendo and by unqualified assertion
 destroying, maligning, tearing to pieces. …
@@ -4361,13 +4305,9 @@ speculated plaintively in an aggrieved tone as she panted her way
 homeward.
 
 "I wonder what was the matter with her," she asked her companion. "We
-didn't say nothing to make her r'ar and tear like that and over her dead
-father's body at that! Some folks sho’ is funny!"
+didn't say nothing to make her r'ar and tear like that&NoBreak;—and over her dead father's body at that! Some folks sho’ is funny!"
 
-"Mis’ Plummer," her companion declared portentously," it's the truth
-that hurts! You remember the old sayin's, "The hit dog yelps!" and
-"Where there's smoke there's fire! Guess we weren't so far wrong at that
-… Guess that gal will bear watchin'." …
+"Mis’ Plummer," her companion declared portentously, "it's the truth that hurts! You remember the old sayin's, 'The hit dog yelps!' and 'Where there's smoke there's fire!' Guess we weren't so far wrong at that. … Guess that gal will bear watchin'." …
 
 ::: {.small-break}
 :::
@@ -4404,8 +4344,7 @@ Mimi told her the circumstances of the marriage, of the years of
 misunderstanding which had followed the union.
 
 "Just like Jean to do a thing like that," his sister observed when Mimi
-had finished. "Why stay on here with her? Won't you go back to New York
-with me?
+had finished. "Why stay on here with her? Won't you go back to New York with me?"
 
 "Oh, Aunt Sophie, I'd love to&NoBreak;—but I can't leave Atlanta right now&NoBreak;⸺"
 
@@ -4422,8 +4361,7 @@ I've always wanted a daughter. I'd try to make you happy and I don't
 think there's overmuch happiness here for you with Jean's widow. And up
 North you'd have a much better chance than here where all you can do is
 to teach school or get married. The last isn't bad if you get the right
-man&NoBreak;—but, don't hurry&NoBreak;—a girl with your looks and brains can go a long
-way if she only keeps her head. …
+man&NoBreak;—but, don't hurry&NoBreak;—a girl with your looks and brains can go a long way if she only keeps her head. …"
 
 
 # Chapter XII
@@ -4474,8 +4412,7 @@ she found coming to her as a recently bereaved widow. She knew that in
 time this too would pass. In time Jean would be but a faint memory to
 most of those with whom she associated.
 
-It was not conscious dishonesty nor was she a deliberate poseuse when
-she accepted the little attentions, the deference which they bestowed on
+It was not conscious dishonesty nor was she a deliberate *poseuse* when she accepted the little attentions, the deference which they bestowed on
 her. Mrs. Daquin found herself for the first time a personage in her own
 right. All her youth she had lived under the dominating influence of her
 father, and even after her marriage to so retiring a person as Jean, she
@@ -4515,8 +4452,7 @@ accepted without lowering their social status, found herself faced with
 the Hobson's choice of teaching school or enduring the loss of many
 little comforts and even a few necessities which before had seemed to
 her so natural she had never given thought to their source. She did not
-grumble but began at once to prepare for the examination as a school
-teacher in the spring. In fact, she was glad to find a definite thing on
+grumble but began at once to prepare for the examination as a school-teacher in the spring. In fact, she was glad to find a definite thing on
 which to concentrate&NoBreak;—it served as an opiate when Jean's loss seemed
 too great to bear. …
 
@@ -4575,7 +4511,7 @@ discussions regarding what they would do which were going on. They
 floated along happily on the stream of their new-found contentment, as
 oblivious of the future as two bits of wood held together by a string on
 the bosom of some placid pond. On rainy nights or evenings when Mimi did
-not feel like walking or going to a moving, picture show, they sat at
+not feel like walking or going to a moving-picture show, they sat at
 home, Carl talking or reading some bit of verse, or some story he had
 come across, while Mimi sat and sewed or just sat. Carl's restlessness
 had almost left him, he seemed more contented, he now actually took a
@@ -4678,8 +4614,7 @@ to a doctor who'll fix you up&NoBreak;⸺"
 
 Realization of what he meant came slowly to her. A bitterness filled
 her, bitterness that knew no end, bitterness worse than any she had ever
-known before. This, then, was the Carl she had loved, a shriveling
-coward. What a fool she had been to have believed that to him their love
+known before. This, then, was the Carl she had loved, a shrivelling coward. What a fool she had been to have believed that to him their love
 was the beautiful thing which it had been to her.
 
 "My dad'll kill me for this&NoBreak;—he'll drive me away like a dog …" Carl
@@ -4709,7 +4644,7 @@ Mimi looked at him and in that glance was something that silenced him.
 
 "Unstrung? Give the baby a clean name? After what you just suggested?
 You'll do nothing of the sort! I'm going to have this baby, do you hear
-me? I'm going to have him and he's going to be all mine. I guess he can
+me? I'm going to have him and he's going to be *all mine*. I guess he can
 get along lots easier with just a bad name than he can with a cowardly
 father&NoBreak;⸺"
 
@@ -4718,7 +4653,7 @@ pleaded. "We've got to get married!"
 
 "Got to? Well, we haven't got to and we won't! I'll get along somehow,
 don't you worry, but all the love I had for you has turned to black
-hate! This baby'll be mine-all mine!"
+hate! This baby'll be mine&NoBreak;—all mine!"
 
 She rushed from the room, leaving him standing there. …
 
@@ -4730,8 +4665,7 @@ longer in the house.
 She wondered why she had acted as she had, knowing as she did the full
 reason. Bitterness filled her as she went again and again over the scene
 just ended. Faith, deep, unlimited, had been killed. A bitter laugh
-mingled with her tears. She saw Carl now for the insincere poseur that
-he was&NoBreak;—him whom she had thought decent and clean. For the first time
+mingled with her tears. She saw Carl now for the insincere *poseur* that he was&NoBreak;—him whom she had thought decent and clean. For the first time
 there came over her a sense of shame&NoBreak;—a feeling of guilt. She wondered
 how Mrs. Daquin would take it. Mimi determined resolutely that if there
 were a scene or recriminations of any sort she would leave and never
@@ -4747,7 +4681,9 @@ attempted to take Mimi in her arms. Mimi evaded her.
 "Thank you, Mrs. Hunter, but I don't need any pity&NoBreak;—it's your son who
 needs it more," Mimi told her. Her voice was hard, flat, cold.
 
-Mrs. Hunter was not to be deterred. "But you and Carl must get married
+Mrs. Hunter was not to be deterred.
+
+"But you and Carl must get married
 right away and save your name. When the baby's nearly here, you two can
 go off on a long trip. Oh, dear, I'm so terribly upset&NoBreak;—I almost feel
 like I'm the guilty one, pleading with you to save him&NoBreak;⸺"
@@ -4775,7 +4711,7 @@ stormed, Mimi knew there was much right in what she said. She would be
 condemned, her name derided. She knew she could not remain in Atlanta.
 Even if she could, the looks of disdain, the insults, would be
 unbearable. They had done that for years to the girl Carl had been going
-to see and they had had no definite proof on her of wrong doing.
+to see and they had had no definite proof on her of wrongdoing.
 
 She wondered what she could do. Where could she go? She had no training
 by which she could earn a living. And she certainly would not go to any
@@ -4800,7 +4736,7 @@ myself a terrible responsibility. But I can't marry Carl&NoBreak;—not now. He
 wanted me to go to a doctor&NoBreak;—to fix me up&NoBreak;—those were his very words.
 I hate him&NoBreak;—and if I live to be a thousand years old I'll hate him more
 every day I live. Don't you worry&NoBreak;—I'll go away&NoBreak;—I don't know where,
-but anyway you won't be bothered with me anymore. But I won't marry
+but anyway you won't be bothered with me any more. But I won't marry
 Carl. My mind's made up and I won't change it. …"
 
 A few weeks later Mimi boarded a train for Philadelphia. She could give
@@ -4866,10 +4802,10 @@ gaze at friendly squirrels who so ludicrously sat rapidly revolving a
 nut disentombed from earthy caches in their little forepaws as they bit
 into its hard shell.
 
-Even the sinking of a huge vessel like the Titanic after collision with
+Even the sinking of a huge vessel like the *Titanic* after collision with
 an iceberg off the Canadian coast with great loss of life could not stir
 her. Nor could the hectic days of an election year stir her from her
-apathy. A former school teacher from New Jersey, a prominent member of
+apathy. A former school-teacher from New Jersey, a prominent member of
 Congress, a twice-defeated candidate for the Presidency, a fat, jovial
 and weak President, and a vigorous ex-President were scrambling madly
 for nominations, but so far as Mimi was concerned, they might just as
@@ -4886,10 +4822,9 @@ clearly had been invisible to her. His indecisiveness, his succumbing to
 indifference and easy vices when they had first parted on Hilda's
 account, should have been a clear warning to her. She did not object to
 his drinking or other derelictions on moral grounds. As a matter of fact
-Carl's association with the girl who was déclassée had not seemed to her
+Carl's association with the girl who was *déclassée* had not seemed to her
 as a thing to be condemned. Towards the girl Mimi had had a very kindly
-and sympathetic feeling and she had had no word of condemnation or scorn
-for her, Mimi now realized that she should have seen in these little
+and sympathetic feeling and she had had no word of condemnation or scorn for her. Mimi now realized that she should have seen in these little
 strayings from which she had saved Carl at such a cost to herself the
 true measure of Carl's character. But even as she saw now what might and
 should have been, she knew that at the time she had been so blinded by
@@ -4938,6 +4873,9 @@ affair but it was an orthodox wedding ring. Whenever she glanced at it
 or felt it on her finger a wave of guilt, a depressing sense of her
 dishonesty, swept over her, but she kept it on whenever she emerged from
 her room, for it saved her embarrassing questions and kept down talk. …
+
+::: {.small-break}
+:::
 
 One question occupied her more than any other. What her future and that
 of the child might be did not worry her half so much as did the sex of
@@ -5090,7 +5028,7 @@ basket on his arm. Nearing the house, he slipped and fell. The doctor
 set the broken hip and announced that he would be confined to his bed
 for many weeks. Mimi stayed as long as she felt she was needed, she did
 not want Mrs. Manning to feel she would desert her when her services
-were needed. But she located a boarding place, arranged for *Petit* Jean
+were needed. But she located a boarding-place, arranged for *Petit* Jean
 to stay by day at a nursery, and secured work sewing by the day through
 scanning the want ads and inquiry through the Mannings and one of their
 friends. The elderly couple objected to her going but they were not
@@ -5167,10 +5105,9 @@ Mimi yet wore mourning, partly because she could afford no new clothes.
 She began to gather her work to avoid his questions.
 
 "You don't mean to tell me you're coloured?" he pursued, incredulously.
-"My wife told me about having a coloured girl sewing for her but I never
-expected to see anybody looking like you!"
+"My wife told me about having a coloured girl sewing for her but I never expected to see anybody looking like *you!*"
 
-"I am coloured." Mimi assured him firmly as she tried to leave the room.
+"I am coloured," Mimi assured him firmly as she tried to leave the room.
 
 "Wait a minute&NoBreak;—wait a minute," he hastened to add. "I don't mean any
 harm. I was born in the South and I always liked Negroes."
@@ -5230,8 +5167,9 @@ would-be Casanova. He gasped.
 "You little fool&NoBreak;—you ought to feel proud that I, a white man, would
 even want you&NoBreak;—a nigger!"
 
-Her face flamed at the despised word but she kept her temper, "I'm not
-surprised at your thinking that. I suppose even that such a notion is
+Her face flamed at the despised word but she kept her temper.
+
+"I'm not surprised at your thinking that. I suppose even that such a notion is
 natural&NoBreak;—you've made your own ideas about your own attractiveness and
 irresistibility and you've told yourself so often you're invincible you
 believe it yourselves. Seducers of servant-girls! A noble
@@ -5342,8 +5280,7 @@ too great casualness, Mimi reflected with a smile. It amused her to
 watch him with equal lack of obviousness, knowing that his
 suspiciousness led him to remain there. She named him "Old Scrooge," for
 he looked as though he had stepped from Dickens’ pages with his fringe
-of dusty grey hair, his square, steel-rimmed spectacles, his baggy and
-non-descript clothing.
+of dusty grey hair, his square, steel-rimmed spectacles, his baggy and nondescript clothing.
 
 The game interested her and she lingered, idly fingering book after
 book. Her delay was repaid when a dingy, much-handled volume seemed to
@@ -5355,7 +5292,7 @@ solemn vow to read it from cover to cover when she could put her hands
 upon a copy. It was "Leaves of Grass." She opened it eagerly. Her eyes
 fell on the yellowed page. They read:
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 
 ::: {.center}
 O ME! O LIFE!
@@ -5382,17 +5319,16 @@ The question, O me! so sad, recurring&NoBreak;—What good amid these, O me, O
 life?
 
 ::: {.center}
-Answer
+*Answer*
 :::
 
-That you are her&NoBreak;—that life exists and identify,
+That you are here&NoBreak;—that life exists and identity,
 
 That the powerful play goes on, and you may contribute a verse.
 :::
 
 The old man, the shop, the passers-by, everything was blotted out by the
-words, powerful, true, so applicable to her own case. "That the powerful
-play goes on, and I may contribute a verse," she repeated softly,
+words, powerful, true, so applicable to her own case. "That the powerful play goes on, and *I* may contribute a verse," she repeated softly,
 consciously changing the pronoun. She paid the man for the book,
 cheerfully giving up the food which the book would cost, and hurried
 home with it.
@@ -5425,8 +5361,7 @@ had reached an actually strained point.
 
 "Stuck-up niggers think they can sponge off of common ones&NoBreak;—humph! I'll
 show her she can't make no footmat out of me!" she overheard her
-landlady saying to her husband one evening. "An’ I ain't never been
-satisfied she's respectable if that baby's got a daddy he must have had
+landlady saying to her husband one evening. "An’ I ain't never been satisfied she's respectable&NoBreak;—if that baby's got a daddy he must have had
 some relatives she could get money from. I'm tired of foolin’ with her
 and if she don't pay me by Sad'dy I'm goin’ to put her and her baby
 right out there in the street!"
@@ -5464,16 +5399,17 @@ was a mask as he asked questions and examined Jean. Long brown fingers
 probed the baby's abdomen, methodically, confidently he measured pulse
 and temperature. Coolly he recited the symptoms as he found them:
 
-" … vomiting, at first contents of stomach, then bilious … collapse
+“ … vomiting, at first contents of stomach, then bilious … collapse
 … pallor … feeble pulse … temperature normal … abdomen relaxed
 … increasing prostration … rising temperature … tumour,
 sausage-shaped, curving …" He turned to Mimi. "What's been done for
 him?" Mimi told him of the doctor called by Mrs. Williams, of the
 administration of castor oil.
 
-"He said somepin about 'fectious diarrhea," Mrs. Williams added, her
-fright now gone with the coming of Dr. Newton. "Gave him castor oil?"
-Dr. Newton asked, incredulously. "The blithering fool!"
+"He said somepin about 'fectious diarrhœa," Mrs. Williams added, her
+fright now gone with the coming of Dr. Newton.
+
+"Gave him castor oil?" Dr. Newton asked, incredulously. "The blithering fool!"
 
 Mimi and Mrs. Williams showed their dismay at his words.
 
@@ -5527,19 +5463,16 @@ nurse took him gently from her. …
 :::
 
 Up and down the hall she paced oblivious of everything save the tragic
-scene being enacted on the other side of the closed door. The odour of
-the anaesthetic stifled her, choked her, made her want to cry out in
+scene being enacted on the other side of the closed door. The odour of the anæsthetic stifled her, choked her, made her want to cry out in
 suffocation. The feeble little cries and groans as Jean slowly passed
 into unconsciousness made her frantic. She wanted to burst open the
 door, snatch him from the cruel knives, take him and the two of them
-plunge to simultaneous death in the waters of the river nearby. The
-immaculate nurses who passed rapidly infuriated her, they seemed so
+plunge to simultaneous death in the waters of the river near-by. The immaculate nurses who passed rapidly infuriated her, they seemed so
 calm, so callous. She wanted to seize them and shake them until their
 teeth rattled, screaming: "Don't you realize that my Jean&NoBreak;—*mon pauvre
 Petit* Jean&NoBreak;—is being cut to pieces in there!" … She wanted to do all
 these things but she did none of them. She paced frantically back and
-forth, back and forth, for hours, days, centuries, past the closed door
-…
+forth, back and forth, for hours, days, centuries, past the closed door. …
 
 ::: {.small-break}
 :::
@@ -5547,7 +5480,7 @@ forth, back and forth, for hours, days, centuries, past the closed door
 "Operation's a success&NoBreak;—he's resting easily&NoBreak;—won't know until a day or
 two. …" The words came to her as from a great distance. "You'd better
 go home&NoBreak;—there's no good you can do here&NoBreak;—it'll be half an hour or so
-before he comes out from under the anaesthetic … and then he'll
+before he comes out from under the anæsthetic … and then he'll
 probably sleep. …"
 
 "Mother of God! Save him! Save him!"
@@ -5595,7 +5528,7 @@ them would take him.
 
 She wrestled with her problem but morning found her no nearer its
 solution. As soon as daylight came she dressed and went to the hospital.
-Jean had come out from under the anaesthetic. He greeted her with a
+Jean had come out from under the anæsthetic. He greeted her with a
 faint smile, infinitely pathetic in its unconscious bravery. She sank to
 her knees gazing into his face as though he had died and had come to
 life again before her very eyes. And as she looked deep into his brown
@@ -5613,12 +5546,12 @@ could see no other way out of it and she was unwilling to do other than
 be truthful about it.
 
 "Oh, that's all right," he assured her. "We doctors are used to waiting
-for our money. And the Mannings have told me about you, I'm not worried.
+for our money. And the Mannings have told me about you&NoBreak;—I'm not worried.
 Pay me when you can&NoBreak;—no, I'll tell you what. Operations like the one I
 did on your baby are mighty rare. I've been practising medicine for
 fourteen years now and it's the first one I've ever seen outside of a
 clinic. You pay the hospital bills and I'll just dismiss the bill. The
-case is so remarkable a one that I'll gladly let the fee go&NoBreak;—
+case is so remarkable a one that I'll gladly let the fee go&NoBreak;—"
 
 She protested vigorously against his proposal. She was grateful, so
 grateful the tears stood in her eyes. But, following so closely upon her
@@ -5701,7 +5634,7 @@ freedom from their more immediate wants, and then get him again when she
 had gained her objective.
 
 And here she was confronted with another problem. She was unwilling to
-put him in a Negro orphanage, for their all too-slender resources made
+put him in a Negro orphanage, for their all-too-slender resources made
 it problematical if he would receive the care and attention he needed.
 She would rather struggle along in her present hopeless way than have
 him neglected. Nor would she want to place him in a white orphanage as a
@@ -5756,7 +5689,7 @@ frigid sun gave a sickly brilliance but no warmth. Mimi shivered. The
 dreariness of the landscape was relieved only by the lank chimneys of
 factories belching turgescent billows of smoke. From these dingy
 buildings poured streams of men as dingy as the factories from which
-they were emerging. Dinner pails in hand, they plodded wearily across
+they were emerging. Dinner-pails in hand, they plodded wearily across
 the waste places in knots of twos and threes, home to slatternly,
 waspish wives.
 
@@ -5790,7 +5723,7 @@ Aunt Sophie was to be seen, but that fear was changed to happiness when
 she was inundated with affectionate greeting by her aunt.
 
 "You poor dear, I ought to be angry with you for not coming to me
-sooner, but I'm so glad to see you I just can't be;" her aunt welcomed
+sooner, but I'm so glad to see you I just can't be," her aunt welcomed
 her.
 
 Threading her way deftly through the crowd, she led Mimi, her eyes
@@ -5810,8 +5743,7 @@ and there hurried coloured men in twos and threes, clad in smartly
 fitting dinner jackets, snow-white bosoms peeping from heavy overcoats,
 musical instruments, violins, saxophones, mandolins in cases clutched in
 their hands. They hastened into the subway kiosk Mimi and her aunt had
-just quitted and were swallowed up. From nearby there came to them the
-bewitching odours of frying corn and chicken, of pig's-feet. They came
+just quitted and were swallowed up. From near by there came to them the bewitching odours of frying corn and chicken, of pig's-feet. They came
 from a stand where a middle-aged coloured woman was serving her wares to
 passers-by.
 
@@ -5839,15 +5771,14 @@ nothing a-tall from him or the Idlehour Social Club either."
 markedly incredulous air.
 
 "No, I ain't. I wonder who could've blackballed me," he speculated, the
-worry in his tones increasing. "There's Pudd'n Jones&NoBreak;—he's a friend of
-mine and he wouldn't do that to me. And there's Babe Carter and Spider
+worry in his tones increasing. "There's Pudd'n' Jones&NoBreak;—he's a friend of mine and he wouldn't do that to me. And there's Babe Carter and Spider
 and Bill Johnson&NoBreak;—they're friends of mine and they wouldn't blackball
 me, I know. Say, was there many black balls in that box?" he inquired,
 hopefully.
 
 "You've seen a bowl of Russian caviare, ain't you?" his friend asked.
 
-"Yeh&NoBreak;—but what's that got to do with them blackballing, me?"
+"Yeh&NoBreak;—but what's that got to do with them blackballing me?"
 
 "Well, boy, just this&NoBreak;—that box when they voted on your name looked
 just like a bowl of caviare." …
@@ -5865,7 +5796,7 @@ above the rest sounded a heavy barytone, chopping off of the words like
 little sausages, setting the beat like a metronome for the other
 singers.
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 What a friend we have in Jesus,
 
 All our sins and griefs to bear. 
@@ -5877,14 +5808,12 @@ song had ceased. The barytone voice of the preacher was lifted in
 prayer, his words punctuated by fervent "Amens!" and "Hallelujahs!" and
 "Praise Gods!"
 
-"We are vile, sinful creatures, O Lord, strayed from the path You tol us
-to follow. (Ain't it the Gospel!) Reach down from Thy heaven with a
+"We are vile, sinful creatures, O Lord, strayed from the path You tol' us to follow. (Ain't it the Gospel!) Reach down from Thy heaven with a
 sword of flaming fire and wipe from the face of the earth these
 hell-holes of vice that're sending the souls of our boys and girls to
 damnation! (Yes, Lord, reach down!&NoBreak;—Amen!) Wipe out, Jesus, the dance
 halls and theatres, the gamblers and the drunkards, the wolves in
-sheep's clothes who're workin’ 'gainst Thy cause. … Purify us, Lord!
-Save us! Save us!.
+sheep's clothes who're workin’ 'gainst Thy cause. … Purify us, Lord! Save us! Save us! …"
 
 The preacher's voice swayed and rumbled, excoriating the sinners,
 pleading for redemption of their souls, damning to everlasting hell-fire
@@ -5904,7 +5833,7 @@ with that nightmare of pain and worry and anxiety was her aching need of
 night she awoke when all the rest of the household was asleep, feeling
 him near her, his warm flesh nestled against her side. She could feel
 his tiny lips against her own, his hands clutching at her breast, his
-laugh sounding in her ears. Only the thought that someday soon she would
+laugh sounding in her ears. Only the thought that some day soon she would
 be able to have him with her again comforted her, only the realization
 that she could not possibly make her way as fast towards that goal if he
 were with her restrained her from going back to Baltimore and taking him
@@ -5937,8 +5866,7 @@ brave thing, to my way of thinking, in sticking it out as you have. Your
 problem now as I see it is to forget the past and decide what you're
 going to do with your future. You're young yet&NoBreak;—just twenty-one, aren't
 you?&NoBreak;—you're much better-looking than the average. The best part of
-your life's ahead of you. The question you've got to decide is what
-you're going to do with it, make it fruitful and full and happy? Or let
+your life's ahead of you. The question you've got to decide is what you're going to do with it&NoBreak;—make it fruitful and full and happy? Or let
 the past swallow you up?"
 
 She paused while Mimi sat in thought.
@@ -5960,7 +5888,9 @@ And&NoBreak;—who knows?&NoBreak;—perhaps the right man&NoBreak;⸺"
 
 "No, no, Aunt Sophie. That's all done for now. I'm through with men&NoBreak;⸺"
 
-Mrs. Rogers smiled. "You say that now. But wait awhile. Youth and
+Mrs. Rogers smiled.
+
+"You say that now. But wait awhile. Youth and
 especially youth like yours can work wonders. Standards are
 changing&NoBreak;—New York isn't New Orleans or Atlanta&NoBreak;—the man who may come
 may have sense enough to see what's back of your&NoBreak;—well, your so-called
@@ -5976,7 +5906,7 @@ world is to butt their brains out against the walls that come up in
 front of them. Others go to the other extreme and dodge every obstacle,
 taking the easiest way out. Maybe they're both right&NoBreak;—but I doubt it.
 The best way is to hold on to your ideals, yield only when you have to,
-but keep that thing we call our soul intact, no matter what we go up
+but keep that thing we call our 'soul' intact, no matter what we go up
 against."
 
 She toyed with the handle of her coffee-cup ruminatively.
@@ -5992,7 +5922,7 @@ If you always insist you're right&NoBreak;—even if you are and you know
 it&NoBreak;—he'll think you stubborn and mulish and you stir up all sorts of
 stubbornness in him. And if you always agree with him he'll think you're
 soft and weak and silly. But if you express an opinion different from
-what you're sure is right and then&NoBreak;—not too easily let him convince you
+what you're sure is right and then&NoBreak;—not too easily&NoBreak;—let him convince you
 of the error of your reasoning&NoBreak;—then, my dear, he'll be putty in your
 hands!"
 
@@ -6153,14 +6083,14 @@ the feeling that the things which had distressed her so had never really
 happened&NoBreak;—that they were either the phantasmagoria of a nightmare or
 the sorrows of an existence she had lived prior to this life. Her
 step-mother she rarely thought of, she had returned to Chicago and there
-had married again. The Hunters she equally bad removed from her
+had married again. The Hunters she equally had removed from her
 thoughts. When she did think of them or of Carl they seemed unreal, like
 apparitions of an indistinctly remembered dream. She had completely
 recovered from even her hatred of and contempt for Carl. In the light of
 her life since she had left Atlanta, she saw him now even more clearly
 as the weak individual he was. She was amused now when she remembered
 how devotedly, how passionately she had loved him during those short
-months. "I was a silly little fool then," she laughed amusedly at
+months. "I *was* a silly little fool then," she laughed amusedly at
 herself when she did remember. The entire episode seemed to her now a
 rather cheap and worthless thing. The only comfort she could extract
 from it was the satisfaction that she had not succumbed to a dishonest
@@ -6182,8 +6112,7 @@ It was in this mood that she went with her aunt one Friday evening to a
 dance at Manhattan Casino. They had been invited to join a box party in
 which were included several younger people, three or four young men and
 three girls beside Mimi, in addition to Mrs. Rogers and two older
-persons. For the dance Mimi had made for herself a party dress of pale
-green charmeuse-green with the greenness of young leaves in
+persons. For the dance Mimi had made for herself a party dress of pale green charmeuse&NoBreak;—green with the greenness of young leaves in
 springtime&NoBreak;—a green that was indefinably between jade and Eau-de-Nil.
 
 "You look like a rosebud&NoBreak;—a marvellously golden flower springing out of
@@ -6191,9 +6120,8 @@ its leafy greenness," Tom Henderson whispered to her as they danced
 together.
 
 The not very subtle compliment pleased Mimi. She was happy, too, she was
-capable of pleasure from such a source she had thought herself
-impervious to polite remarks of this sort&NoBreak;—she fancied she had put all
-this behind her forever. She was glad that this was not so&NoBreak;—after all,
+capable of pleasure from such a source&NoBreak;—she had thought herself
+impervious to polite remarks of this sort&NoBreak;—she fancied she had put all this behind her for ever. She was glad that this was not so&NoBreak;—after all,
 she yet was young. And he had seemed so sincere when he had said it.
 
 All the evening she danced, danced with a lightness and ease that
@@ -6215,15 +6143,14 @@ passionate reds. There were faces of a mahogany brownness which shaded
 into the blackness of crisply curled hair. There were some of a
 blackness that shone like rich bits of velvet. There were others whose
 skins seemed as though made of expertly tanned leather with the
-creaminess of old vellum, topped by shining hair, blacker than a
-thousand midnights, down in a cypress swamp." And there were those with
+creaminess of old vellum, topped by shining hair, blacker than "a thousand midnights, down in a cypress swamp." And there were those with
 ivory-white complexions, rare old ivory that time had mellowed with
 gentle touch. To Mimi the most alluring of all were the women who were
 neither dark nor light, as many of them were, but those of that
 indefinable blend of brown and red, giving a richness that was
 reminiscent of the Creoles of her own New Orleans.
 
-"Look at that girl over there, Aunt Sophie the one with that marvellous
+"Look at that girl over there, Aunt Sophie&NoBreak;—the one with that marvellous
 black hair and that brownish red skin&NoBreak;—the Spanish-looking one with the
 dress of corn-flower blue. There is my ideal of beauty&NoBreak;—no sallow,
 colourless type but the warmth of a thousand Caribbean suns is in her
@@ -6246,7 +6173,7 @@ comes back to Harlem. She's got mighty little use for white
 people&NoBreak;—hates them&NoBreak;—she was born in Georgia and her brother was
 lynched when he beat up a white man in a quarrel."
 
-"Who's the fellow over there the one with the black hair who looks like
+"Who's the fellow over there&NoBreak;—the one with the black hair who looks like
 a Japanese?" Mimi queried, now thoroughly interested. She scanned the
 flaming chequer-board of colour, picking out the ones who interested
 her.
@@ -6259,7 +6186,7 @@ in Mexico and South America, has travelled all over the world, made and
 lost three or four fortunes, and now has settled down to a comfortable,
 placid existence in Wall Street."
 
-"Does his wife know he's coloured ?"
+"Does his wife know he's coloured?"
 
 "That's she dancing down there with the slender brown chap&NoBreak;—looks like
 she knows what he is. And she was born in Tennessee but had sense enough
@@ -6353,7 +6280,7 @@ What became of the baby?"
 
 "The Lord only knows! I heard tell she had it and I don't know whether
 it lived or not. Must not of if you say you ain't never heard about it.
-Some funny things happen in this world&NoBreak;—" …
+Some funny things happen in this world&NoBreak;—” …
 
 ::: {.small-break}
 :::
@@ -6368,8 +6295,7 @@ appeared on the surface, and various inventive minds speculated as to
 the untold part.
 
 Rumour had scoffed at the notion Mimi had refused to marry Carl even
-though he and his parents were willing. That was too improbable, too
-farfetched. The Hunters had volunteered no information and tongues had
+though he and his parents were willing. That was too improbable, too far-fetched. The Hunters had volunteered no information and tongues had
 run wild. Some had it that the father of the child was uncertain&NoBreak;—every
 man under seventy years of age who had ever been on the most casual
 terms of friendship with Mimi was discussed as the possible father.
@@ -6512,8 +6438,7 @@ despondency which was greater now than when Mimi had first come to New
 York after putting *Petit* Jean in the orphanage, the utter dejection so
 evident in Mimi's face and body, made her definitely apprehensive.
 
-"You're a darling, Aunt Sophie, but I just can't stick it out. I can
-stand a lot of things I've had to&NoBreak;—but what's happened here will just
+"You're a darling, Aunt Sophie, but I just can't stick it out. I can stand a lot of things&NoBreak;—I've had to&NoBreak;—but what's happened here will just
 keep on happening every place I go. I've tried to go straight&NoBreak;—God
 knows I have. But these meddling people won't let me have any peace. Do
 you remember that night at the dance you pointed out a girl to me who
@@ -6531,8 +6456,7 @@ French&NoBreak;—at least well enough to fool anybody who isn't French&NoBreak;
 sew, and they'll never think me anything else but French. I'll see you,
 of course, but I'm leaving Harlem, leaving coloured people for good.
 I'll live my own life, make more money than I can here, I'll be able
-sooner to have Jean with me, and&NoBreak;—well, there's no other way out. …
-'
+sooner to have Jean with me, and&NoBreak;—well, there's no other way out. …"
 
 # Chapter XVII
 
@@ -6602,8 +6526,7 @@ almost thought seriously of trying to stick it out. Each time that she
 had almost convinced herself that this was the wisest and only course,
 some new evidence of the ordeal would come to her and make her vow anew
 that she would not attempt to live it down. Years before she had heard a
-story which Booker Washington had told in which he likened Negroes to a
-basket of crabs when one of them had with great energy climbed almost to
+story which Booker Washington had told in which he likened Negroes to a basket of crabs&NoBreak;—when one of them had with great energy climbed almost to
 the top of the basket and freedom, the others less progressive than he
 would reach up with their claws and pull him back to their own level.
 This had seemed to her then merely an effective story coined for
@@ -6654,7 +6577,7 @@ classed as "society."
 
 Deft fingers flew, the needles of sewing-machines flashed in and out
 like pelting raindrops of silver in a summer shower. Yards and bolts and
-tons of filmy silks and crépes de Chine and organdie turned overnight
+tons of filmy silks and *crêpes de Chine* and organdie turned overnight
 into dainty dresses. A long, nastily cold winter was gasping its last
 long breath and little wisps of softer breezes fanned the cheeks of the
 scurrying throngs, telling them spring was near.
@@ -6685,8 +6608,7 @@ Madame Francine herself was the high priestess of the temple of feminine
 adornment. Only the most favoured customers saw her or were served by
 her after their first visit. If that customer were of great distinction
 either through family connexions or wealth, she might be allowed the
-honour of Madame's personal service. But if she were of less than the
-top-most bough of society or if the wealth she represented was expressed
+honour of Madame's personal service. But if she were of less than the topmost bough of society or if the wealth she represented was expressed
 in less than seven figures, then she never saw Madame Francine after her
 initial entrance into the temple.
 
@@ -6718,10 +6640,8 @@ On an onyx table there was perhaps a hat perched upon a stand. Or in a
 softly lighted built-in case there rested a rarely exquisite and
 beautiful purse. Or a bottle, richly carved, of perfume. Or a bit of
 gold or silver filigree, of amber and lapis from a dim little shop on
-the Ponte Vecchio. Or a miraculously carved comb for milady's coiffure.
-In solitary splendour it reposed&NoBreak;—its grandeur not a whit less than
-that accorded a string of matchless pearls in one of the temples devoted
-to jewels in the Avenue nearby.
+the Ponte Vecchio. Or a miraculously carved comb for milady's *coiffure*. In solitary splendour it reposed&NoBreak;—its grandeur not a whit less than
+that accorded a string of matchless pearls in one of the temples devoted to jewels in the Avenue near-by.
 
 And when the visitor had made her wants known she was conducted, if her
 need was of gowns or tailored suits or hats, up the winding marble
@@ -6782,7 +6702,7 @@ pressing need on that particular day when Mimi made her application.
 
 Deftly, quickly, she did the work assigned her. From eight-thirty each
 week-day morning until five-thirty she plied her needle, head bent low
-at the table given her in the long work-room on the fourth floor. She
+at the table given her in the long workroom on the fourth floor. She
 seldom spoke to any of the other thirty girls except when addressed
 directly, but she stole many a furtive glance at them, envying their
 pert assurance, their complete lack of awe at their surroundings save
@@ -6874,8 +6794,7 @@ they think about is clothes and lovers&NoBreak;—but I like you."
 "And I like you, too, Sylvia," Mimi shyly answered, stirred by the
 prompt offer of friendship.
 
-"That's O.K., then. We'll be real pals. And any time you want to know
-anything, just call on me.
+"That's O.K., then. We'll be real pals. And any time you want to know anything, just call on me."
 
 "Tell me, Sylvia, what became of Miss Lawrence&NoBreak;—the coloured woman who
 was a fitter? Is she still working for Francine?"
@@ -6926,8 +6845,7 @@ of her own, while all around her bustled employees of Madame Sylvia.
 
 "Take Francine, for instance. She says she is French, but you and I are
 lots more French than she is&NoBreak;—every time she opens her mouth and spills
-some French words, you can hear Killarney all through it. And if she can
-get away with it, well, I can put it over, too."
+some French words, you can hear Killarney all through it. And if she can get away with it&NoBreak;—well, I can put it over, too."
 
 Under Sylvia's direction Mimi began to see new worlds in New York she
 had never thought of penetrating. At first to occupy her mind, later
@@ -7040,8 +6958,9 @@ time to open a shop in upper Broadway, somewhere in the Nineties. "I'll
 start in the K.W. neighbourhood&NoBreak;—there's more money there when you're
 beginning," she told Mimi. "I wish you'd come along as I begged you and
 go in partnership with me." But Mimi preferred to stay on at Francine's
-where she was sure of putting aside each week money for Jean. The years
-of the war rolled by. In time khaki-clad Americans marched up Fifth
+where she was sure of putting aside each week money for Jean.
+
+The years of the war rolled by. In time khaki-clad Americans marched up Fifth
 Avenue and were whisked mysteriously away. The war became a grim,
 horrible reality and its influence was felt in time even in the quietude
 of Francine's. Mimi worked on uncomplainingly, steadily, intelligently.
@@ -7055,7 +6974,7 @@ gropings they were to her positive, real things instead of the vaporous
 and lighter shades. She often laughed at her foolish dreams interwoven
 with these fabrics&NoBreak;—the little glamorous stories she made up for her
 own amusement to relieve the tedium of endless rows of threads and
-bastings. Yet, they gave her comfort and she continued to dream.
+bastings. Yet, they gave her comfort and she continued to dream. …
 
 ::: {.small-break}
 :::
@@ -7082,7 +7001,7 @@ Francine had asked Mimi always to attend to that grand dame's wishes.
 When one day no design submitted to Mrs. Bennett was satisfactory, Mimi
 asked her to leave the matter in her hands.
 
-" … Yes&NoBreak;—yes. I'll do it, for I'll scream if I have to worry over
+“ … Yes&NoBreak;—yes. I'll do it, for I'll scream if I have to worry over
 getting a simple evening gown a minute longer. Besides, I'm late already
 to a luncheon engagement. But remember, Miss Daquin, this is a very,
 very important occasion and my gown must be perfect. If it
@@ -7112,7 +7031,7 @@ already were the days of terror and sorrow.
 She was perturbed by the summons though common sense told her that the
 great Francine herself never condescended to perform so vulgar an act as
 that of discharging an employee. Yet, Mimi feared with the unreasoning
-fear of the unknown, the unfortellable, the indefinite. Hastily she went
+fear of the unknown, the unforetellable, the indefinite. Hastily she went
 over in her mind the events of the past few months. The mistakes she had
 made had not seemed to her so terrible at the time. Had she offended
 some customer of wealth, of power? She could think of none who might
@@ -7123,9 +7042,7 @@ done nothing so terrible that I need get scared like a baby in the dark.
 All this ran through her head as she made her way to Madame Francine's
 office.
 
-"You've been with me how many years?" the imposing creature asked
-
-Mimi.
+"You've been with me how many years?" the imposing creature asked Mimi.
 
 "Six years&NoBreak;—next spring."
 
@@ -7153,7 +7070,7 @@ Mimi came back to the subject at hand with a start. She gasped.
 
 "Go with you to France?" she echoed.
 
-*"Certainement!"* came the answer as Madame Francine remembered her
+"*Certainement!*" came the answer as Madame Francine remembered her
 French. "You speak French, don't you? And you've a keen eye. And you can
 use your own head&NoBreak;—your imagination. I'm not so young as I once was.
 It's a real bother for me to chase around as I must&NoBreak;—going to the
@@ -7167,7 +7084,7 @@ forgets a single detail until he has sketched it on paper."
 filled with the prospect of going to Paris. But she must have made her
 reply sound interested and intelligent enough, for Francine went on.
 
-"Only the department stores and wholesalers buy models, we only absorb
+"Only the department stores and wholesalers buy models&NoBreak;—we only absorb
 ideas and then develop them ourselves. That's why we can ask and get two
 hundred dollars and up for a gown while the department stores sell
 theirs for seventy-five." In her voice there was a tinge, faint but
@@ -7194,9 +7111,7 @@ This was the first time she had ever had time to gaze upon this
 magnificent, awe-inspiring creature so close at hand. Mimi, with her
 usual irreverence for the majestic, before which most others bowed the
 knee abjectly, could not refrain from the inward comment that Madame
-Francine, if subjected to a psychological test, would assay about forty
-percent sheer bluff, thirty percent knowledge of her business, and
-thirty percent sound common sense. She was tall, slender, simply clad in
+Francine, if subjected to a psychological test, would assay about forty per cent sheer bluff, thirty per cent knowledge of her business, and thirty per cent sound common sense. She was tall, slender, simply clad in
 a close-fitting gown of grey. A string of amber beads and a touch of
 colour at the wrists accentuated the greyness of the dress and made its
 simple dignity all the more impressive. Her skin was of a milky
@@ -7211,12 +7126,14 @@ O'Donnell, to reach the heights she had attained. But the Madame
 Francine who sat opposite Mimi had travelled a long way from the Irish
 immigrant girl who had looked with startled eyes upon the expanse of New
 York bay as she clutched feverishly the hand of her squat and
-unimaginative father. She must be fifty if she's a day, Mimi reflected.
+unimaginative father. She *must* be fifty if she's a day, Mimi reflected.
 No, that can't be so. She's been in business for over thirty years&NoBreak;—she
 must be sixty. Anyway, the old girl's certainly taken care of herself,
 Mimi decided, as she gave polite and reassuring answers to the questions
-which occasionally interrupted the even flow of Madame Francine's
-narrative. …
+which occasionally interrupted the even flow of Madame Francine's narrative. …
+
+::: {.small-break}
+:::
 
 "In the meantime, you'll give up your workroom and spend most of your
 time with me. There are a lot of little points about the business you
@@ -7229,8 +7146,7 @@ these burdens with me." …
 For six weeks while the shops above them rushed through young mountains
 of work, making creations of all sorts for the Palm Beach migration of
 the socially and financially elect, Mimi and Madame Francine spent
-several hours together each day in the sheltered quietness of Madame
-Francine's private office "my studio" she called it. Mimi saw and met
+several hours together each day in the sheltered quietness of Madame Francine's private office&NoBreak;—"my studio" she called it. Mimi saw and met
 and heard about women and men whose names she had seen in society
 columns and in the smartest magazines but whom she had never seen in the
 flesh. She heard of the idiosyncrasies, the foibles, and the
@@ -7245,8 +7161,7 @@ which she had never suspected before, marooned as she had been in the
 workrooms. Had she gossiped more with the girls, she reflected, she
 would have known these things sooner. She learned the names of the men
 customers whose wives and whose mistresses both purchased their gowns at
-Francine's. And she was properly impressed with the necessity of
-never&NoBreak;—never&NoBreak;—permitting any mix-ups in the delivery of gowns or hats.
+Francine's. And she was properly impressed with the necessity of never&NoBreak;—*never*&NoBreak;—permitting any mix-ups in the delivery of gowns or hats.
 She learned the necessary precautions in advising the book-keepers about
 the bills for these goods&NoBreak;—which bill was to be sent to the man's home
 and which to his office, marked "Personal."
@@ -7265,8 +7180,7 @@ dollars for which a bill was sent to the man for four hundred.
 
 "And what becomes of the extra hundred?" Mimi asked.
 
-"We give that in cash to the customer, little innocent! ‥, What will
-happen if we don't? They'll go to another shop and we'll have lost a
+"We give that in cash to the customer, little innocent! … What will happen if we don't? They'll go to another shop and we'll have lost a
 customer."
 
 Despite all she had undergone, Mimi realized that she knew pitifully
@@ -7311,20 +7225,17 @@ stored away and forgotten in the hold of this huge boat, she reflected,
 as the shore became fainter and fainter in the greyish white curtain of
 snowflakes. She drew her shoulders deeper into the collar of her fur
 coat until there was but a thin slit of creamy flesh visible between the
-collar and the tight-fitting little toque that covered her head. This is
-life, she thought comfortably. A big liner, Paris, the boulevards, the
+collar and the tight-fitting little toque that covered her head. This *is* life, she thought comfortably. A big liner, Paris, the boulevards, the
 shops, the theatres, the opera, the restaurants, all the life of 
-*la plus belle ville du monde*&NoBreak;—the phrase came to her from the textbook she had
-used but a short time before. …
+*la plus belle ville du monde*&NoBreak;—the phrase came to her from the text-book she had used but a short time before. …
 
 ::: {.small-break}
 :::
 
-Even Madame Francine's at times crotchety querulousness and Percival
-Edward's effeminacy could not ruffle her spirits in Paris&NoBreak;—it was all
+Even Madame Francine's at times crotchety querulousness and Percival Edwards' effeminacy could not ruffle her spirits in Paris&NoBreak;—it was all
 too marvellous, too intoxicatingly beautiful, that she was at last in
 the one place she had always dreamed of visiting. The torn and unkempt
-streets could not destroy her happiness&NoBreak;—*c'est la guerre"* she heard on
+streets could not destroy her happiness&NoBreak;—"*c'est la guerre*," she heard on
 every side, but for her there was no destroyed beauty&NoBreak;—she saw beyond
 the disorder and envisioned the city as it was before shells and neglect
 had ruffled its beauty. She loved the reviving splendour and gaiety of
@@ -7334,7 +7245,7 @@ work and not as a lady of leisure. These reminders brought her back to
 herself for a time but soon her thoughts were again far from sketching
 frocks or absorbing ideas. All too soon for her the six weeks one by one
 began and ended, one after the other. She did not want to return to
-America. She wanted to stay forever in Paris. She would do it, she
+America. She wanted to stay for ever in Paris. She would do it, she
 promised herself, with the recklessness of those infatuated with the
 charm of a place when leaving it. She would bring Jean to France,
 educate him there, and blot from her memory and his all the dark days in
@@ -7380,15 +7291,14 @@ other modistes’ had resulted in the transfer of practically all their
 business to her own place. And there were, she noted, a number of women
 with wealth and little else, who under no circumstances would permit any
 other individual to advise with them on colours and fabrics and designs
-save Mimi. Madame Francine was content&NoBreak;—Mimi would do. Someday, who
-knows but Mimi will be able to take her own place and she could with
+save Mimi. Madame Francine was content&NoBreak;—Mimi would do. Some day, who knows but Mimi will be able to take her own place and she could with
 satisfied mind retire for the long rest and the leisurely life she had
 always promised herself? 
 
 # Chapter XIX
 
-The success she was achieving made Mimi happy, as was to be I expected.
-The dark days in Atlanta, since Jean I had died, the pitiful and
+The success she was achieving made Mimi happy, as was to be expected.
+The dark days in Atlanta, since Jean had died, the pitiful and
 defeat-crowned struggle in Philadelphia, the abortive effort in Harlem
 to pull herself from the mire, and her flight away from her own people
 seemed now fantastic and unreal. At times they were to her almost as
@@ -7458,8 +7368,7 @@ by a pathetic old blind man. She found down here a new standard of
 appraisal of these people, who, if for no other reason than that they,
 like her own race, had known bitter persecution, appealed to her with
 colour and romance and kindred emotions. She was often repelled by the
-bustling, noisy, aggressive younger generation, forever concerned with
-profits and losses. But the older generation, the women of the calm eyes
+bustling, noisy, aggressive younger generation, for ever concerned with profits and losses. But the older generation, the women of the calm eyes
 and heavy wigs, the men with magnificent beards and extraordinarily
 well-formed features, appealed to her more than almost any other type
 she had ever seen.
@@ -7534,7 +7443,7 @@ Francine's, privately told Mimi she knew who Mimi was.
 
 In the early years after she had left Harlem she had on numerous
 occasions met former acquaintances of hers on the street. Sometimes she
-had bowed and spoken a few words, sometimes she had passed rapidly by
+had bowed and spoken a few words&NoBreak;—sometimes she had passed rapidly by
 and hated herself for doing so for days afterwards. Six years and more
 had apparently wiped all trace of her former days from the slates of
 Harlem, the ever-changing population either too busy or too uninterested
@@ -7562,14 +7471,19 @@ had relapsed into a silence that galled her when she had been met by the
 curt statement that in itself was a challenge: "Oh, you're a
 'nigger-lover'&NoBreak;—and from the South too!" …
 
+::: {.small-break}
+:::
+
 Steadily she kept to the course she had set despite these and other
 distractions. Madame Francine's visits to the new shop in Fifty-seventh
 Street became more and more infrequent, now that she spent most of her
 time in her home at Mount Vernon and her winters in Florida. Mimi was
 now actually the mistress of the place and she occupied the room which
 would have been Madame Francine's, though there was always a desk ready
-for her when she chose to come in and consult with Mimi on matters of
-importance. …
+for her when she chose to come in and consult with Mimi on matters of importance. …
+
+::: {.small-break}
+:::
 
 Mrs. Horace Crosby, late of Chicago, where her Rotary Club husband had
 manipulated certain markets in grain, very much to the advantage of the
@@ -7611,16 +7525,15 @@ seen him. Big dark eyes and long hair and the sweetest velvet
 jacket&NoBreak;—he looked just like a Sicilian bandit, though I've never seen
 one, but I just know they look like that. He made me feel all creepy
 inside&NoBreak;—say, I'll take you down to meet him&NoBreak;—he's such a dear I know
-you'll fall in love with him right off "
+you'll fall in love with him right off&NoBreak;⸺"
 
 "Thanks&NoBreak;—you're very kind but I just can't possibly make it this
 afternoon," Mimi hastily interrupted her. "Ought really to be at work
 now but just couldn't resist the temptation of having luncheon with
-you," she added as she saw the childish pout of disappointment which
-fitted instantly over Mrs. Crosby's face when she met opposition to any
+you," she added as she saw the childish pout of disappointment which flitted instantly over Mrs. Crosby's face when she met opposition to any
 wish of hers.
 
-"Well, some other day then-but you must see him!" Mrs. Crosby smiled,
+"Well, some other day then&NoBreak;—but you *must* see him!" Mrs. Crosby smiled,
 mollified by Mimi's insincere compliment.
 
 Mimi sank into the soft cushions and watched the shops and passers-by
@@ -7659,8 +7572,7 @@ laces, oils, and drawings, usually of tender scenes of lovers strolling
 through sylvan bowers or kissing each other awkwardly under
 impossible-looking trees, odds and ends of all sorts of trinkets
 designed by masters of inutility and banality, boxes and closets and
-trunks disgorged an endless display of loot. Ninety percent of the stuff
-is junk, Mimi concluded. Had she been asked by Mrs. Crosby to advise her
+trunks disgorged an endless display of loot. Ninety per cent of the stuff is junk, Mimi concluded. Had she been asked by Mrs. Crosby to advise her
 before she had bought them, Mimi was certain she would have done
 everything in her power to have prevented their purchase. There was no
 need nor did Mrs. Crosby want criticism now, only exclamations of praise
@@ -7677,19 +7589,18 @@ rang.
 
 "Answer it, won't you, Miss Daquin, for me? That's a dear! These silly
 little French phones annoy me so&NoBreak;—why don't they show some initiative
-and put in telephones like we have in America ?"
+and put in telephones like we have in America?"
 
 "There's a man named Forrester calling," Mimi told her when she had
 answered the telephone.
 
-"Oh, Jimmy Forrester! Tell them to send him right up! No&NoBreak;—no, dear, you
-can't run away now. Jimmy is the cutest and sweetest boy&NoBreak;—even though
+"Oh, Jimmie Forrester! Tell them to send him right up! No&NoBreak;—no, dear, you
+can't run away now. Jimmie is the cutest and sweetest boy&NoBreak;—even though
 he does laugh at me and some of my ways. He swears he doesn't but some
 of the things he says sometimes sound suspiciously like he's
 chaffing&NoBreak;—that's a nice word, isn't it? I picked it up in London last
 week&NoBreak;— … Oh, dear! you really must go? I do wish you'd take the
-afternoon off and come along to help me buy a few little things I need
-…"
+afternoon off and come along to help me buy a few little things I need. …"
 
 But Mimi already had put her hat on and was half-way to the door, with
 elaborate indefiniteness promising to look in on Mrs. Crosby again "the
@@ -7698,16 +7609,15 @@ to have no minutes free for her rotund hostess as long as she was in
 Paris. These promises and Mrs. Crosby's reiteration of her demands that
 Mimi spend all her spare time with her took a longer time than Mimi
 knew. She wanted to get away but her hostess had launched into a life
-history of Jimmy Forrester and resignedly Mimi listened.
+history of Jimmie Forrester and resignedly Mimi listened.
 
-" … He comes of a very good family in New York&NoBreak;—they haven't much
-money but they've got position Jimmie's connected with a big brokerage
-house in New York that handles a lot of Mr. Crosby's business Jimmie
-does practically all of Horace's buying and selling of stocks or
-bonds&NoBreak;—frightfully smart, Jimmy is, and bright as a steel
-trap&NoBreak;—Jimmie's just like he's my own son. …
+“ … He comes of a very good family in New York&NoBreak;—they haven't much
+money but they've got position&NoBreak;—Jimmie's connected with a big brokerage
+house in New York that handles a lot of Mr. Crosby's business&NoBreak;—Jimmie does practically all of Horace's buying and selling of stocks or
+bonds&NoBreak;—frightfully smart, Jimmie is, and bright as a steel
+trap&NoBreak;—Jimmie's just like he's my own son. …"
 
-"Hello, Jimmie dear I want you to meet a friend of mine who's been
+"Hello, Jimmie dear&NoBreak;—I want you to meet a friend of mine who's been
 trying her hardest to slip away before you came. Miss Daquin, this is
 Jimmie Forrester. You two ought to know each other real well"; and Mrs.
 Crosby beamed with maternal benedictions upon them.
@@ -7715,7 +7625,7 @@ Crosby beamed with maternal benedictions upon them.
 Jimmie Forrester&NoBreak;—James H. Forrester was the name engraved on his
 stationery&NoBreak;—bowed and scanned Mimi from head to foot as he bowed. He
 was tall and slender, brown hair greying at his temples, his face lean
-and tanned. His face in repose, was indistinguishable from thousands of
+and tanned. His face, in repose, was indistinguishable from thousands of
 carefully groomed and tolerably handsome young men to be seen any
 afternoon on Fifth Avenue or in the fashionable streets near Piccadilly.
 
@@ -7737,8 +7647,7 @@ garments she had brought forth for Mimi's inspection.
 
 "The Holy Behemoth's been talking you deaf, dumb and blind," he
 whispered with a nod in the general direction of Mrs. Crosby, who was
-humming a music hall air she had heard the night before. Or, rather she
-hummed with a peculiar dissonance the tune she thought she had heard.
+humming a music-hall air she had heard the night before. Or, rather, she hummed with a peculiar dissonance the tune she thought she had heard.
 
 "Not so bad&NoBreak;—she has her good points. I wish I could have saved her the
 job of buying a lot of the things she's been showing me."
@@ -7768,11 +7677,9 @@ once!" Fearing it might be Mrs. Crosby, Mimi went to the telephone and
 found her fears well-grounded. Even through the machine one got a
 distinct sense of gushing good will, of sweetness and light.
 
-"My dear, I was so afraid I'd never get you&NoBreak;—we're having dinner
-tonight&NoBreak;—just a little comfy party of us&NoBreak;—and you must come&NoBreak;—I won't
+"My dear, I was so afraid I'd never get you&NoBreak;—we're having dinner to-night&NoBreak;—just a little comfy party of us&NoBreak;—and you must come&NoBreak;—I won't
 take 'no’ for an answer. All the shops are closed now and you can't work
-all the time, it's not good for any of us&NoBreak;—'all work and no play,’ you
-remember. … Mrs. Crosby's voice was laden with little unexpected
+all the time, it's not good for any of us&NoBreak;—'all work and no play,' you remember. …" Mrs. Crosby's voice was laden with little unexpected
 thrills and flute-like runs that she fancied were quite cute and
 fascinating. She never got out of practice, for she generously bestowed
 the silveriness of her tones on male and female alike, even on the
@@ -7785,7 +7692,7 @@ its shining silver trimmings and silken upholstery.
 
 She knew Forrester would be in the car, having sensed that he had been
 responsible for the dinner invitation. As they were whirled through the
-Boulevard Madeleine and down the Rue Royal to Maxim's she listened to
+Boulevard Madeleine and down the Rue Royale to Maxim's she listened to
 Mrs. Crosby's cooing exclamations of pleasure that she had accepted,
 while she watched the rounded broadness of Mr. Crosby's back and the
 straight lines of Forrester's in the seats in front of them.
@@ -7884,7 +7791,7 @@ He said nothing but in his eyes she read his thoughts&NoBreak;—she had not
 succeeded in deceiving him. The consciousness he knew her fear gave him
 an advantage that made her uncomfortable.
 
-"Tell me about Mrs. Crosby. "The dear old Behemoth,’ you called her, I
+"Tell me about Mrs. Crosby. 'The dear old Behemoth,’ you called her, I
 believe," she sought to divert him.
 
 "She's still buying junk&NoBreak;—and Horace is howling louder than ever.
@@ -7919,12 +7826,10 @@ invitation to tell her why he had followed her. That was exactly what he
 did.
 
 "Don't think me foolish, silly, childish. Perhaps I'm all three and if I
-am I don't care. I've always laughed at the notion of 'love at first
-sight but I won't do it again&NoBreak;—'"
+am I don't care. I've always laughed at the notion of 'love at first sight' but I won't do it again&NoBreak;—"
 
 "Don't be foolish. You have seen me twice. You know nothing whatever
-about me other than that I work for my living at Francine's. I might be
-an adventuress."
+about me other than that I work for my living at Francine's. I might be an adventuress&NoBreak;⸺"
 
 "Please don't," he pleaded. "Be serious. Let me finish."
 
@@ -7943,9 +7848,7 @@ her desk and hung it up again when she heard his voice. As she started
 to leave the building for the day, she saw him waiting outside just in
 time to dart back into the building and go out by the back door. He
 wrote her but his letters were unanswered. Once she saw him crossing
-perilously Fifth Avenue, dodging taxicabs and buses by a hair's breadth
-while their drivers cursed and shouted at him fluently but a nearby shop
-gave her friendly refuge.
+perilously Fifth Avenue, dodging taxicabs and buses by a hair's-breadth while their drivers cursed and shouted at him fluently but a near-by shop gave her friendly refuge.
 
 She prayed he would become disheartened, angry with her. And even as she
 prayed, a malevolent spirit within her was battling with her prayer and
@@ -7968,14 +7871,12 @@ encountered.
 
 Suppose I should marry him? I'd live in constant terror all my life,
 fearing that he would find out about Jean, about my race. The latter did
-not seem so important, but could she give up Jean forever? She knew she
+not seem so important, but could she give up Jean for ever? She knew she
 couldn't. Fanciful plans sprang to her mind and as quickly were
 rejected. She thought of telling him Jean was a nephew, the child of
 some mythical and deceased sister or brother. No, she couldn't do
-that&NoBreak;—she couldn't live a lie like that. She thought of leaving him
-with the family in County. They had learned to love him as their own
-child and had looked alarmed when she had mentioned that someday she
-would take him with her. She could establish a trust fund with all the
+that&NoBreak;—she couldn't live a lie like that. She thought of leaving him with the family in Westchester County. They had learned to love him as their own
+child and had looked alarmed when she had mentioned that some day she would take him with her. She could establish a trust fund with all the
 money she possessed and insure at least reasonable comfort for him. No,
 that was impossible&NoBreak;—she could never give him up that way.
 
@@ -8127,8 +8028,7 @@ lips pressed tightly together, and his words came short and crisp from
 the emotion that lay behind them. Mimi felt her resolution to tell him
 all slipping away into thin air. She did not want to hurt him further,
 though she knew that for his own good and hers she must tell him now.
-She braced herself as though she were about to plunge into an icy bath
-in January
+She braced herself as though she were about to plunge into an icy bath in January.
 
 "I'll tell you why I sent for you," she began. "I did run away from you
 in Paris. And I've been running from you here in New York because I knew
@@ -8165,12 +8065,10 @@ replaced the expression of pain.
 "Here is what is back of it! I told you that you didn't know anything
 about me or my life&NoBreak;—" she began.
 
-"But I do. Mrs. Crosby has given me your whole history, she went to
-Francine for what she herself didn't know already."
+"But I do. Mrs. Crosby has given me your whole history&NoBreak;—she went to Francine for what she herself didn't know already."
 
 "But neither Mrs. Crosby nor Francine knows anything about me before I
-went to Francine's eight years ago to work. And there's a lot in my life
-back of that, I'm going to tell you the whole story and then you'll see
+went to Francine's eight years ago to work. And there's a lot in my life back of that&NoBreak;—I'm going to tell you the whole story and then you'll see
 why&NoBreak;⸺"
 
 Jimmie shook off his lethargy, his air of supplication.
@@ -8221,8 +8119,7 @@ selves." They did look. It was the marble monstrosity of Cupids and bows
 and arrows Mrs. Crosby had bought in Paris from the romantic-looking
 sculptor with "the big, dark eyes and long hair and the sweetest velvet
 jacket." But Mr. Crosby, gruff and kindly and intensely practical, gave
-them a cheque&NoBreak;—"You youngsters'll know what you want better'n an old
-man like me get what you want with it."
+them a cheque&NoBreak;—"You youngsters'll know what you want better'n an old man like me&NoBreak;—get what you want with it."
 
 Madame Francine wept throughout the ceremony and her tears were because
 she loved Mimi and not&NoBreak;—well, not very much because she did not know
@@ -8245,8 +8142,7 @@ The Forrester house sat on the north side of Washington Square. Its
 high-ceiled walls and hand-carved woodwork, its air of mellowed age were
 all redolent of days when coaches-and-fours rolling easily through the
 Square sent flocks of broad-winged pigeons fluttering to safety on the
-huge, clumsy arch which took its name from the Square. Mimi loved the
-old-fashioned house it spoke to her in tender tones of the days of
+huge, clumsy arch which took its name from the Square. Mimi loved the old-fashioned house&NoBreak;—it spoke to her in tender tones of the days of
 splendour it had seen. Jimmie had wanted to dispose of most of the
 furnishings and furniture but she had restrained him. A new piece or two
 added to the comfort of the house, new draperies and wall-paper restored
@@ -8267,7 +8163,7 @@ bit more. She did nothing that could be called work other than
 supervising the work of her two maids or deciding with the cook what
 items of food should make up the evening dinner.
 
-In the mornings, négligé-clad, she poured Jimmie's coffee and commented
+In the mornings, *négligé*-clad, she poured Jimmie's coffee and commented
 with more or less interest on the things he read to her, between
 mouthfuls, from the morning paper. She rather wished he wouldn't read to
 her, for it spoiled in a measure her own reading of the paper after he
@@ -8287,7 +8183,7 @@ for Jimmie's homecoming and dinner. In the evening they went to the
 theatre or to a supper club or cabaret or, occasionally, they dined at
 the Crosbys’ or with other friends or in turn entertained at dinner. Her
 placid existence was so restful, so different from the stormy life which
-had been hers that Mimi wished it could be forever the same simple one.
+had been hers that Mimi wished it could be for ever the same simple one.
 When Jimmie had swept aside her attempts to tell him why she could not
 marry him, Mimi had resolutely set her will towards securing some of
 that happiness which had eluded her. Grimly she resolved that she would
@@ -8329,7 +8225,7 @@ laws. … And here's a story where a crowd of women down in Louisiana
 tarred and feathered another woman and run her out of town. Kinda rough
 on the gal but she must've been pretty rotten. And over in Texas they
 lynched another nigger. They're really cleaning things up. This Klan's
-stirring up things all over-little rough, maybe&NoBreak;—but these kikes and
+stirring up things all over&NoBreak;—little rough, maybe&NoBreak;—but these kikes and
 Catholics and niggers got to be kept under control. …"
 
 Mimi listened only half-heartedly to Jimmie's selection of the news
@@ -8343,8 +8239,7 @@ night&NoBreak;—they're having a few people in to meet some Chinaman&NoBreak;�
 Horace had to deal with to get some concession he wanted. Guess we'll
 have to go."
 
-"You go along, Jimmie, and let me stay at home, won't you?" Mimi asked,
-"I'm fed up on dinners and parties&NoBreak;—you see the same people and hear
+"You go along, Jimmie, and let me stay at home, won't you?" Mimi asked. "I'm fed up on dinners and parties&NoBreak;—you see the same people and hear
 the same things and drink the same liquors at all of them."
 
 "But Horace and the Holy Behemoth, Eulalia, will get sore if you don't
@@ -8353,12 +8248,10 @@ show up, Pet."
 "They'll get over it. I really am sick of the same old routine, there's
 never anything new and it all seems so futile, wasting so much time&NoBreak;⸺"
 
-"That comes from reading these stories by fellows like Dreiser and
-Sinclair Lewis I told you they'd make you unhappy. That's why I leave
-those birds alone they're always picking flaws in the best civilization
+"That comes from reading these stories by fellows like Dreiser and Sinclair Lewis&NoBreak;—I told you they'd make you unhappy. That's why I leave those birds alone&NoBreak;—they're always picking flaws in the best civilization
 the world's ever seen&NoBreak;⸺"
 
-Bathtubs and radio and big business, eh?" Mimi murmured softly, perhaps
+"Bathtubs and radio and big business, eh?" Mimi murmured softly, perhaps
 a shade too softly.
 
 "Yes&NoBreak;—bathtubs&NoBreak;—and radio and all the other things you sneer at&NoBreak;—but
@@ -8367,7 +8260,7 @@ have these same benefits this civilization's brought you," snapped
 Jimmie testily.
 
 "Oh, well, if you're going to get angry about it, I'll go. Only, please
-don't raise your voice so remember the maid is probably listening," Mimi
+don't raise your voice so&NoBreak;—remember the maid is probably listening," Mimi
 tried to calm him as he rose from the table.
 
 "Who's shouting?" Jimmie demanded. "And what if I do? This is my house,
@@ -8379,8 +8272,7 @@ half parted, and looked at him, her eyes smiling. He kissed her again on
 her lips and their warm touch made him contrite, ashamed of his anger.
 
 "Forgive me, Mimi dear&NoBreak;—I shouldn't have spoken so hastily. But you
-know it's good business for us to keep on good terms with the Crosbys
-she's a nut and he's cranky as the devil but I do make a lot of money
+know it's good business for us to keep on good terms with the Crosbys&NoBreak;—she's a nut and he's cranky as the devil but I do make a lot of money
 out of him."
 
 When Jimmie had again begged forgiveness for his outburst and had left
@@ -8408,8 +8300,7 @@ active too long to content itself with the calm placidity of being a
 housewife. Jimmie was more set than ever that she should remain at home.
 Since they were married his brokerage business had prospered amazingly
 and he lavished clothes and jewellery and other luxuries upon her. "I'm
-just like a Jew," he laughed one day when he brought her an especially
-handsome pair of earrings, an ornate blending of diamonds and rubies,
+just like a Jew," he laughed one day when he brought her an especially handsome pair of ear-rings, an ornate blending of diamonds and rubies,
 "dressing up my wife to show that business is good." So far as she could
 trace it definitely, her discontent was born one night at a gay party
 after the theatre at one of the very smart and very expensive night
@@ -8420,8 +8311,8 @@ ungraceful and intricate new steps. They are working at pleasure and
 happiness just as though it were a trade, she concluded. "They dance,"
 she told Jimmie when he had come back to the table puffing and blowing
 after dancing with Mrs. Shepherd, a young and rather pretty divorcee,
-"as though they were saying: "This night is costing me a couple of
-hundred dollars and I will get two hundred dollars’ worth of fun out of
+"as though they were saying: 'This night is costing me a couple of
+hundred dollars and I *will* get two hundred dollars’ worth of fun out of
 it!'" Jimmie had looked at her queerly but had said nothing.
 
 After that night she watched the faces in the street, in the theatre,
@@ -8479,8 +8370,7 @@ he did not notice the unmistakable comment.
 "And they're on to us, too," he cheerfully went on. "Before the war we
 had them fooled&NoBreak;—they believed everything we did or said was right
 because we said it, we who have built up this great industrial machine.
-But the war opened their eyes. They see us now for what we are an army
-waving banners of Christianity but with guns in our hands, the folds of
+But the war opened their eyes. They see us now for what we are&NoBreak;—an army waving banners of Christianity but with guns in our hands, the folds of
 the banner hiding traders and industrialists who see that missionaries
 are sent where there are rich resources to be found."
 
@@ -8499,17 +8389,16 @@ was reasonable ground for attributing that advance to our religion. But
 what did they see during the war? They saw white nations murdering white
 nations with all the hellish devices&NoBreak;—I beg your pardon, Mrs.
 Forrester&NoBreak;—that industrialism could devise. They began then to wake up
-and ask themselves: "What is this Christianity they've been forcing down
+and ask themselves: 'What is this Christianity they've been forcing down
 our throats at the point of a gun?’ Now they're realizing that we
-ourselves don't know what Christianity is&NoBreak;—we're divided up into
-different faiths and each one of those faiths is divided in turn into a
+ourselves don't know what Christianity is&NoBreak;—we're divided up into different faiths&NoBreak;—and each one of those faiths is divided in turn into a
 thousand different denominations, Baptists and Methodists and
 Episcopalians and Holy Rollers, modernists and fundamentalists who spend
 most of their time arguing over what they believe and what the other
 fellow does not believe. Yet we go to the so-called heathens with guns
-in our hands and say, virtually: "Take our creeds and our civilization!
-Don't ask us to prove they're superior&NoBreak;—we know they are and if you
-dare question or refuse them we'll shoot!""
+in our hands and say, virtually: 'Take our creeds and our civilization!
+Don't ask us to prove they're superior&NoBreak;—*we* know they are and if you
+dare question or refuse them we'll shoot!'"
 
 "I suppose next you'll be saying there's nothing good in the white man's
 civilization&NoBreak;—that we all ought to start living in straw huts and
@@ -8520,7 +8409,7 @@ But Meekins, young, eager, enthusiastic, was thoroughly aroused. His
 eyes shone behind his horn-rimmed spectacles and his blonde hair rose
 belligerently above his flushed fair face.
 
-"No, I don't mean anything of the kind." he said, leaning towards
+"No, I don't mean anything of the kind," he said, leaning towards
 Jimmie. "Our civilization has undoubted advantages&NoBreak;—we have developed
 the sciences and we have developed machinery and invention to a point
 the world's never reached before. Our gods are steam and electricity and
@@ -8578,15 +8467,14 @@ tomb now&NoBreak;⸺"
 "I was reading a book by a man named Stoddard the other day&NoBreak;—" Jimmie
 interrupted her, but Meekins snorted him into silence.
 
-"Stoddard&NoBreak;—a professional Cassandra&NoBreak;—taking fake biology and distorted
-history-milking gullible buyers of books for fat royalties!" Meekins
+"Stoddard&NoBreak;—a professional Cassandra&NoBreak;—taking fake biology and distorted history&NoBreak;—milking gullible buyers of books for fat royalties!" Meekins
 half-shouted, forgetting social amenities in his anger. Jimmie flushed a
 deep brick-red and relapsed into a moody silence. "But Mrs. Forrester's
-right," Meekins went on, "They are tearing down all they've built and
+right," Meekins went on. "They are tearing down all they've built and
 they're creating new instruments of destruction that'll wipe out faster
 than industrialism can produce."
 
-"There was a story in the Times last week," Mimi interjected, glad to
+"There was a story in the *Times* last week," Mimi interjected, glad to
 find support for her statement, though she loyally resented Meekins'
 abrupt discourtesy towards Jimmie, "telling of the invention of a new
 electric ray so powerful it can wipe out every living thing, even to
@@ -8605,7 +8493,7 @@ Jimmie's comment. Mimi knew he was thinking of the way in which Meekins
 had stuck to his contentions, which, she was aware from experience, had
 not been altogether pleasing to Jimmie. All of us hate to hear
 unpleasant truths, she thought forgivingly. "He's just the sort of damn
-fool who'd shout "Three cheers for the Ku Klux Klan! at a Knights of
+fool who'd shout 'Three cheers for the Ku Klux Klan!' at a Knights of
 Columbus picnic!" was Jimmie's final verdict as he turned out the light
 and climbed into bed. …
 
@@ -8616,7 +8504,7 @@ car worked its way up the Avenue through the throngs of Jewish clothing
 workers that poured from the cross streets south of Madison Square,
 Jimmie recited, with an airy wave of his hand at the homegoing toilers:
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 How odd
 
 Of God
@@ -8672,7 +8560,7 @@ deal he's trying to put over. I did the best I could&NoBreak;—even went down t
 an employment agency on Madison Avenue and hired special Japanese
 waiters to serve the dinner&NoBreak;—wanted to make him feel right at home. But
 I've had all sorts of trouble to-day trying to keep Maggie from hitting
-one of the Japs with a skillet. …
+one of the Japs with a skillet. …"
 
 Mimi smiled sympathetically at the fat, nervous old woman. She smiled
 briefly and pityingly when Mrs. Crosby had ambled off to greet some
@@ -8698,7 +8586,7 @@ Kansas City, but Bellamy, Junior, shuddered when some uncouth person
 tactlessly brought up the subject of the origin of the Bellamy millions.
 
 He ostensibly was a writer, but beyond certain vague and delightfully
-cryptic hints that someday his *major opus* would make the world sit up
+cryptic hints that some day his *major opus* would make the world sit up
 and take notice, no one could definitely tell what he did beyond
 assiduous application to his beloved avocation of being a bon-vivant, a
 Chesterfieldian and immaculate man of the world. Once he had confided to
@@ -8723,13 +8611,13 @@ the others present.
 
 "Tell me, Bert, who *are* all these people?" she asked him.
 
-"The Holy Behemoth alone knows and I doubt if she knows them all! She's
+"The Holy Behemoth alone knows&NoBreak;—and I doubt if she knows them all! She's
 certainly outdone herself to-night!" he exclaimed as they stood looking
 over the crowd.
 
 "There's Miss Gloria Russell acting literary&NoBreak;—no, not that one&NoBreak;—the
 girl in the pink dress with the teeth sticking out like a circular
-awning over a window. She reads the Times Book Review every Sunday&NoBreak;—and
+awning over a window. She reads the *Times Book Review* every Sunday&NoBreak;—and
 if you haven't read the books yourself, you'll believe she's read every
 book that's ever been published. My, how that gal can quote Dante and
 Homer and Housman&NoBreak;—she must have a bookshelf of Bartletts! She's hoping
@@ -8747,7 +8635,7 @@ gosh, what'd she expect when she went cradle-snatching?"
 
 "Mr. Pepys, who's the stunning-looking girl dressed in red who's just
 come in?" Mimi inquired. The Carroll-Scott affair was of long standing
-and she knew all about it. Bert is forgetful, she thought, he's made the
+and she knew all about it. Bert *is* forgetful, she thought, he's made the
 same statement about Mrs. Carroll a dozen times. And the girl who had
 just entered was a beauty.
 
@@ -8771,7 +8659,7 @@ A flood of pity for the bungling, ludicrous old woman welled in Mimi's
 heart. But the object of her pity was wholly unaware of the little drama
 being enacted of which she was one of the principals.
 
-" … and she'll cost Horace a pretty penny before she's through with
+“ … and she'll cost Horace a pretty penny before she's through with
 him," Bert was saying to her.
 
 "What did you mean just now when you said she was going to be in the
@@ -8785,20 +8673,18 @@ her, incredulous that she could be so lacking in information. "That's
 because these boys will buy boxes for opening night and come back to see
 the show all during its run. If he's got real money, maybe he can be
 loosened up enough to finance a separate show, starring, of course, the
-girl he's interested in. Mimi dear, you really must brush up on these
-things you don't want people going around saying: 'She's pretty but so
+girl he's interested in. Mimi dear, you really must brush up on these things&NoBreak;—you don't want people going around saying: 'She's pretty but so
 naïve!’ Get yourself a teacher&NoBreak;—as a matter of fact, I might be able to
 squeeze you into my private class," Bert ended, with a chuckle that
 agitated his rotund little body like a red rubber ball that's been
 bounced on the floor, Mimi thought. "Thank goodness, there's dinner. I
-hope Horace trots out some of that Moet et Chandon&NoBreak;—I could drink a
+hope Horace trots out some of that *Moet et Chandon*&NoBreak;—I could drink a
 gallon," Bert added cheerfully as dinner was announced.
 
 At Mimi's right sat a banker from a town in Iowa the name of which she
 had never heard who talked, when he did cease momentarily giving his
 attention to his food, of mortgages and balances and the "Follies" which
-he had attended the night before. "And just to think that Lalie
-Hoskins'd marry a man with all the money Crosby's got. Why, I used to
+he had attended the night before. "And just to think that 'Lalie Hoskins'd marry a man with all the money Crosby's got. Why, I used to
 pull her hair in school&NoBreak;—she sat right in front of me," he volunteered
 admiringly when Mimi did not join in his enthusiastic praises of the
 current number of the "Follies."
@@ -8825,8 +8711,9 @@ word for him was "the Chinese" or "the Chinaman"). His calm dignity
 interested her&NoBreak;—beside the uneasy and garrulous, the sophisticated and
 unsophisticated, the smartly and the not so smartly dressed group in the
 room, he seemed to her to possess the wisdom and the dignity of a bronze
-Buddha. She went over to him and sat down beside him. "I was talking
-last night to a young professor who's spent some time in your country,
+Buddha. She went over to him and sat down beside him.
+
+"I was talking last night to a young professor who's spent some time in your country,
 Mr. Chuan" (she wished she had asked beforehand what the proper form of
 his name was), "and he was telling us you of the East are beginning to
 look on Western civilization with considerable less enchantment than you
@@ -8852,7 +8739,7 @@ shoot straight enough.'"
 
 He looked at her again sharply as he smiled.
 
-"We Orientals are accused of being inscrutable impossible to understand,
+"We Orientals are accused of being inscrutable&NoBreak;—impossible to understand,
 mysterious. But to us you of the West are just as difficult to
 comprehend. For example, you spend millions of dollars every year on
 missions in our country, you send us hundreds of missionaries to win us
@@ -8882,7 +8769,7 @@ are interested in Christianity not as a religion so much as the religion
 of the nations which have developed science and power. But now we are
 seeing that the very power you have created may master you and destroy
 you and us. Do you remember the statement of the Japanese statesman who
-said to the Westerner: "As long as we produced only men of letters, men
+said to the Westerner: 'As long as we produced only men of letters, men
 of knowledge, and artists, you treated us as barbarians. Now that we
 have learned to kill, you call us civilized'?"
 
@@ -8911,8 +8798,7 @@ discontent was taking form. She felt a new confidence filling her as she
 realized that perhaps there was some valid basis for the vague unrest
 which had been troubling her. As she hovered in that indefinite land
 between sleep and wakefulness, she mumbled to herself: "I don't know
-what I can do about it all, I'm sure, but there's emptiness, emptiness,
-everywhere " From the room beyond there came the steady, rhythmic sound
+what I can do about it all, I'm sure, but there's emptiness, emptiness, everywhere&NoBreak;⸺" From the room beyond there came the steady, rhythmic sound
 of Jimmie snoring. … 
 
 # Chapter XXIII
@@ -8944,7 +8830,7 @@ For hours Mimi sat and looked out upon the Square, long hours after
 Jimmie had ploughed his way down the steps and disappeared in the
 distance as he forged his way through the snow to the subway. Why, she
 asked herself&NoBreak;—and in presenting the question to herself she placed it
-before some greater power, some wiser and more far-seeing, One beyond
+before some greater power, some wiser and more far-seeing One beyond
 the confines of her own mind and spirit&NoBreak;—why was I given this restless
 spirit, this ceaseless inability to be content with what life has
 brought me? Why cannot I be like other women, able to content myself
@@ -9004,7 +8890,7 @@ huge, insatiable machine. Horace Crosby seeking release and
 forgetfulness in an empty, sordid affair with a woman, beautiful though
 she was, like Dolores d'Aubigny. Bert Bellamy drugging himself with the
 opiate of inquisitive prying into the affairs of the prominent and the
-near-prominent. Eulalie Crosby gaining the sobriquet, so appropriate, of
+near-prominent. Eulalia Crosby gaining the sobriquet, so appropriate, of
 the Holy Behemoth, by her restless rushing about in ponderous worry over
 trivial things. Jimmie with his lodges and clubs and booster
 organizations where he could bathe himself in the aura of importance,
@@ -9031,8 +8917,7 @@ Another man prayed to a God of vengeance, a God who had wisely taken
 counsel of man and decreed that this race or that one should be crowned
 as the chosen people. Blindly by obsessions of superiority, unbelievable
 cruelties were prayed over and asked of God by these molelike creatures
-who fancied their own infinitesimal wisdom superior to that of any other
-beings, human or devine. One thing and another they asked for, Gods of
+who fancied their own infinitesimal wisdom superior to that of any other beings, human or divine. One thing and another they asked for, Gods of
 varying stature were sought and found, in no wise differing from the
 reflection that the humans caught from their bedroom mirrors. Above all,
 they demonstrated through their prayers that they believed only in
@@ -9083,6 +8968,7 @@ the restlessness of the life around her.
 
 As she left the window and moved towards the fire, the telephone sent
 tiny shivers of sound through the quietness of the house. It was Jimmie.
+
 "Terribly sorry, dear, but Horace and I've got to go to Chicago on the
 Century this afternoon. Throw a few things in a bag like a good girl and
 give it to the boy I'm sending up. Bert Bellamy happened to be in the
@@ -9100,15 +8986,14 @@ prejudices. He didn't like Jews or Japanese or Italians or any other
 group that wasn't his own. She remembered his patronizing sneer at the
 Jews the night before as they drove to the Crosbys'. There were certain
 classes of Jews she preferred not coming into contact with just as there
-were classes of Negroes and classes of white people she very much sought
-a dear have the home his place to avoid. I'm probably a snobbish
+were classes of Negroes and classes of white people she very much sought to avoid. I'm probably a snobbish
 creature myself, she admitted, but at least it seems to me that the only
 people on earth who are not afraid of intellect are the Jews. …
 
 ::: {.small-break}
 :::
 
-Wearied with her gloomy mental peregrinations and her per-fervid seeking
+Wearied with her gloomy mental peregrinations and her perfervid seeking
 into the causes of her own restlessness, she ate an early luncheon and,
 wrapping herself warmly in her furs, set off with free swinging strides
 up the Avenue, exulting in the sweeping, stinging wind which rushed down
@@ -9147,8 +9032,7 @@ theatres.
 throng.
 
 "I'll tell you&NoBreak;—I want to see a Negro cabaret in Harlem. I've hinted to
-Jimmie but he had never offered to take me. Though he seems to know a
-lot about them himself" she thought, leaving the last sentence
+Jimmie but he had never offered to take me. Though he seems to know a lot about them himself&NoBreak;⸺" she thought, leaving the last sentence
 unuttered.
 
 Bert hailed a taxi and they were on their way. Mimi wondered just why
@@ -9167,8 +9051,7 @@ know who had taken over her Aunt Sophie's business when Mrs. Rogers had
 gone back to New Orleans to live.
 
 It came to her suddenly why the impulse to go to Harlem had sprung to
-her mind. It was the statement Wu Hseh-Chuan had made" … only your
-Negroes have successfully resisted mechanization …" was the way he
+her mind. It was the statement Wu Hseh-Chuan had made&NoBreak;—“ … only your Negroes have successfully resisted mechanization …” was the way he
 put it. Now that she was once again headed towards Harlem, she felt the
 old attraction which had come over her that first night in New York when
 her Aunt Sophie and she had come up in the subway and debarked at Lenox
@@ -9190,8 +9073,7 @@ the rectangle of dance floor but left the tables along the sides in soft
 shadow. Crowded high upon a narrow platform sat the orchestra, clad in
 dinner jackets and playing as though they were paying for the privilege
 of playing. Scurrying waiters hurried and slid and expertly wove their
-way in and out of the crowd of dancers and diners. A dinner jacketed,
-sleek-haired head waiter guided Mimi and Bert to a table where they sat
+way in and out of the crowd of dancers and diners. A dinner-jacketed, sleek-haired head waiter guided Mimi and Bert to a table where they sat
 watching the dancers. Mimi eagerly took it all in. She noticed that at
 the tables the parties were either all white or all Negro, there being
 seldom any mixing of the two groups.
@@ -9223,15 +9105,14 @@ to their bodies that made the others seem awkward and graceless. She
 commented on the fact to Bert, whose answer was: "Yeah, all the
 showgirls down town come up here and get stuff for Broadway." And as she
 watched them Mimi began to see for the first time what Wu Hseh-Chuan had
-meant&NoBreak;—it had taken an Oriental from halfway around the world to make
+meant&NoBreak;—it had taken an Oriental from half-way around the world to make
 her see things she had seen all her life and yet had never seen.
 
 The floor was too crowded. Bert wanted her to dance but one attempt made
 her content to sit and watch. The music had a strange effect upon her.
 Analysed, it was all wrong when judged by conventional musical
 standards. Taken as a whole, it formed a weird and oddly exciting
-cacophony of chords and exotic rhythms. A muted cornet sent forth hair
-disturbing peals like an eerie sound heard in a graveyard after
+cacophony of chords and exotic rhythms. A muted cornet sent forth hair-disturbing peals like an eerie sound heard in a graveyard after
 midnight. The saxophone grunted and slid up and down a facile scale of
 gurgling harmonies. Drums and the piano pounded a steady beat that had
 in them all the power and mystery and inflaming beauty of the tomtom.
@@ -9240,8 +9121,7 @@ its greatest charm in its freedom from rules, its complete disregard of
 set forms. It refused to be tied down, its creators wove harmonies out
 of thin air and transferred to their notes the ecstasy of a wild,
 unharnessed, free thing. She thought of nymphs gambolling in a virgin
-forest, on ground unsoiled by human foot. Dryads and hamadryads, wood
-and water nymphs every conceived creature of freedom came to her mind as
+forest, on ground unsoiled by human foot. Dryads and hamadryads, wood- and water-nymphs&NoBreak;—every conceived creature of freedom came to her mind as
 she sat and listened and felt the ecstasy the music made her feel. …
 
 ::: {.small-break}
@@ -9275,6 +9155,7 @@ cheerfully answered. A third man who had seen the fight completed the
 boastful one's rout when he described pungently the expression on the
 face of the defeated one: "He made a face like a nigger tasting his
 first olive!" …
+
 ::: {.small-break}
 :::
 
@@ -9283,8 +9164,7 @@ renewing of her old eagerness towards life. Here was something real that
 the unknowing and unseeing had called "native humour" and "Negro
 comedy." But, somewhat vaguely, she felt the thing went deeper than
 that. She speculated as to the lasting value of machines and all that
-they brought&NoBreak;—whether a radio over which came "Yes, We Have No Bananaş"
-added measurably to the sum total of happiness. She was wondering yet
+they brought&NoBreak;—whether a radio over which came "Yes, We Have No Bananas" added measurably to the sum total of happiness. She was wondering yet
 when sleep overcame her. …
 
 ::: {.small-break}
@@ -9322,7 +9202,7 @@ note poured from parted lips. The harsh guttural tones of the German
 were transmuted into a finespun sound as pure and delicate as a silken
 thread. Out it poured.
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 If thou art near me, I will go with joy to death and rest;
 
 Ah, how happy were my end, with the pressure of thy fair hands and the
@@ -9350,10 +9230,10 @@ eyes mystic rooms, some of them long closed, some of them never opened
 for her before, all of them musty through long dark days and longer
 nights of disuse.
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 Nobody knows the trouble I see,
 
-Nobody knows but Jesus…
+Nobody knows but Jesus. …
 :::
 
 
@@ -9364,7 +9244,9 @@ began as she watched them to lose their unearthly diaphanousness and,
 like Galatea, to become flesh and blood. The transformation did not
 startle nor alarm her&NoBreak;—instead, held fast in the spell woven by the
 black singer, the re-creation of life in the figures before her seemed
-the most natural thing in the world. A vast impenetrable tangle of huge
+the most natural thing in the world.
+
+A vast impenetrable tangle of huge
 trees appeared, their pithy bulk rising in ebon beauty to prodigious
 heights. As she gazed, half afraid of the wild stillness, the trees
 became less and less blackly solid, shading off into ever lighter greys.
@@ -9393,14 +9275,14 @@ through numbers. The women too were seized and hurried away to huge,
 stinking hulks of ships, vessels a hundred times as huge as the craft
 hewn from great trees of the black warriors. …
 
-::: {.poem epub:type="z3998:poem"}
+::: {.poem}
 Sometimes I'm up,
 
 Sometimes I'm down,
 
 Oh, yes, Lord;
 
-Sometimes I'm almost to the ground…
+Sometimes I'm almost to the ground. …
 :::
 
 Another door was opened for Mimi. This time she saw a ship wallowing in
@@ -9418,7 +9300,7 @@ was an expansive field covered with white blossoms brilliant against the
 dusty green foliage of the cotton plants. Black figures bent low while
 near them stood with watchful eye and ready whip an overseer.
 
-Another time it was at the "big house"; another, at muscle-wearying and
+Another time it was at "the big house"; another, at muscle-wearying and
 spirit-crushing toil of another kind. But from them all there came these
 same weirdly sweet notes which now were being voiced by the slender dark
 figure on the platform yonder. A world of motion and of labour was
@@ -9436,8 +9318,7 @@ possess, her own people had not been deadened and dehumanized by bitter
 hatred of their fellow men. The venom born of oppression practiced upon
 others weaker than themselves had not entered their souls. These songs
 were of peace and hope and faith, and in them she felt and knew the
-peace which so long she had been seeking and which so long had cluded
-her grasp.
+peace which so long she had been seeking and which so long had eluded her grasp.
 
 Tears crept unnoticed to Mimi's eyes and made little cascades down her
 cheeks. A line of verse sprang to her mind with poignant
@@ -9459,12 +9340,17 @@ And his convictions, his prejudices were too deeply rooted, she was
 sure, to enable him to comprehend without pain and suffering. He had
 done all he could&NoBreak;—it was not wholly his fault. …
 
+::: {.small-break}
+:::
+
 A brilliant but cold sun was creeping over the housetops out of the East
 as she softly closed the door behind her and stood upon the topmost
 step. Another book in her life was being closed with the shutting of the
 door. Mimi raised her eyes to the cross on the church across the Square.
 Her head went up and her shoulders straightened. She joyously drew into
-her lungs deep draughts of the cold air. "Free! Free! Free!" she
+her lungs deep draughts of the cold air.
+
+"Free! Free! Free!" she
 whispered exultantly as with firm tread she went down the steps. "*Petit*
 Jean&NoBreak;—my own people&NoBreak;—and happiness!" was the song in her heart as she
 happily strode through the dawn, the rays of the morning sun dancing
