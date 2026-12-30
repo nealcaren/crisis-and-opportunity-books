@@ -2,11 +2,14 @@
 
 Rudolph Fisher's *The Walls of Jericho* was first published in 1928 by
 Alfred A. Knopf. On January 1, 2024, the book entered the public domain,
-allowing it to be freely reproduced and disseminated. This version based
-on a reprint available on the [Internet
-Archive](https://archive.org/details/wallsofjericho0000fish).
+allowing it to be freely reproduced and disseminated. This version is
+based on a copy available on the [Internet
+Archive](https://archive.org/details/wallsofjericho0000fish) and has
+been checked against a scan of the 1928 printing. A small number of
+printer's errors have been corrected.
 
-The cover image is from Archibol Motley's *Blues*, 1929 (oil on canvas).
+The cover image is from Archibald Motley's *Blues*, 1929 (oil on
+canvas).
 
 # Dedication {#dedication .dedication epub:type="preface"}
 
@@ -21,7 +24,7 @@ like her hair
 # Epigraph {#epigraph .epigraph epub:type="epigraph"}
 
 ::: poem
-Joshua fit d' battle of Jericho        
+Joshua fit d' battle ob Jericho
 
 And d' walls come tumblin' down---
 :::
@@ -43,7 +46,7 @@ Has any New Yorker confessed to the rest---that when aristocratic Fifth
 Avenue crosses One Hundred Tenth Street, leaving Central Park behind, it
 leaves its aristocracy behind as well? Here are bargain-stores, babble,
 and kids, dinginess, odors, thick speech. Fallen from splendor and
-doubtless ashamed, the Avenue burrows into the ground--- plunges beneath
+doubtless ashamed, the Avenue burrows into the ground---plunges beneath
 a park which hides it from One Hundred Sixteenth to One Hundred
 Twenty-fifth Street. Here it emerges moving uncertainly northward a few
 more blocks; and now---irony of ironies---finds itself in Negro Harlem.
@@ -52,7 +55,7 @@ You can see the Avenue change expression---blankness, horror,
 conviction. You can almost see it wag its head in self-commiseration.
 Not just because this is Harlem---there are proud streets in Harlem:
 Seventh Avenue of a Sunday afternoon, Strivers' Row, and The Hill. Fifth
-Avenue's shame lies in having missed these so-called dicky sections, in
+Avenue's shame lies in having missed these so-called dickty sections, in
 having poked its head out into the dark kingdom's backwoods. A city
 jungle this, if ever there was one, peopled largely by untamed creatures
 that live and die for the moment only. Accordingly, here strides
@@ -88,7 +91,7 @@ Jinx Jenkins and Bubber Brown led the argument on opposite sides,
 reinforced by continuous expressions of vague but hearty agreement from
 their partisans:
 
-"Tell im 'bout it!"
+"Tell 'im 'bout it!"
 
 "That's the time, papa!"
 
@@ -117,11 +120,11 @@ the absence of upper incisors.
 
 "Some lawyer 'n other name' Merrit."
 
-"The one got Pat in that mess with d' government?"
+"The one got Pat in that mess with d' gover'ment?"
 
 "Nobody else," said Bubber.
 
-"Well ef he's a lawyer he sho' mus' know what he's doin'?"
+"Well ef he's a lawyer he sho' mus' know what he's doin'."
 
 "Don' matter what he is," argued Bubber. "Ef he move in that
 neighborhood, fays'll start sump'm sho'---and sho' as they start it, d'
@@ -137,38 +140,38 @@ shine's got no business bustin' into no fay neighborhood."
 "He got business bustin' in any place he want to go. Only way for him to
 git any where is to bust in---ain' nobody gon' *invite* him in."
 
-"Aw, man, whut you talkin' 'bout? Hyeh's a dicky tryin' his damnedest to
-be fay---like all d' other dickies. When they git in hot water they all
-come cryin' to you and me fo' help."
+"Aw, man, whut you talkin' 'bout? Hyeh's a dickty tryin' his damnedest
+to be fay---like all d' other dickties. When they git in hot water they
+all come cryin' to you and me fo' help."
 
 "And they git help, what I mean. Any time dickties start fightin', d'
-rest of us start fightin' too. Got to. Dickies can't fight."
+rest of us start fightin' too. Got to. Dickties can't fight."
 
 "Jes' 'cause they can't fight ain' no reason how come we got to fight
-fo' em."
+fo' 'em."
 
-"'Tain' nothin' else. Fays don' see no difference 'tween dicky shines
+"'Tain' nothin' else. Fays don' see no difference 'tween dickty shines
 and any other kind o' shines. One jig in danger is ev'y jig in danger.
-They'd lick them and come on down on us. Then we'd have to fight anyhow.
-What's use o' waitin'??"
+They'd lick *them* and come on down on *us*. Then we'd have to fight
+anyhow. What's use o' waitin'?"
 
-"Damn' if you'd ever go out o' yo' way to fight f' no dickies," Jinx
+"Damn' if you'd ever go out o' yo' way to fight f' no dickties," Jinx
 taunted.
 
 "Don' know---I might," Bubber said.
 
-"Huh!" discredited Jinx. "You wouldn' go out o' yo' way to fight f' yo'
-own damn self---and you far from a dicky."
+"Huh!" discredited Jinx. "You wouldn' go out o' yo' way to fight f' y'
+own damn self---and you far from a dickty."
 
 "Right," cheerfully agreed Bubber. "I'm far from a dickty, no lie. But I
 ain' so far from a rat." Jinx missed the meaning of this, so Bubber
-gilded up close to him and drove it home. "Fact I'm right next to one."
+sidled up close to him and drove it home. "Fact I'm right next to one."
 
 Encircling grins improved Jinx's understanding. "Next to nuthin'!"
 exploded he, giving the other a rough push.
 
 "Next to nuthin', then," acquiesced Bubber, caroming off. "You know what
-you is lots better 'n I do." Whereupon he did a triumphant little buck
+you is lots better'n I do." Whereupon he did a triumphant little buck
 and wing step, which ended in a single loud, dust-raising stamp. Dry
 dust and drier laughter floated irritatingly into Jinx's face. Jinx was
 long and limber but his restraint was short and brittle. Derision
@@ -267,7 +270,7 @@ for an occasional ironic glint.
 "This boogy," explained Bubber, "thinks he's bad. Come slippin' me 'bout
 my family. He knows I don't play nuthin' like that."
 
-"Needn't git uppity 'bout it," mumbled Jinx sullenly.
+"Needn' git uppity 'bout it," mumbled Jinx sullenly.
 
 "Ain' gittin' uppity. Jes' natchly don' like it, thass all. Keep yo'
 thick lips off my family ef y' know what's good fo' y'."
@@ -311,7 +314,7 @@ he spoke you had an irresistible impulse to clear your throat.
 
 Pat addressed Bubber. "You and Long-Boy still at it, huh?"
 
-"Aw---a' string-bean's crazy. I'm gon' snap 'im in two and string 'im
+"Aw---'at string-bean's crazy. I'm gon' snap 'im in two and string 'im
 one these times."
 
 "Know what I'm go'n' do with you two?"
@@ -333,7 +336,7 @@ for all. Best man come out---other one drug out. See?"
 "Well," grinned Bubber, "when I walk out, them rats'll have some bones
 to gnaw on anyhow," and he moved off toward the pool room.
 
-Ignoring Pat's attempt to play the genial host. Shine had already
+Ignoring Pat's attempt to play the genial host, Shine had already
 returned to his drink with an indifference hardly short of insult. He
 now replenished his glass from a pint bottle in his hand, and slipped
 the bottle into his own hip pocket.
@@ -354,7 +357,7 @@ for his drink, the other for his company.
 
 Pat feigned incredulity. "Mean that's *your* licker?"
 
-"'Tain't my brother's."
+"'Tain' my brother's."
 
 "Mean---" Pat's unbelief mounted "---mean---you buy licker somewhere
 else and bring it in my place to drink?"
@@ -363,8 +366,8 @@ Shine tossed off the rest of the glass, set it down on the bar counter,
 and looked upon Pat, who was almost as tall as himself, with a wearily
 tolerant smile.
 
-"'Sho' takes you a long time to see a thing," he remarked. "You hear me
-say it's 'scription. You ain't runnin' no drugstore, are y'? You see me
+"Sho' takes you a long time to see a thing," he remarked. "You hear me
+say it's 'scription. You ain' runnin' no drugstore, are y'? You see me
 drink it. You ain't blind, are y'? Yea, I bought it. Yea, I brought it
 here. Yea, I'm drinkin' it. Now what the hell 'bout it?"
 
@@ -394,7 +397,7 @@ A boy, overgrown, bigger by far than his fellow orphan asylumites, so
 much bigger that they never challenged him to do battle as they
 frequently challenged the others. As big, almost, as the superintendent,
 about whom the smallest thing was his pebble of a heart. They were all
-at work in the truck garden, Shrimpje, Frankfurter, Jellybean, and the
+at work in the truck garden, Shrimpie, Frankfurter, Jellybean, and the
 others, as well as this overgrown one whose name was then Joshua Jones.
 They were picking tomatoes, mostly green ones, to be taken to the
 kitchen and made into "pickalilly." They were seeing who could pick most
@@ -418,7 +421,7 @@ Grappled, scuffled, slipped, fell, and found the boy astride him.
 Pounding on his head---pounding---gone quite crazy, pounding. The super
 was stunned less by the pounding than by the fact that the boy kept
 doing it. Even after he was shaken off, the boy kept fighting
-aggressively. Without a rod it wasn't so easy to tame as overgrown
+aggressively. Without a rod it wasn't so easy to tame an overgrown
 sixteen-year-old devil. When they both let up, it was at least
 spiritually Joshua Jones's round.
 
@@ -501,9 +504,12 @@ reached him. Someone must have been hurt in the crash that would surely
 have come otherwise.
 
 "Thing nearly pulled me out the winder," he remarked when the piano was
-again under control. "Why the hell didn' y' let it go, then?" Shine
-looked rather blank. "Damn 'f I thought of it," he said and grinned at
-his own stupidity.
+again under control.
+
+"Why the hell didn' y' let it go, then?"
+
+Shine looked rather blank. "Damn' 'f I thought of it," he said and
+grinned at his own stupidity.
 
 ## III
 
@@ -538,8 +544,8 @@ There was quick and sober resentment on the part of Jinx and Bubber.
 "Trouble, maybe," Shine explained. "You know what's happened already.
 Guy tried to move in on One Hundred Forty-ninth Street, this winter and
 they dared 'em to take the stuff out of the van. Jes' las' month, four
-blocks from where we go tomorrow, somebody put dynamite under a shine
-that moved in on his hardness. Well, boss is making this dicky pay for
+blocks from where we go to-morrow, somebody put dynamite under a shine
+that moved in on his hardness. Well, boss is making this dickty pay for
 risk this time, and we get a bonus, see? But we got to get the stuff in
 safe, else---no bonus. And we got to keep our eyes open, or we may leave
 some of our hips right up there on that Court Avenue asphalt."
@@ -558,22 +564,22 @@ a lot mo' five buckses loose in the world 'n they is hips. Look yeh." He
 exhibited his own hips by drawing his coat in tight around the waist.
 "See them? It's took me twenty-five years to git them. And you talkin'
 'bout lettin' somebody throw dynamite at 'em fo' five bucks. Huh. Man
-down at Coney Island once offered me ten bucks a day jes' to let 'em
+down at Coney Island once offered me *ten* bucks a day jes' to let 'em
 throw baseballs at my haid---and baseballs don't explode."
 
-"Furthermore," Jinx added, "you could spare that haid. 'Twouldn' be no
+"Furthermo'," Jinx added, "you could spare that haid. 'Twouldn' be no
 loss whatsoever."
 
 "Point is," said Shine, "five bucks or nothin', I'm jes' tellin' y' to
 be ready, see? If anybody bother us jes' up and knock hell out 'n 'em,
 that's all."
 
-"You a pretty hard boogy, Mr. Shine," Bubber observed, "but I ain't
-never see you knock the hell out 'n no dynamite."
+"You a pretty hard boogy, Mr. Shine," Bubber observed, "but I ain' never
+see you knock the hell out 'n no dynamite."
 
 "Far as I'm concerned," contributed Jinx, "I'm ready now---to run. I
 been haulin' furniture, and I been haulin' pianos; but when they starts
-plantin' dynamite, this baby's gonna start haulin' hindparts!"
+plantin' dynamite, this baby's gonna start haulin' hind-parts!"
 
 "Be the first honest haulin' you ever done, too," commented Bubber.
 
@@ -606,17 +612,17 @@ of 'em."
 
 "Listen. You don't specially like no dickties, do y'?"
 
-"I ain't none too fond o' rats."
+"I ain' none too fond o' rats."
 
 "But dickties give you a very special pain, don't they?"
 
-"Lot's o' places. No lie."
+"Lots o' places. No lie."
 
 "Me too. Now that's where you and I are alike, see?"
 
 Shine's silence admitted nothing; but Pat went on:
 
-"Heard you say sumpin' 'bout movin' this dicky Merrit."
+"Heard you say sumpin' 'bout movin' this dickty Merrit."
 
 "Did?"
 
@@ -634,8 +640,8 @@ closer to the bar counter. "If Merrit died to-morrer---I wouldn' send
 Pat's mouth. "He put me in some time back, see? Damage suit---ten
 thousand berries. Hit a guy crossin' the speedway---knocked him f' a
 gool, the dumbbell. Well---it was pay off or see jail, and naturally I
-wasn' go'n' see jail. Coulda' got out cheaper may be, on'y this bird
-Merrit wouldn't listen to reason. Claim' he was go'n' bring in my
+wasn' go'n' see jail. Coulda' got out cheaper maybe, on'y this bird
+Merrit wouldn' listen to reason. Claim' he was go'n' bring in my
 occupation and lots o' other stuff if I didn' come clean---forcin' my
 hand, see? Knew I had cash and knew he could make me pay off by
 threatenin' to squeal. I ought to 'a' crowned him then, but he was too
@@ -658,7 +664,7 @@ Pat was almost reproachful. "'Course not---that ain't the kind o' bird I
 am. Hell, I ain't evil, Shine. Anyway th' ain' nothin' I kin do 'bout it
 now anyhow, is they?"
 
-"How 'n hell do I know?"
+"How'n hell do I know?"
 
 "All I want is his trade, man. Bygones kin be bygones, far as I give a
 damn. Gittin' even is woman's stuff---man don' hold no grudges. But if I
@@ -667,7 +673,7 @@ see?"
 
 "Unscheme yo' scheme, boogy."
 
-"Listen, I'm handlin' a Canadian Club that'll sell itself, no stuff. If
+"Listen. I'm handlin' a Canadian Club that'll sell itself, no stuff. If
 I kin git him to sample it, he'll take it---order it for himself and
 recommend it to his friends. It's bound to go big, see? But hyeh's the
 thing: if he knows I sent it he'll figure I'm tryin' to poison him and
@@ -703,7 +709,7 @@ moment, turned away wordless.
 
 Watching him go, Shine grinned, then frowned and muttered to himself:
 
-"Wise guy. Aimin' to choke Merrit and throw the blame on me. Jes' cause
+"Wise guy. Aimin' to choke Merrit and throw the blame on me. Jes' 'cause
 I bring my own licker in and pass up his kerosene. Can y' beat it------?
 Wonder how many kinds of a jackass that bozo thinks I am?"
 
@@ -813,7 +819,7 @@ when I was a youngster, I used to be scared to stay out after dark. It
 was pretty bad then---either a crowd of fay boys would catch a jig and
 beat him up or else a crowd of jigs would get a fay boy and teach him
 the fear of the Lord. In either case the thing would be the first
-skirmish of a pitched battle somewhere on the frontier. The shins
+skirmish of a pitched battle somewhere on the frontier. The shines
 tricked a half dozen Irish lads into One Hundred Thirty-fourth Street
 one night, I remember, and two of them never came out. Cops---there
 weren't any black cops then---always went in threes at least. And I
@@ -822,7 +828,7 @@ Hundred Thirty-fourth Street after one little West Indian ice-man---and
 galloped back without him. It was really comical."
 
 The others gave Bruce attention, watching him as he spoke. He too was
-fair, but less so than Merit, and his skin was uniformly pallid. His
+fair, but less so than Merrit, and his skin was uniformly pallid. His
 face was lean, his features prominent and severe to the point of
 austerity, the nose large and narrow, the chin advancing, the mouth
 wide, straight, and thin-lipped. As if to offset the ascetic in this
@@ -876,7 +882,7 @@ work, they will probably dynamite you."
 
 "You have?"
 
-"You heard about Gamby, last month," said someone. "They had a gang of
+"You heard about Gamby, last month," said some one. "They had a gang of
 toughs on hand and they wouldn't even let the movers land his stuff on
 the sidewalk. Had to get the police."
 
@@ -915,7 +921,7 @@ expressionless concrete.
 Twice a day, when sunlight touches the windows of this side in the
 morning and again of that side at night, Court Avenue smiles a chilly,
 crystalline smile. It is the sort of smile that goes with the words, "My
-dear! Can you imagine such a thing?" and you might suppose that the
+dear! Can you imagine such a thing!" and you might suppose that the
 street was returning even the sun's genial greeting and warm farewell
 with a disapproving sneer.
 
@@ -939,7 +945,7 @@ wholly adequate. Whenever a piano was to be hoisted, he saw to each
 important item: himself selected and anchored the tackle and guided the
 instrument through the window that was chosen to admit it.
 
-Pianos indeed, were his particular prey, his almost living archenemies.
+Pianos, indeed, were his particular prey, his almost living archenemies.
 He personified them, and out of controlling them, handling them,
 directing them helpless through midair, he derived a satisfaction
 comparable to that of a tamer of beasts. There was a superstition that a
@@ -957,7 +963,7 @@ and she could make forty on a level. It was Shine's ambition one day to
 win her away from old man Isaacs.
 
 The crew was usually made up only of Shine, Jinx, and Bubber, and these
-three in two years of cooperation had come to work together in a fashion
+three in two years of coöperation had come to work together in a fashion
 beyond fault-finding, carefully, quickly, punctually, untrailed by
 patrons' complaints.
 
@@ -970,23 +976,23 @@ deliberate malice, sped up to a roar, then coasted, shifting his spark
 to make the motor spit.
 
 "That'll wake up somebody," he grinned as Bess bang-banged like an
-automatic. "Come on you bomb-throwers---do your stuff---Let's go!"
+automatic. "Come on you bomb-throwers---do your stuff---let's go!"
 
 "Boy, lemme out this cab," said Bubber. "This darkey done gone crazy."
 
 "Shuh!" complained Jinx. "Ain't go'n' be no rough stuff in this
-neighborhood. Deader 'n Strivers' Row."
+neighborhood. Deader'n Strivers' Row."
 
 They drew up and backed against the curb before number three-thirteen.
-The door opened and Merit himself came out to meet them. He wore his
+The door opened and Merrit himself came out to meet them. He wore his
 usual air of nonchalance and his usual cherubic grin.
 
 "Hello, fellows," he greeted. "Get it all on one load? That's clever."
 
-All three stared. Such cordiality in a dicky was nothing short of
+All three stared. Such cordiality in a dickty was nothing short of
 astonishing, and it put the suspicious workers immediately on guard.
 
-While Jinx and Bubber unfastened van-doors, Merit went up to Shine and
+While Jinx and Bubber unfastened van-doors, Merrit went up to Shine and
 leaned carelessly against a tree. "What do you think of this?" he said,
 producing a letter.
 
@@ -999,26 +1005,26 @@ You are not wanted in this neighborhood.
 If you move in, we'll move you out.
 :::
 
-"Where'd you get it?" Shine asked Merit.
+"Where'd you get it?" Shine asked Merrit.
 
 "Found it in the vestibule when I came up to look around yesterday."
 
-"Humph," said Shine. "Jes' let 'em start sump 'n while we're here,
-that's all." And because he disliked dickties and wanted no talk with
-any one of them, he changed the subject rudely. "Where you want us to
-put this stuff?"
+"Humph," said Shine. "Jes' let 'em start sump'm while we're here, that's
+all." And because he disliked dickties and wanted no talk with any one
+of them, he changed the subject rudely. "Where you want us to put this
+stuff?"
 
 "Anywhere. Spread it all over the first floor. My housekeeper'll come in
 from the country-place and have it arranged later."
 
 "Hear that?" Jinx said to Bubber, out of sight at the rear of the van.
-"Thass what I say 'bout a spade. Spade can't git a little sump 'n
-without stretchin' it. His housekeeper. His country-place.
-Humph---what's a use lyin' like that------?"
+"Thass what I say 'bout a spade. Spade can't git a little sump'n without
+stretchin' it. His housekeeper. His country-place. Humph---what's a use
+lyin' like that------?"
 
 "He ain' lyin', fool. That jasper's got mo' bucks 'n you got freckles.
 Got a swell place on the upstate Pike, not far out o' town. Throws big
-parties and raises hell jes' like d' fays. Folks up there didn't know he
+parties and raises hell jes' like d' fays. Folks up there didn' know he
 was a jig till he had a party---and they offered him a million dollars
 fo' the place jes' to git him out. He wouldn' leave, though."
 
@@ -1030,7 +1036,7 @@ fo' the place jes' to git him out. He wouldn' leave, though."
 
 "Uh-huh."
 
-"Huh! You lie wuss 'n he do."
+"Huh! You lie wuss'n he do."
 
 Merrit's words came to them repeating, "Mrs. Fuller will take care of
 everything later."
@@ -1039,14 +1045,14 @@ everything later."
 
 "See what?"
 
-"Soon as a old crow gits up in d' world, he got to grab hisse 'f some
+"Soon as a old crow gits up in d' world, he got to grab hisse'f some
 other guy's wife."
 
 Bubber regarded him with pity. "How you figger dat out?"
 
 "*His* name ain't Fuller, is it?"
 
-"No. And yo' name ain't Sherlock. Don't you know what a housekeper is?
+"No. And yo' name ain' Sherlock. Don't you know what a housekeeper is?
 And ain't you never heard of sech a thing as a widow?"
 
 "Aw man, what you talkin' 'bout?"
@@ -1070,7 +1076,7 @@ What manner of dickty was this? He greeted you like an equal, casually
 shared his troubles with you, and did not seem to care in the least what
 the devil you did with his furniture.
 
-Jinx said sullenly to Bubber. "All he wants is for us to scratch up
+Jinx said sullenly to Bubber, "All he wants is for us to scratch up
 sump'm, so he kin call the five bucks off."
 
 Bubber said to Jinx, "That ain't it. He's jes' makin' sure o' friends in
@@ -1115,7 +1121,7 @@ low enthusiasms:
 
 "Boy, do you see what I see?"
 
-"Law-a-aw-dy!"
+"Law-aw-aw-dy!"
 
 "Mus' be havin' a recess in heaven!"
 
@@ -1137,11 +1143,11 @@ expression:
 
 "Figgerin' on a jive already---the doggone dickty hound. Why the hell
 dickties can't stick to their own women 'thout messin' around honest
-workin' girls---"
+workin' girls------"
 
 Bubber was rapturizing without restraint, "Man---oh---man! A honey with
 high yaller laigs! And did you see that walk? That gal walks on
-ball-bearin's, she do---ev'rything moves at once." He illustrated his
+ball-bearin's, she do---ev'ything moves at once." He illustrated his
 idea with head-wobblings, shoulder-rollings, and loose backward
 protrusions and retractions of buttocks. "See what I mean?
 Tail-conscious, man, tail-conscious------"
@@ -1220,7 +1226,7 @@ instruments of drudgery, so observed, so accepted, so used, and so
 forgotten. Had all the dark-skinned folk in the country been blotted out
 by some specific selective destruction, Miss Cramp would not have missed
 them in the least, would not have been glad nor sorry, would have gone
-serenely on us aware, tchk-tchk-ing perhaps over the newspaper account,
+serenely on unaware, tchk-tchk-ing perhaps over the newspaper account,
 but remaining wholly untouched in her sympathies.
 
 Not so with remoter disasters: Over the slaughter of Armenians by Turks
@@ -1234,13 +1240,11 @@ never actually entered her head.
 
 But now something had occurred to her.
 
-"Linda you're quite different from most---er---colored people, aren't
+"Linda, you're quite different from most---er---colored people, aren't
 you?"
 
 To Linda, who had no idea what "most colored people" might mean, this
-was a baffling question.
-
-"I don't know, Miss Cramp," she said.
+was a baffling question. "I don't know, Miss Cramp," she said.
 
 "I mean---you know---you're---I hadn't noticed before. You're really
 quite pretty." She was experiencing the difficulties familiar to all who
@@ -1262,7 +1266,7 @@ dollars a week?"
 "Well," Linda said, "'course I could do better on twenty."
 
 Miss Cramp did not hear this, but observed, "Patent-leather pumps and a
-black satin dress---"
+black satin dress------"
 
 "They're cheap shoes," Linda explained. "Just look nice 'cause they're
 new. The dress I got down on Eighth Avenue for seven dollars."
@@ -1281,7 +1285,7 @@ admitted.
 "I like to go very much."
 
 "Now that's just what I wanted to ask you about. Your people are very
-religious creatures aren't they?"
+religious creatures, aren't they?"
 
 "Well, some are and some not."
 
@@ -1304,7 +1308,7 @@ indicated clearly that there must be some mistake.
 
 A little devilishly, Linda smiled, but all she said was, "Is that so?"
 
-"But you---" began Miss Cramp, then reconsidered. "But you must sing
+"But you------" began Miss Cramp, then reconsidered. "But you must sing
 spirituals. All Negroes sing spirituals, don't they?"
 
 Doubtfully Linda ruminated. "Why---I remember some jubilee singers gave
@@ -1335,7 +1339,7 @@ that does it among your people."
 
 "Of course---of course. One would think so, wouldn't one? But I haven't
 come in contact with---of course, I haven't worked in colored
-communities---..."
+communities------"
 
 After a vacuous pause, Linda said, "Maybe you mean the G.I.A."
 
@@ -1373,32 +1377,33 @@ ignorance or play upon her credulity.
 "Why I can't understand---I really can't. Here is a situation that
 surely needs attention, and the people do nothing---absolutely
 nothing---about it. Lynchings---of all things! When right here in New
-York City there are--- How many of you are there here, Linda?"
+York City there are------ How many of you are there here, Linda?"
 
 "Two hundred thousand, according to Father Bruce."
 
 "Oh, that's an exaggeration, of course. But even if there are as many as
 ten thousand, a great work could be done among them. This organization
-you mention---"
+you mention------"
 
 "The G.I.A."
 
 "Yes---quite evidently needs someone to point the way. Their attention
 is entirely in the wrong quarter."
 
-"Why'n't you help them out, Miss Cramp?"
+"Whyn't you help them out, Miss Cramp?"
 
-"That's just what occurred to me Linda. Exactly what occurred to me.
+"That's just what occurred to me, Linda. Exactly what occurred to me.
 When I saw you this morning and noticed for the first time how different
 you were from most colored people, I said to myself, 'There now---why
 can't they all be like that?' And I said, 'Why they *can* be if they
 have the right sort of help. Some organization that could render real
-service, that's just what they need!' Then you mentioned this G.A.R.---"
+service, that's just what they need!' Then you mentioned this
+G.A.R.------"
 
 "G.I.A."
 
-"---and told me of the mistake they were making, and I said, 'There now,
-there is an instrument that can be turned to good use in the proper
+"------and told me of the mistake they were making, and I said, 'There
+now, there is an instrument that can be turned to good use in the proper
 hands.' Yes indeed, Linda, I think I *will* help them out. I really do
 think I will."
 
@@ -1426,11 +1431,11 @@ is necessary.
 This is not only because many guests attend in costume, but also
 because, of all the crowds which Manhattan Casino holds during the year,
 none presents a greater inherent variety: There is variety of personal
-station that extends from the rattiest rat to the dickiest dicky, for
+station that extends from the rattiest rat to the dicktiest dickty, for
 this is not an exclusive, invitational "function" but a widely
 advertised public affair; and it is supported by everybody, because the
 proceeds are to be given over to Negro advancement. There is variety of
-personal appearance that ranges from the dingiest ding to the most
+personal appearance that ranges from the dingiest dinge to the most
 delicate pink; variety of age, from little brown gnomes of nine or ten
 to Cleopatras of sixty; variety, finally, of occupation, related of
 course to variety of social standing. At the So-and-So's Dance you would
@@ -1546,7 +1551,7 @@ It follows that Patmore's conquests were many and his reputation
 enviable. Nor can it be denied that he made the most of this reputation
 among his fellow men, taking little pains to conceal either the nature
 of his activities or the identity of their object. He even allowed it to
-be suspected that there were dicky homes where he made it convenient to
+be suspected that there were dickty homes where he made it convenient to
 deliver liquor only during the hours when the head of the house was
 absent. Of this he did not openly boast, of course---not, at least, when
 he was sober. That would have been bad business indeed, just as it would
@@ -1555,7 +1560,7 @@ many patrons in the boxes. Occasionally, however, his own liquor did
 make him excessively talkative. He would stride into his establishment
 proclaiming his own excellence in this or that particular, and not
 infrequently the particular was conquest of ordinarily inaccessible
-women. Accordingly, his fellows declared him to be a "jiver from way
+women. Accordingly his fellows declared him to be a "jiver from way
 back." And while, drunk or sober, he did not deny this, still he always
 insisted that he was business man first of all.
 
@@ -1573,13 +1578,13 @@ cool white to warm rose-and-olive. Harlem offers its cool white too,
 with blue eyes and flaxen hair, believe it or not; proceeds on through
 the conventional shades to the warmth of rose-and-olive; and here, where
 the rest of Manhattan ends, Harlem has just begun: on through the
-creams, the honeys and high-browns, the sealskins and chestnuts---a
-dozen gradations in every class, not one without its peculiar richness.
-And if white be cool and olive warm, must not chestnut be downright
-fever? Harlemites swear that the Queen of Sheba was without doubt a
-sealskin brown and further insist that Cleopatra could have been but a
-honey at the fairest. And for evidence they will point out a dozen
-Shebas and any number of Cleopatras in the flesh.
+creams, the honeys and high-browns, the browns, the sealskins and
+chestnuts---a dozen gradations in every class, not one without its
+peculiar richness. And if white be cool and olive warm, must not
+chestnut be downright fever? Harlemites swear that the Queen of Sheba
+was without doubt a sealskin brown and further insist that Cleopatra
+could have been but a honey at the fairest. And for evidence they will
+point out a dozen Shebas and any number of Cleopatras in the flesh.
 
 Here is every variation of skin-color, every variety of feature-form,
 every possible combination of these variations and varieties. And of
@@ -1652,18 +1657,19 @@ The average sheik would have passed on. Patmore was not the average
 sheik; and perhaps Linda had smiled a little too sweetly to convey
 sarcasm. Said he:
 
-"The next one, maybe?"
+"The nex' one, maybe?"
 
 "I'm leaving after this one," the girl lied easily.
 
-"My, my. What a shame, both of us wastin' it." He drew up a chair and
-sat down, his manner indicating clearly that though she might not dance
-with him, she could have no objection to his sharing her table. And he
-casually continued the conversation.
+"My, my. What a shame, both of us wastin' it."
+
+He drew up a chair and sat down, his manner indicating clearly that
+though she might not dance with him, she could have no objection to his
+sharing her table. And he casually continued the conversation.
 
 "You got a good chance to win the costume prize," he observed.
 
-Linda silently annoyed, was on the point of rising to leave. His next
+Linda, silently annoyed, was on the point of rising to leave. His next
 remark detained her:
 
 "I'm one o' the judges, y' know."
@@ -1694,7 +1700,7 @@ took out his business address-book, which contained the names and
 addresses of many prominent Harlemites, and wrote the words which he
 repeated after her aloud:
 
-"Miss Linda Young. Three hundred and nine Court Avenue, Washington
+"'Miss Linda Young. Three hundred and nine Court Avenue, Washington
 Heights.' Fine. Fine. Miss Young, the first prize is twenty-five
 dollars, and it's as good as yours right now."
 
@@ -1722,7 +1728,7 @@ inordinate admiration turned to equally inordinate scorn.
 
 ## IX
 
-Of course, he now fell back on his own unfailing gospel.
+Of course he now fell back on his own unfailing gospel.
 
 "See?" said he to the cock-eyed world, "that jes' goes to show y', see?
 One mo' sheba, that's all. Mo' different they look, less different they
@@ -1771,7 +1777,7 @@ mine. Anything she say 'd be aw-right with me. Tell me I go'n' die
 tomorrer, I'd go right on and die happy."
 
 "I *mean*," Jinx agreed. "And when I was dead and buried, all she'd have
-to do 'd be walk over my grave, see?---and damn if I wouldn't git up and
+to do 'd be walk over my grave, see?---and damn if I wouldn' git up and
 follow 'uh. Boy, she's got what it takes, and papa don' mean maybe!"
 
 "She's the owl's bow'ls," Bubber epitomized.
@@ -1846,16 +1852,17 @@ but the half-conscious excuses, really, for a far simpler, unadmitted
 urge: the unquestionably compelling attractiveness of the girl herself.
 
 This debate terminated suddenly and decisively. Linda finished a dance
-with one of the Sunday-School boys, and now, completely bored, shoed him
-off into the crowd, insisting that otherwise the following dance would
-begin before he could find his next partner. She came now unaccompanied
-toward the low terrace, reaching it just as the orchestra struck up a
-new number. Here she and Shine met face to face and the argument was
-settled; she was alone, she was at hand, and a new dance was beginning.
+with one of the Sunday-School boys, and now, completely bored, shooed
+him off into the crowd, insisting that otherwise the following dance
+would begin before he could find his next partner. She came now
+unaccompanied toward the low terrace, reaching it just as the orchestra
+struck up a new number. Here she and Shine met face to face and the
+argument was settled; she was alone, she was at hand, and a new dance
+was beginning.
 
 Their eyes met and he grinned and said:
 
-"Didn't you promise me this one?"
+"Didn' you promise me this one?"
 
 It was a good grin, wide, honest-looking, a trifle amused, a trifle
 audacious. His chin assumed more than its usual challenge, and the flash
@@ -1916,7 +1923,7 @@ policeman" was nowhere in sight.
 mine."
 
 There was but one way to keep him from imperturbably trailing her the
-rest of the evening; she had recourse to insult:
+rest of the evening: she had recourse to insult:
 
 "No---he wouldn't be."
 
@@ -1947,8 +1954,8 @@ judge."
 "Me? How he come to------?"
 
 "I saw you looking and asked him." She rose at last. "I promised him
-this dance, if?"---no missing the sarcasm this time---"if you will
-excuse me."
+this dance, if"---no missing the sarcasm this time---"if you will excuse
+me."
 
 "No---wait a minute---listen." He too was standing now, towering over
 her, leaning a trifle toward her, and perhaps less composed than he'd
@@ -1956,7 +1963,7 @@ ever been in his life in the company of a girl. If she had been
 interested enough to ask Pat about him, there was no sense in releasing
 her now so easily, just because she was playing tight. Or maybe she
 wasn't playing. Maybe she was scared. "Listen---I admit I got you all
-wrong. But it looked------Listen. I'm standin' over there, see? And Pat
+wrong. But it looked------ Listen. I'm standin' over there, see? And Pat
 comes up and puts on his jive---anybody can see you don' know 'im. But
 you lap it up. You swallow it whole. I mean that's the way it looked.
 Naturally I figger I can get away too, see? Y' can't kill me f' that,
@@ -1977,8 +1984,8 @@ as if their beating had finally broken through a wall, they burst full
 into consciousness and throbbed in his head like pain.
 
 He stood quite still, experiencing new and terrible feelings. Rat. Well
-enough from an equal---but from this girl------Rat. Dirty rat. Patmore
-said you were just a dirty rat.
+enough from an equal---but from this girl------ Rat. Dirty rat. Patmore
+*said* you were just a dirty rat.
 
 Linda saw the change come over his face; saw the brows contract, the
 eyes gleam, the jaws tighten, the lips set; saw his body go taut like a
@@ -2031,14 +2038,13 @@ But few suspected the real basis of this air: that Mr. Byle was simply
 very angry at his young and pretty wife, Nora, who had managed to elude
 his jealously watchful eye all evening; and that the scowl, as usual,
 evidenced his resolution to take her straight home the moment she should
-reappear.
-
-There was Noel Dunn, the Nordic editor of an anti-Nordic journal, who
-missed no item of scene or conversation that he thought he could use for
-copy. Dunn's readers gobbled up pro-Negro pieces, not because they were
-pro-Negro so much as because they were anti-White, and he and Mrs. Dunn
-were frequent visitors to Harlem, finding the Pennington Potters
-convenient wedges in effecting several profitable entrances.
+reappear. There was Noel Dunn, the Nordic editor of an anti-Nordic
+journal, who missed no item of scene or conversation that he thought he
+could use for copy. Dunn's readers gobbled up pro-Negro pieces, not
+because they were pro-Negro so much as because they were anti-White, and
+he and Mrs. Dunn were frequent visitors to Harlem, finding the
+Pennington Potters convenient wedges in effecting several profitable
+entrances.
 
 The Potters were very proud of this friendship, and J. Pennington never
 missed a chance to mention, parenthetically of course, that Mr. and
@@ -2161,7 +2167,7 @@ significant texture of his hair.
 
 "I don't know what to think, really. What do you think?"
 
-"It? Why---it's all too familiar now for me to have thoughts about. I
+"I? Why---it's all too familiar now for me to have thoughts about. I
 take it for granted."
 
 "Oh---you have worked among Negroes a great deal, then?"
@@ -2217,10 +2223,8 @@ white people."
 
 "You see, they have so much more color."
 
-"Yes. I can see that." She gazed upon the mob.
-
-"How primitive these people are," she murmured. "So primeval. So
-unspoiled by civilization."
+"Yes. I can see that." She gazed upon the mob. "How primitive these
+people are," she murmured. "So primeval. So unspoiled by civilization."
 
 "Beautiful savages," suggested Merrit.
 
@@ -2267,7 +2271,8 @@ her. "The throb of the jungle," she remarked.
 such unrestraint."
 
 Whereupon Tony and Nora appeared laughing and breathless at the box
-entrance; and Tony, descendant of Cedrics and Caesars, loudly declared:
+entrance; and Tony, descendant of Cedrics and Cæsars, loudly declared:
+
 "I'm going to get that bump-the-bump dance if it takes me the whole darn
 night!"
 
@@ -2289,7 +2294,7 @@ becomes a detailed description. Take for example the N.O.U.S.E. and the
 I.N.I.A.W. There can be no excuse for entitlements of such prolixity.
 They endeavor to encompass a society's past, present and future,
 embracing as well a description of motive and instrument. There is no
-call you will agree, no excuse, no justification for delineation,
+call, you will agree, no excuse, no justification for delineation,
 history and prophecy in a single title."
 
 "Quite so, Penny," said Mr. Dunn. "Mrs. Byle, may I have this dance?"
@@ -2301,7 +2306,9 @@ history and prophecy in a single title."
 ::: small-break
 :::
 
-Miss Cramp said in a low voice to Merrit: "Isn't he a wonderful person?"
+Miss Cramp said in a low voice to Merrit:
+
+"Isn't he a wonderful person?"
 
 "Who?" wondered Merrit.
 
@@ -2339,14 +2346,14 @@ subject.
 
 "Well, I suppose you'd call her that."
 
-"It is hard to appreciate, isn't it? It makes one wonder, really.
+"It *is* hard to appreciate, isn't it? It makes one wonder, really.
 Mrs. Byle is almost as fair as I am, while---well, look at that girl
 down there. Absolutely black. Yet both------"
 
 "Are Negresses."
 
 "Exactly what I was thinking. I was just thinking------ Now how long
-have there been Negroes in our country, Mr. Merritt?"
+have there been Negroes in our country, Mr. Merrit?"
 
 "Longer than most one hundred percent Americans, I believe."
 
@@ -2376,7 +2383,7 @@ Changed conditions of heat and moisture and so on."
 
 "Yes, exactly. Remarkable isn't it? Now just consider, Mr. Merrit. The
 northern peoples are very fair---the Scandinavians, for example. The
-tropic peoples, on the other hand are very dark---often black like the
+tropic peoples, on the other hand, are very dark---often black like the
 Negroes in their own country. Isn't that true?"
 
 "Undeniably."
@@ -2399,7 +2406,7 @@ own!"
 The comments of the occupants of nearby boxes would have been
 illuminating to J. Pennington Potter's party, the box, for example,
 containing Cornelia Bond's guests. Among these were young Dr. and
-Mrs. Peter Long, Mrs. Hermie Boston, Conrad White, who was a writer of
+Mrs. Peter Long, Mrs. Hernie Boston, Conrad White, who was a writer of
 stories about Negroes, and Betty Brown, his fiancée. Miss Cramp would
 have found their comments vulgar, unforgivable of Con and Betty, who had
 a way of forgetting all about the fact that they were white. J.
@@ -2422,8 +2429,8 @@ thoroughly, beautifully Ethiopian in appearance.
 "No," agreed Cornelia, "and nothing dumb. The way he's learning, it
 won't be long now---that Nora Byle is a dog."
 
-"Jealous!" grinned Hernie. "After the way you extracted Jimmie Polio
-from her clutches?"
+"Jealous!" grinned Hernie. "After the way you extracted Jimmy Polio from
+her clutches?"
 
 "Don't be a damn fool, Hernie. Wonder where Jimmy ran off to, come to
 think of it? Hasn't reported to headquarters for an hour---Sarah"---to
@@ -2438,13 +2445,13 @@ Peter Long, who was "tight," rose and sang in a loud voice:
 ::: poem
 Oh her face was sharp as a butcher's cleaber,
 
-But dat did not seem to grieb 'er---
+But dat did not seem to grieb 'er------
 :::
 
 "She's looking right at you, Cornelia," said Hernie.
 
-"Yea," said Cornelia, "and I bet ten dollars she's saying"Beautiful
-savage" or "So primitive."
+"Yea," said Cornelia, "and I bet ten dollars she's saying 'Beautiful
+savage' or 'So primitive.'"
 
 Conrad said, "Potter's got a sense of humor anyhow. Hooking her up with
 Gloria Dunn and Nora Byle. I'll bet Gloria snubbed her."
@@ -2506,7 +2513,7 @@ with alcohol, came clambering into the box as if he had six pairs of
 feet.
 
 "Where's my Ethiopian?" he cried at the top of his lungs, peering about
-myopically and waving his arms like antennae. "Hey!---where's my
+myopically and waving his arms like antennæ. "Hey!---where's my
 Ethiopian queen?"
 
 "Jimmy!" called Cornelia. "Bottle that racket. Come here and sit down,
@@ -2552,7 +2559,7 @@ hair."
 
 "Horrible? Why?"
 
-"Oh, Mr. Meritt!"
+"Oh, Mr. Merrit!"
 
 "I really see nothing horrible about it. I rather think the country
 would enjoy it."
@@ -2637,7 +2644,7 @@ Negro? Why, his position is the most profoundly strategic on earth."
 There was silence between them.
 
 Presently Miss Cramp remembered that Merrit had been presented to her as
-an injured bachelor. She said:
+an inured bachelor. She said:
 
 "Mr. Merrit, these are serious questions. We must thresh them out some
 time."
@@ -2655,7 +2662,7 @@ discuss."
 "Nothing would give me greater pleasure," he said, and she saw from the
 present pleasure in his eyes that he must mean what he was saying.
 
-It gave her a thrill, "Summers," she sighed, "are so long, aren't they?"
+It gave her a thrill. "Summers," she sighed, "are so long, aren't they?"
 
 ::: small-break
 :::
@@ -2672,9 +2679,9 @@ Extremely pretty, really."
 "The pretty ones usually prefer to go on the stage."
 
 "Oh, Linda wouldn't think of any such thing. You see she was raised in
-an Episcopal Orphanage and seems to be rather religious------ I was
-quite glad to learn how many Negroes are Episcopalian. I didn't know
-there were any, did you?"
+an Episcopal Orphanage and seems to be rather religious--- I was quite
+glad to learn how many Negroes are Episcopalian. I didn't know there
+were any, did you?"
 
 "Are there?"
 
@@ -2765,9 +2772,10 @@ the pleasure 'twould give me."
 
 "You can be sure," she said.
 
-As he left, he chuckled and chided himself: "Damn shame to worry that
-poor woman like that---she'll die before the night's over. Somebody'll
-tell her sure."
+As he left, he chuckled and chided himself:
+
+"Damn shame to worry that poor woman like that---she'll die before the
+night's over. Somebody'll tell her sure."
 
 ## XII
 
@@ -2897,8 +2905,8 @@ that most Negroes are just three jumps ahead of the monkeys?"
 
 "White monkeys?" smiled Nora.
 
-"Oh, Mrs. Byle---how amusing------!" But seriously. I think there is
-much to be done, don't you?"
+"Oh, Mrs. Byle---how amusing------! But seriously. I think there is much
+to be done, don't you?"
 
 "Oh, yes indeed------"
 
@@ -2957,8 +2965,9 @@ Eventually Miss Cramp said:
 
 "Didn't you, my dear? A fine type of American gentleman------"
 
-"Why, I've known Fred Merrit for years." The familiarity in this remark
-struck Miss Cramp as unseemly.
+"Why, I've known Fred Merrit for years."
+
+The familiarity in this remark struck Miss Cramp as unseemly.
 
 "Yes," remarked she. "He said he'd worked among Negroes all his life."
 
@@ -2976,8 +2985,8 @@ almost felt remorse at having occasioned it.
 
 "What!" Miss Cramp managed a faint little squeal.
 
-"You weren't under the impression that Mr. Merrit was not a Negro, were
-you?"
+"You weren't under the impression that Mr. Merrit was *not* a Negro,
+were you?"
 
 "Why---I---I didn't know. I thought------"
 
@@ -3051,7 +3060,7 @@ warm."
 
 "Shuh!"
 
-"Yas suh. We got to wear clo'es, ain't we?"
+"Yas *suh*. We got to wear clo'es, ain't we?"
 
 "Uh-huh."
 
@@ -3078,17 +3087,17 @@ critically, with a sidewise twist of his head. "Bringin' me mud."
 
 "Yea?" said Pat.
 
-"Dictky?" scoffed Bubber. "What's dicky 'bout 'er?"
+"Dickty?" scoffed Bubber. "What's dickty 'bout 'er?"
 
-"Ev'rything," said Jinx preparing to try a difficult combination,
+"Ev'ything," said Jinx preparing to try a difficult combination,
 "---compared to him."
 
 "Mean the gal he picked up at the Casino th' other night?" asked Pat.
 
-"Don' mean her sister," assented Bubber. "She ain't nobody's dicky,
+"Don' mean her sister," assented Bubber. "She ain' nobody's dickty,
 though. Powerful easy to look at but jes' ordinary K.M. right on."
 
-"She may be a K.M." conceded Jinx, "but if they's anything ordinary
+"She may be a K.M.," conceded Jinx, "but if they's anything ordinary
 'bout her, I ain' seen it."
 
 "Got the big boy goin', huh?" grinned Pat.
@@ -3106,7 +3115,7 @@ Whereupon Bubber echoed their cackling laughter, revealing his stretch
 of bare upper gum between the two lateral stumps.
 
 "One of these times when you laff like that," prophesied Jinx with great
-ill-humour, "I'm go 'n bus' you in d' mouth so hard you'll grow yo'self
+ill-humour, "I'm go'n' bus' you in d' mouth so hard you'll grow yo'self
 some teeth."
 
 Bubber's scorn was superlative. "You might stick out a fis'," he warned,
@@ -3115,7 +3124,7 @@ surveying the pattern of balls with enormous gravity.
 
 "Yo' laigs is so bowed," Jinx observed, "that you wear yo' shoes out on
 d' sides. Better stop laffin' at me like that. One of these times I bet
-I'm go 'n run you knock-kneed."
+I'm go'n' run you knock-kneed."
 
 "I wouldn' run that fas'," returned Bubber, squatting to squint over the
 table, "after nobody."
@@ -3148,14 +3157,14 @@ Jinx solemnly shook his head. "It sho' would be awful hard," he said.
 "Oh. Thass different."
 
 "------I'm go'n' have to kill you sooner or later---only way to git
-along with y'. And that gal is jes' 'bout ru'nt Shine---he ain' never
+along with y'. And that gal is jes' 'bout ruint Shine---he ain' never
 go'n' be no mo' good."
 
 "Shuh!" scoffed the other. "She might scratch 'im a little, but ain' no
 gal go'n' put no deep dents in that jasper. He ain't got no place soft
 enough."
 
-"The hell he ain't. Know where I seen 'im goi'n' to-night, dressed up
+"The hell he ain't. Know where I seen 'im goin' to-night, dressed up
 like a monkey-back?"
 
 "Where?"
@@ -3163,7 +3172,7 @@ like a monkey-back?"
 "Seen 'im goin' in 'at 'Piscopal church."
 
 Bubber stared a moment, then proceeded disgustedly with his sighting.
-"What d'hell you 'spect a man to believe?" he commented.
+"What d'hell you 'speck a man to believe?" he commented.
 
 "Swear I did. Not d' main door. You know that side door---'nuther
 buildin' it is, where they have dances and basket-ball and ev'ything
@@ -3181,9 +3190,8 @@ suspicious, "Where was you when you saw 'im?"
 "Followin' 'im. Thought he might need some help if he was out sheikin'."
 
 "Well, kiss my Aunt Annie's preserves!" Bubber pondered the imponderable
-a moment, slowly recovering his stick and most of his incredulity.
-
-"Aw, don' be no fool. That jigaboo's jes' jivin'."
+a moment, slowly recovering his stick and most of his incredulity. "Aw,
+don' be no fool. That jigaboo's jes' jivin'."
 
 "Maybe. But, same time, ain' nuthin' to hinder her from jivin', too. And
 when two folks gits to jivin' each other, first thing y' know sump'm
@@ -3193,10 +3201,10 @@ happens."
 resumed his survey of the balls scattered widely by Jinx's miss. "Bet
 I'm go'n' run off all the res'," he wagered.
 
-Jinx, however, had become philosophical. "Jes' goes to show y'. see?
+Jinx, however, had become philosophical. "Jes' goes to show y', see?
 There's a guy what's so big and hard he can't be had. Mos' these gals
 'round hyeh tries they damnedest to make him---but he jes' don' fall. No
-mo 'n he fell that time Spider Webb cut at him and missed and nearly got
+mo'n he fell that time Spider Webb cut at him and missed and nearly got
 broke in two. So hard. So hard his spit bounces. Says to me---say, 'Jinx
 you speckled-hide awstrich you, women ain' no different from men---only
 worse. You gotta be tough and tight, boy. Once they see you slippin',
@@ -3204,8 +3212,8 @@ it's yo' hiney from then on---they'll put d' locks on you and throw d'
 key away. But if you be hard with 'em, they ain' no trouble 'tall.' Yea.
 And then this one come along. She's diff'runt, see? Act all dickty 'n
 ev'ything. High-hats 'im. K.M. awright---but not jes' ordinary
-K.M.---*Dicky* K.M., see? That jes' 'bout gits 'im. He gives up without
-a struggle."
+K.M.------*Dickty* K.M., see? That jes' 'bout gits 'im. He gives up
+without a struggle."
 
 "How do you know he's give' up?" Bubber's doubt persisted.
 
@@ -3217,7 +3225,7 @@ after."
 "Yea?"
 
 "No lie. And they wasn't near as easy to gaze on as that sister, either.
-Dicky---shh---that ain't got nothin' to do with it. It's that
+Dickty---shuh---that ain't got nothin' to do with it. It's that
 ball-bearin' movement, thass what."
 
 "Damn if it makes *him* run any smoother. One day he's good natured as a
@@ -3242,7 +3250,7 @@ dispose of him at once or let him live a little time longer.
 
 ## XIV
 
-"*Baby------*" began Shine.
+"Baby------" began Shine.
 
 "Don't call me baby!" exploded Linda.
 
@@ -3250,11 +3258,11 @@ dispose of him at once or let him live a little time longer.
 
 "It sounds so---common."
 
-"I couldn't mean it that way---you know that."
+"I couldn' mean it that way---you know that."
 
 "How do I know what you could mean?"
 
-"Couldn't ever say nothin' common 'bout you. Couldn't even think it.
+"Couldn' ever say nothin' common 'bout you. Couldn' even think it.
 'Baby's' a nice name."
 
 "Think so? Well, save it for your sweetheart."
@@ -3290,7 +3298,7 @@ on me a minute before, and I'm askin' for 'im. Well, you know the
 crowd---only people you can find is them y' ain't lookin' for. I'm
 standin' at the foot o' the stairs lookin' for that gray suit. Finally I
 sees it 'way across the floor---and damn if the sleeves ain't 'round
-your waist."
+*your* waist."
 
 "Stop swearing------"
 
@@ -3324,7 +3332,7 @@ the crowd."
 "There's an empty bench under that tree," discovered Linda. They sat
 down, deep in the shadow of foliage, and during a moment's silence,
 looked out over the river. Directly opposite loomed the Palisades, like
-a wide and gloomy black fortress, clear-limmed against a sky dimly pale
+a wide and gloomy black fortress, clear-limned against a sky dimly pale
 with an adolescent moon. Below, the dark water glittered a smile that
 derided the callow moon's wooing.
 
@@ -3365,7 +3373,7 @@ your---anything---anyway, then. Didn't even know your name."
 "Well," he said with elaborate innuendo, "maybe I *was* jes' a little
 bit previous."
 
-"What do you mean!?"
+"What do you mean!"
 
 "Nothin' lady---nothin'. Don't get so excited. I jes' mean to say, you
 know my name now, thass all."
@@ -3485,7 +3493,7 @@ asthma in no wise discouraged Mrs. Fuller's flow of language.
 "Yes, indeed, chile. Any time you want anything like that jes' come
 right on over and get it---we always has plenty ev'ything on hand. Thass
 one thing about Mr. Merrit---he sho believes in eatin'. Reckon thass why
-he so thin. And it makes him mad as a wet hen to run out 'n anything and
+he so thin. And it makes him mad as a wet hen to run out'n anything and
 thass why I always has plenty ev'ything on hand. So anytime you run out,
 jes' come on over and I'll trust you to keep 'count o' ev'ything you
 get." She fanned her shining round brown face with a limp dishcloth and
@@ -3495,7 +3503,7 @@ white teeth, each of them just half a circle.
 "It's nice here," Linda observed, looking about.
 
 "'Deed it is. And Mr. Merrit's such a nice man to work fo'. 'Cose he
-have his big times and so on, and he like his toddy now 'n then a little
+have his big times and so on, and he like his toddy now'n then a little
 too good, and ev'y once in a while he gets tied up with some woman
 'nother, but 'cose thass natural, him bein' a bachelor and havin' so
 much money. I jes' shets my eyes and says nothin', 'cause 'tain't none
@@ -3510,29 +3518,29 @@ their own and simply refused to be shortened. Linda already found
 herself drawing deep sympathetic, but wholly useless breaths.
 
 "'Cose there's a lot o' folks what don' like to work fo' colored, I
-understand that, and I don' know as I would myse 'f if it had to be some
+understand that, and I don' know as I would myse'f if it had to be some
 these uppity colored women what ain' never been used to nothin' and jes'
-now got sump 'n and think they so much mo' n' eve'ybody else. Take fo'
-'n instant that Sarah Bell Long, what's always ridin' 'round in Cornelia
+now got sump'n and think they so much mo' 'n eve'ybody else. Take fo' 'n
+instant that Sarah Bell Long, what's always ridin' 'round in Cornelia
 Bond's auto. I knowed her when she was a baby---knowed her father and
 mother before 'er. Neither one of 'em wasn't nothin'. Ole man Bell run a
 saloon in Augusta till he made enough to buy up half the black belt;
 then he retired, got religious, gave d' church a lot o' money and got
-hisse 'f preached into d' kingdom and his wife along with 'im. Then this
+hisse'f preached into d' kingdom and his wife along with 'im. Then this
 Sarah gal married this young doctor---least, he was then---and set him
 up in business, and when they got tired livin' down there 'cause some
 them women liked his treatment too well, why they up and comes to New
 York. And havin' plenty money natchelly they starts right out at the
 top. But I always say the top ain' but a little way from the
 bottom---can't be---'tain' been risin' long enough. And ain' none of us
-so much better 'n the rest of us that we can afford to get uppity 'bout
+so much better'n the rest of us that we can afford to get uppity 'bout
 it------And thass why I jes' couldn' stand workin' 'round nobody that
 act that way. Ain' no sense in it. But Mr. Fred ain' like that. Ain'
 nobody in Harlem got no better things 'n Mr. Fred is, and some them
 things up in the country he brought back with 'im all the way from
 Europe and France and them places 'way yonder 'cross the water. You'll
 see 'em when they get hyeh---he always have 'em sent in town fo' the
-winter. An ain' nobody in New York got nothin' no better, but it don't
+winter. An' ain' nobody in New York got nothin' no better, but it don't
 turn his head none. Look like he jes' buy things to spend his money on
 and when he get 'em that ends it. All 'ceptin' one thing---a picture of
 his mother. Least, I think it mus' be his mother, though he ain' never
@@ -3588,7 +3596,7 @@ wouldn't surprise me to see it burnt down any time."
 "Well, you know how much fays like to have jigs move in next door to
 'em."
 
-"Deed I do. I remember years ago------"
+"'Deed I do. I remember years ago------"
 
 "Specially if it's a nice neighborhood. They'd do most anything to get
 'em out. Look at what they did to that man in Staten Island last fall.
@@ -3600,7 +3608,7 @@ the self-same thing---or have it done."
 
 "*Pay* somebody to do it."
 
-"No!?"
+"No!"
 
 "Bet she'd offer to pay *you* to do it."
 
@@ -3619,12 +3627,12 @@ on One Hundred Forty-ninth Street somebody put dynamite under."
 
 "It was in The Black Issue---oh, a long time ago now. Man bought a house
 on One Hundred Forty-ninth Street and they dared him to move in. Sent
-letters and all. But he went on in. And less 'n a week after he moved
-in, they blew him out---bajoey!---just like that."
+letters and all. But he went on in. And less'n a week after he moved in,
+they blew him out---bajooey!---just like that."
 
 "Well I never in all my life!"
 
-"Deed they did. And Miss Cramp is worried and mad and everything. You
+"'Deed they did. And Miss Cramp is worried and mad and everything. You
 ought to 've heard her last night talking to this southern woman."
 
 Linda decidedly had the floor now and she did not intend to relinquish
@@ -3645,13 +3653,13 @@ trouble---you simply must tell me what to do.'
 
 "This other one is the funniest thing---talks like a jig fresh from down
 home. First time I ever heard a fay talk like a shine---I was never so
-surprised------. She says, 'Deed, honey, with all yo' money Ah cain't
+surprised------ She says, ''Deed, honey, with all yo' money Ah cain't
 imagine what could worry you.'
 
 "Then Miss Cramp says, 'If something isn't done pretty quick this whole
 neighborhood's going black!'
 
-"'What?' says this Mrs. Parmalee---that's the other one.
+"'What!' says this Mrs. Parmalee---that's the other one.
 
 "'And that isn't the worst of it,' Miss Cramp sniffles. 'The worst of it
 is that *I'll* get the *blame* for it.'
@@ -3663,7 +3671,7 @@ Negroes and joined a mixed organization for the improvement of
 conditions among them, you know. Well, naturally, I had to go about
 among them---'
 
-"'Ah've always tole yuh yo' chai'ty'd get y' in trouble.'
+"'Ah've always tole yuh yo' cha'ity'd get y' in trouble.'
 
 "'Well it certainly has. I went, on a friend's advice too, to see how
 they acted in their own surroundings and there were both white and
@@ -3687,31 +3695,31 @@ imagine. My dear, I asked him to call!'
 
 "'Someone else told me after he'd gone.'
 
-"'Well, Agatha," says Irene, 'if you didn't have no better sense'n to
+"'Well, Agatha,' says Irene, 'if you didn't have no better sense'n to
 invite a strange man to call------'
 
 "'But he was so nice, Irene------'
 
-"'Agatha!'"
+"'Agatha!'
 
 "'I mean---you wouldn't have suspected, yourself. And, Irene, he swore
-he was coming, too.'"
+he was coming, too.'
 
-"'You don' mean you ackshally think he will?'"
+"'You don' mean you ackshally think he will?'
 
-"'Why won't he?'"
+"'Why won't he?'
 
-"'A nigger ought to know better.'"
+"'A nigger ought to know better.'
 
-"'Well, this is New York, you know.'"
+"'Well, this is New York, you know.'
 
-"'Ah don' care what this is------'"
+"'Ah don' care what this is------'
 
 "'Anyway, suppose neighbors of mine see my name on the literature of
-this organization. As soon as this man moves in, I'll be accused.'"
+this organization. As soon as this man moves in, I'll be accused.'
 
-"Then Mrs. Parmalee looks real evil and says, 'He wouldn't move in down
-in Balt'mo City, I bet y'.'"
+"Then Mrs. Parmalee looks real evil and says, 'He wouldn' move in down
+in Balt'mo' City, I bet y'.'
 
 "'He will here though,' Miss Cramp says. 'And if he does, I declare I'll
 move out. I couldn't bear the shame.'
@@ -3720,17 +3728,17 @@ move out. I couldn't bear the shame.'
 
 "'Well,' answers Agatha, 'it's one thing to help them and quite another
 to live beside them as equals. And to have everyone in the street
-blaming me---I simply couldn't bear it.'
+*blaming* me---I simply couldn't bear it.'
 
 "'Mean to move?'
 
-"'What else---?'
+"'What else------?'
 
 "'Move all these hyeh beautiful old things you've accumulated and yo'
 daddy befo' yuh? Leave this house he left yuh, where you've lived all
 yo' life? Mean to jes' get up and walk out and do nothin' else at all?'
 
-"'But that's why I'm telling you, Irene. What else can I do?'
+"'But that's why I'm telling *you*, Irene. What else *can* I do?'
 
 "'Ah'll tell yuh what else you can do. You can------' Then she stops a
 minute and says in a lower voice, 'That maid o' yours likely to be
@@ -3741,7 +3749,7 @@ told her to do."
 
 The oppression of Mrs. Fuller's compulsory silence together with the
 emotions excited by what she had heard by this time had her in the
-throes of dyspnœia. She panted and gasped while Linda paused to look on
+throes of dyspnœa. She panted and gasped while Linda paused to look on
 with curiosity and some alarm. The girl's apprehension cost her the
 floor.
 
@@ -3760,25 +3768,25 @@ The notion flowered into an idea. She grinned a half-moon grin,
 scalloped with tiny lesser half-moons, drew breath prodigiously, and
 delivered herself:
 
-"Chile, I'm go'n need a maid right hyeh. I done told Mr. Merrit already,
-and he say soon's he come in town it'd be all right. Y'see we been
-livin' in a 'partment all along and 'twasn't but six rooms and I could
-take care of everything with a little day help, but now with all this
-house it's go'n' be too much for one pair of hands to tend too much fo'
-me and I don' feel none too good nohow so Mr. Merrit say it'll be fine
-and to get a good girl and make sho' she ain't too ugly 'cause he didn'
-want his stomach turned, and bless my soul if I ain't forgot all about
-it till this very minute. Now if you ain' got no objection to workin'
-fo' y'own people, he's a fine man to work fo' and 'll never give you no
-trouble---least, not about yo' work. 'Cose you kinda pretty fo' a maid,
-but I reckon you can take good care o' yo'se'f, and anyhow he's a
-gen'leman. So hyeh's a job ready and waitin' fo' you if you want it."
+"Chile, I'm go'n' need a maid right hyeh. I done told Mr. Merrit
+already, and he say soon's he come in town it'd be all right. Y'see we
+been livin' in a 'partment all along and 'twasn' but six rooms and I
+could take care of everything with a little day help, but now with all
+this house it's go'n' be too much fo' me and I don' feel none too good
+nohow so Mr. Merrit say it'll be fine and to get a good girl and make
+sho' she ain't too ugly 'cause he didn' want his stomach turned, and
+bless my soul if I ain't forgot all about it till this very minute. Now
+if you ain' got no objection to workin' fo' y'own people, he's a fine
+man to work fo' and 'll never give you no trouble---least, not about yo'
+work. 'Cose you kinda pretty fo' a maid, but I reckon you can take good
+care o' yo'se'f, and anyhow he's a gen'leman. So hyeh's a job ready and
+waitin' fo' you if you want it."
 
 "How much?" said Linda. "I'm getting eighteen---that's pretty good, you
 know."
 
-"Shuh, chile, he'd give you twenty---jes' to be givin' you mo 'n you
-been gettin'. He pays me twenty-five---and says it's a heap cheaper 'n
+"Shuh, chile, he'd give you twenty---jes' to be givin' you mo'n you been
+gettin'. He pays me twenty-five---and says it's a heap cheaper'n
 marryin', but I jes' tells 'im he needn' hint at me like that 'cause
 they's some things he couldn' pay me to do------"
 
@@ -3788,7 +3796,7 @@ they's some things he couldn' pay me to do------"
 
 Linda jumped up. "You mean it?"
 
-"Mean ev'ry word of it and you'd have lots mo' time to yo'se'f, too."
+"Mean ev'y word of it and you'd have lots mo' time to yo'se'f, too."
 
 "Honest? Do you think------" An old ambition raised its head------"Do
 you think maybe I could go to night school sometimes and learn to run a
@@ -3813,7 +3821,7 @@ There followed a lengthy dissertation on the laziness of "our" girls, to
 which Linda listened, eagerly impatient. Finally Mrs. Fuller perorated
 with:
 
-"Deed, chile, that's fine and I'm glad to see it and I'll help you all I
+"'Deed, chile, thass fine and I'm glad to see it and I'll help you all I
 can---you can get off mos' every night---and I bet Mr. Fred'll give you
 all the encouragement in the world---and maybe one them typewritin'
 things to boot. Well, want to try it? You can start soon's he get back.
@@ -3872,10 +3880,10 @@ and listening intently. If ever as a youngster he had heard this tale at
 the Orphanage Sunday School, it had been in so different a guise that
 now it appeared brand new.
 
-He told it to Jinx and Bubber later, and told it with great accuracy:
-
 ::: small-break
 :::
+
+He told it to Jinx and Bubber later, and told it with great accuracy:
 
 "It was all about a bird named Joshua---a great battler some years back.
 A general, see? Led his own army, and how! This bunch could lick
@@ -3898,7 +3906,7 @@ the damn thing don't budge.
 does you good if y' do. Joshua asks the Lord what the hell to do about
 this wall. And the Lord says, 'Josh, you're my boy, see? You do jes'
 what I tell you and them walls 'll fall so hard they'll make a hole in
-the ground.' 'Spill it,' agrees Josh, and the schemes is un-shum.
+the ground.' 'Spill it,' agrees Josh, and the schemes is un-schum.
 
 "Take it or leave it, this crack army o' Joshua's don't do a damn thing
 but walk around that wall once a day for a week---Monday, Tuesday,
@@ -3914,6 +3922,9 @@ on the inside have been laffin' at Joshua for a week---damn fool tryin'
 to blow a wall down, tootin' a few horns. The brass-band army. Huh---but
 now they ain't even got time to pull up their pants, and what happens to
 their hinies is a sad, sad story, no lie."
+
+::: small-break
+:::
 
 But Shine did not repeat what Tod Bruce said from this point on. Enough
 to admit that you'd been in a church, without further confessing a
@@ -4032,16 +4043,16 @@ overheard much critical comment as they walked along Seventh Avenue:
 
 "My Gawd---did you see that hat?"
 
-"Hot you, babu------!"
+"Hot you, baby------!"
 
-"------'co'se it's a homemade dress---can't you see that crooked hem?"
+"------'co'se it's a home-made dress---can't you see that crooked hem?"
 
 "Wonder where the fire sale was?"
 
 "Whut is these young folks comin' to---dat gal's dress ain' nuthin' but
 a sash!"
 
-"Now you know a man that black ain't got no business in no white linen
+"Now you know a man that black ain' got no business in no white linen
 suit------"
 
 But Shine and Linda had issues of their own to decide.
@@ -4050,10 +4061,10 @@ But Shine and Linda had issues of their own to decide.
 
 "He's a smart guy, that dude," Shine passed judgment. "After he got
 through tellin' 'bout that bird, Joshua, I didn't know what the---what
-it was all about. Where's he get that stuff 'bout knowin' y'seif? How's
-a guy go'n help knowin' hisself? What's the grand secret?"
+it was all about. Where's he get that stuff 'bout knowin' y'self? How's
+a guy go'n' help knowin' hisself? What's the grand secret?"
 
-"It's easy," said Linda. "'Spose a girl thinks she likes a fellow. Likes
+"It's easy," said Linda. "S'pose a girl thinks she likes a fellow. Likes
 him better than anyone else. Then s'pose somebody else comes along and
 she falls head over heels in love with *him*. Well, see? She didn't know
 herself the first time."
@@ -4063,7 +4074,7 @@ He grinned. "Who was the guy ahead o' me?"
 And she answered with merry eyes, "There wasn't any. You're the first
 one. I'm talking 'bout the one that'll come next."
 
-"Hope I don't have to spank nobody 'bout you," he said gravely.
+"Hope I don' have to spank nobody 'bout you," he said gravely.
 
 "You make me tired," she declared. "Just because you're big you've got
 the idea that nobody can lick you. You think muscle's everything."
@@ -4117,17 +4128,17 @@ let me miss a week's room rent---jes' one, that's all."
 
 "Do you mean you don't believe in church?"
 
-"Ain't talkin' 'bout church. Talkin' 'bout folks. 'Tain't the church
-that makes the folks, it's the folks that makes the church. Only trouble
-with church is, folks ain't no 'count. All time kiddin' themselves, jes'
-like the man said this mornin'. He's right. Take my girl. My girl kids
+"Ain' talkin' 'bout church. Talkin' 'bout folks. 'Tain't the church that
+makes the folks, it's the folks that makes the church. Only trouble with
+church is, folks ain' no 'count. All time kiddin' themselves, jes' like
+the man said this mornin'. He's right. Take my girl. My girl kids
 herself sump'm terrible. She thinks she's the hardheartedest Hannah that
 ever poured water on a drownin' man. But she ain't. Naw. Say, she's soft
 as a baby."
 
 "Is that so?"
 
-"Yea. She ain't foolin' nobody but herself. Say---that's what that guy
+"Yea. She ain' foolin' nobody but herself. Say---that's what that guy
 meant, huh?"
 
 Linda sniffed and changed the subject. "I'm going to change my job."
@@ -4142,7 +4153,7 @@ some show. Make lots mo' money."
 "Never tried---haven't had a chance. I was in the Home till I was
 sixteen and I've been in service these other two years."
 
-"Well you're lucky. Where you go 'n work now?"
+"Well you're lucky. Where you go'n' work now?"
 
 "Right on the same street. For a man named Merrit."
 
@@ -4164,7 +4175,7 @@ sixteen and I've been in service these other two years."
 
 "First thing is, he's a jig. Jigs is bad to work for."
 
-"He isn't. He's a------"
+"*He* isn't. He's a------"
 
 "Nex' thing he's too doggone yaller. Yaller men ain' no good."
 
@@ -4227,15 +4238,15 @@ gave him a sudden overwhelming happiness. It almost upset him.
 
 "Gee!" he said, his face shining. "Gee---Lindy------"
 
-He had an impulse to catch her up and kiss her right there, on the
-street corner oblivious to broad daylight and possible observation. Had
-he done so, spontaneously, on the crest of that emotional wave, the
-result would doubtless have been different. But the old habit of
-hardness, which for the instant he had almost escaped, promptly clamped
-itself down on his exuberance and distorted his natural impulse into a
-presumably safer substitute. Every act must be sentimentally airtight.
-The device he adopted to make this one so, lost for them both that
-surging moment to which the girl would have responded.
+He had an impulse to catch her up and kiss her right there on the street
+corner oblivious to broad daylight and possible observation. Had he done
+so, spontaneously, on the crest of that emotional wave, the result would
+doubtless have been different. But the old habit of hardness, which for
+the instant he had almost escaped, promptly clamped itself down on his
+exuberance and distorted his natural impulse into a presumably safer
+substitute. Every act must be sentimentally airtight. The device he
+adopted to make this one so, lost for them both that surging moment to
+which the girl would have responded.
 
 "Ain't it somewhere in the Bible sump'm 'bout turnin' th' other cheek?"
 
@@ -4271,22 +4282,23 @@ thing which each sought to divert by the very extravagance of his
 quarrel was by the same extravagance rendered inevitable. To-night they
 came to blows.
 
-Jinx started it:
+Jinx started it.
 
 "There now, you dumb Oscar," he said to Bubber with great relish, in a
 voice that carried throughout Pat's barroom.
 
 "There now whut, jackass?"
 
-"Didn't I tell y'?"
+"Didn' I tell y'?"
 
-"You ain't tole me nuthin'---and if you did, it 'twasn't nuthin' nohow."
+"You ain' tole me nuthin'---and if you did, it 'twasn' nuthin' nohow."
 
 "I tole you------" Jinx spaced his words for emphasis, "that nex' thing
-we knew she'd have 'im goin' in d' main door of d' church---and whut 'd
-you say? 'Aw no. Ain' no gal goin' do nuthin' like that to *that* boogy.
-Hard boogy, he is.' Thass whut you said. Yea. And look. He comes in and
-tells us ev'ything d' damn preacher said. Don' leave out nuthin'."
+we knowed she'd have 'im goin' in d' main door of d' church---and whut
+'d you say? 'Aw no. Ain' no gal go'n' do nuthin' like that to *that*
+boogy. Hard boogy, he is.' Thass whut you said. Yea. And look. He comes
+in and tells us ev'ything d' damn preacher said. Don' leave out
+nuthin'."
 
 "That don' prove he went in d' main door," argued Bubber with overacted
 patience. "He could 'a' come down through d' skylight f' all I know."
@@ -4301,13 +4313,13 @@ Jinx grew sombre. "That's d' trouble with a li'l round black hippo like
 you. All give and no take. When you kid me I kin take it. When I kid you
 you can't."
 
-"You don' seem to be taken' that so good," said Bubber. "Don' nobody git
-no madder 'n you do."
+"You don' seem to be takin' that so good," said Bubber. "Don' nobody git
+no madder'n you do."
 
 "No?---look at y' now. 'Bout to bus' open and spatter d' whole bar room
 with ink."
 
-"I kin remember," Bubber returned, "when you didn't act like nobody's
+"I kin remember," Bubber returned, "when you didn' act like nobody's
 long lost brother. Never will fo'get that night you got so mad you
 started slippin' me in d' dozens."
 
@@ -4318,7 +4330,7 @@ the truth about themselves, yet not quite close enough; it did not reach
 the actual sore, it only lifted off the scab.
 
 "Well you oughter been slipped," Jinx said. "Any bird can't take kiddin'
-no better 'n that needs to be kidded and kidded hard."
+no better'n that needs to be kidded and kidded hard."
 
 The customary comments accompanied this discourse:
 
@@ -4328,10 +4340,10 @@ The customary comments accompanied this discourse:
 
 "Grease us twice!"
 
-"They jes' foolin'. If they meant it they'd both be laid by now."
+"They jes' foolin'. If they meant it they'd both be daid by now."
 
 "Me, I'm bettin' on Long Boy. He'll wrap hisself 'round Squatty and
-squeeze all th' ambition out 'n 'im."
+squeeze all th' ambition out'n 'im."
 
 Bubber challenged, "Well---you better not slip me ag'in."
 
@@ -4341,8 +4353,8 @@ say 'bout that?"
 
 Bubber said nothing. Instead he moved toward Jinx with surprising ease
 and mysterious rapidity and suddenly Jinx doubled forward from the force
-of an almost invisible blow to the midriff. "What *you* go 'n say 'bout
-*that*?" Bubber asked, looking belligerently up into Jinx's astounded
+of an almost invisible blow to the midriff. "What *you* go'n' say 'bout
+*that?*" Bubber asked, looking belligerently up into Jinx's astounded
 face.
 
 Not quite certain whether this was serious or make-believe, Jinx reached
@@ -4370,11 +4382,11 @@ stood off from each other glaring.
 
 "Jes' git out d' way, thass all," said one.
 
-"He been cryin' fo' it---now he gon' git it," vowed the other.
+"He been cryin' fo' it---now he go'n' git it," vowed the other.
 
-"Not here he ain't," Pat decided. "Look," he pointed, "Y'all see that
+"Not here he ain't," Pat decided. "Look," he pointed. "Y'all see that
 door? All right. I told y' once before the nex' time you wanted to
-settle sump 'n I was go 'n put you in the cellar and let the best man
+settle sump'n I was go'n' put you in the cellar and let the best man
 come up." He strode to the door, unlocked and opened it, and pressed a
 button. "Come on, if you mean it------ Come on."
 
@@ -4388,7 +4400,7 @@ which Pat promptly closed behind them.
 
 "Salty dog, I mean."
 
-"Damn if d' worm ain't turned."
+"Damn if d' worm ain' turned."
 
 "Yea---but which a one is d' worm?"
 
@@ -4456,21 +4468,21 @@ sure the cellar door was locked and went about his business, promising
 to return in time for the rest of the fun.
 
 Another long wait followed------ Hear anything? Not a damn thing. Fools
-must'a gone down there and kilt each other. Remember the night Sam Tyler
-and Joe West got hooked up? Yea. Waitin', they was, in the same hotel.
-The head waiter give Sam a check that should 'a' been Joe's, so Joe was
-sore to start with. Well the man ordered Washington pie, see? You
-know---that white stuff with whoop' cream all over it. And Sam brought
-*chocoate* pie by mistake. So the fay man looked up at Sam, he did, and
-turned up his nose, like, and says, "Waiter, I ordered George. You've
-brought me Booker." Well, Joe heard it and when he got through kiddin'
-Sam 'bout it, 'twasn't nothin' left for 'em to do but fight. Brother, I
-mean, neither one of 'em ever got over that scrap.---Judas Priest---it's
-been three-quarters of an hour! Nary a sound. Better get Pat---thought
-he was coming back so soon? He was, but he got in a argument with Boody
-Mullins over a protection-fee. Well, let's go get him for Chris'
-sake---them two damn fools may be tricklin' all over the floor by now.
-...
+must'a gone down there and killt each other. Remember the night Sam
+Tyler and Joe West got hooked up? Yea. Waitin', they was, in the same
+hotel. The head waiter give Sam a check that should 'a' been Joe's, so
+Joe was sore to start with. Well the man ordered Washington pie, see?
+You know---that white stuff with whoop' cream all over it. And Sam
+brought *chocolate* pie by mistake. So the fay man looked up at Sam, he
+did, and turned up his nose, like, and says, 'Waiter, I ordered George.
+You've brought me Booker.' Well, Joe heard it and when he got through
+kiddin' Sam 'bout it, 'twasn't nothin' left for 'em to do but fight.
+Brother, I mean, neither one of 'em ever got over that scrap.---Judas
+Priest---it's been three-quarters of an hour! Nary a sound. Better get
+Pat---thought he was coming back so soon? He was, but he got in a
+argument with Boody Mullins over a protection-fee. Well, let's go get
+him for Chris' sake---them two damn fools may be tricklin' all over the
+floor by now. ...
 
 ::: small-break
 :::
@@ -4478,13 +4490,15 @@ sake---them two damn fools may be tricklin' all over the floor by now.
 Patmore came hurriedly in from the pool room, flanked by the two who'd
 summoned him. He paused a moment to listen, his ear against the door. "I
 hear sump'n," he said. "Wonder is------?" and at once unlocked and
-opened the door. Everyone had pressed forward behind Pat, but now they
-all fell back, and as a lane opened through their midst, Jinx was seen
-framed in the dooray. He was swaying a little from side to side even
-though he attempted to steady himself against the door frame, and there
-was a far-off vacancy in his eyes that made him seem completely unaware
-of those who stood and stared at him. No one said anything, no one moved
-to help him, as he relinquished his support and started uncertainly
+opened the door.
+
+Everyone had pressed forward behind Pat, but now they all fell back, and
+as a lane opened through their midst, Jinx was seen framed in the
+doorway. He was swaying a little from side to side even though he
+attempted to steady himself against the door frame, and there was a
+far-off vacancy in his eyes that made him seem completely unaware of
+those who stood and stared at him. No one said anything, no one moved to
+help him, as he relinquished his support and started uncertainly
 forward.
 
 He took four or five grotesque tottering steps, then his legs and feet
@@ -4529,7 +4543,7 @@ shook it from below upwards, halted in his throat with a little choking
 sound that seemed almost to break his neck.
 
 "Death rattle---Jesus------!" somebody muttered. One or two peripheral
-observers near the door eased stealthily out. "Ain' goin' be no witness
+observers near the door eased stealthily out. "Ain' go'n' be no witness
 in no murder case---no *suh*."
 
 Scowling, Pat stepped forward, seized Jinx's shoulder, shook him, called
@@ -4638,19 +4652,19 @@ often five times straight, "stopped" the bank at every opportunity, and
 invariably hit a soft seventeen and usually a hard one as well.
 
 None of these devices satisfied. Not a piano slipped, none of the liquor
-proved to be poison, and at the end of a week, his blackjack stood him
+proved to be poison, and at the end of a week his blackjack stood him
 eighty-six berries to the good.
 
 In the midst of these exaggerated reflexes, an order came to the office
 of Isaacs' Transportation Company for the removal of one load of
-valuable furniture from Fred Meritt's country house to his residence on
+valuable furniture from Fred Merrit's country house to his residence on
 Court Avenue. Old man Isaacs was off duty, ill abed with a bad heart,
 otherwise Shine would have had the boss appoint a new foreman. Finding
 this impossible, he told himself that no girl's presence was going to
 make him dodge a job any damn how.
 
 There was, nevertheless, an unmistakable reluctance in his piloting of
-Bess this morning. Meritt's place was only a dozen miles north of New
+Bess this morning. Merrit's place was only a dozen miles north of New
 York, but it took Bess two hours to get there. Once arrived, there was
 much palaver about the best way to negotiate the terrain.
 
@@ -4664,28 +4678,28 @@ interminable directions.
 
 Eventually, in spite of all Mrs. Fuller said, the load was on, each
 piece swaddled partly in quilting, and partly in that lady's verbiage,
-which seemed to hover about it long after Bess was headed back toward:
+which seemed to hover about it long after Bess was headed back townward:
 
-"Yes---that goes---that's a picture of his mother---the onliest one he's
+"Yes---that goes---thass a picture of his mother---the onliest one he's
 got, so be awful careful. I know he'd die if he lost it. Take care o'
-that if you lose all the rest. Now be careful---you'll never care how
-you handle things and them table laigs'll snap off if you sneeze at
+that if you lose all the rest. Now be careful---y'all never care how you
+handle things and them table laigs'll snap off if you sneeze at
 'em---that's a genuine redwood table and you know them's
 expensive---look out f' that vase!---the way y'all handle things,
 anybody'd know they wasn't yourn. Chile, that vase cost mo' 'n yo'
 foot---if it break yo' foot yo' foot'll git well, but if yo' foot break
 *it*---yes---them's chests and y' needn't think they ain't valuable and
-that you can scrape 'em up bad as you please jes' because they ain't go
-not paint on 'em and got the hinges on th' outside; they come from Siam
+that you can scrape 'em up bad as you please jes' because they ain't got
+no paint on 'em and got the hinges on th' outside; they come from Siam
 or some them places Mr. Fred was where the folks is all colored but
 won't admit it and you carry 'em by puttin' two broomsticks through the
-sides, but deed I ain't got no broomsticks f' y'all to scratch up and
-break---they have their own kings and queens and ev'rything jes' like in
+sides, but 'deed I ain't got no broomsticks f' y'all to scratch up and
+break---they have their own kings and queens and ev'ything jes' like in
 the Bible, only I say colored folks ain't got no business tryin' to act
 white 'cause it always gets 'em into trouble---where's that other
 boy---that big one come with y'all? Why don't he turn in and
-help?---he's big enough---ought to be 'shamed o' hisse 'f lettin' y'all
-do all the work------ Ain't we been had the worst summer rainin' ev'ry
+help?---he's big enough---ought to be 'shamed o' hisse'f lettin' y'all
+do all the work------ Ain't we been had the worst summer rainin' ev'y
 day and look like it always had to ketch me outdoors with nothin' on my
 head and you know what happens to this kind o' hair when it gets
 wet------"
@@ -4703,19 +4717,19 @@ dice."
 
 "When?"
 
-"Didn't you stop and tell 'uh to come on, less go---we was finished?"
+"Didn' you stop and tell 'uh to come on, less go---we was finished?"
 
 "Oh yea. But I swear I thought I was talkin' to you. Y'all look like
-sisters. If you and her didn't have d' same grandaddy, somebody played a
+sisters. If you and her didn' have d' same grandaddy, somebody played a
 awful dirty joke on y' both."
 
 The inevitable quarrel ensued, and this somewhat took their minds off
 Bess' unusual jogtrot. If the trip out had been slow, the trip back was
 endless. For out of all that had reached his ears, Shine remembered only
-one part of Arabella Fuller's dyspeptic discourse, and this hummed in
-his mind as persistent and unvarying as the rumble of Bess' innards:
+one part of Arabella Fuller's dyspnœic discourse, and this hummed in his
+mind as persistent and unvarying as the rumble of Bess' innards:
 
-"Go where, chile? Back to town with y'all? Deed I'll have to stay out
+"Go where, chile? Back to town with y'all? 'Deed I'll have to stay out
 hyeh mos' another week packin' things f' the winter. Y'all go right
 ahead, though---Linda's there and I done told 'er where to tell y'all to
 put ev'ything------"
@@ -4763,7 +4777,7 @@ The instrument stood alone and sullen at the edge of the cluttered
 sidewalk, aloof, superior, apart, permitting the lesser pieces to go
 first.
 
-Shine likewise aloof and apart, refused to enter the house with the
+Shine, likewise aloof and apart, refused to enter the house with the
 others. He saw Linda only once, when first she gave Jinx admittance, and
 although he did not allow himself to make frank observations, he was
 aware from many a covert glance that the girl had withdrawn into the
@@ -4787,7 +4801,8 @@ her.
 doubting that he had heard aright. Bubber turned slowly, shaking his
 head and meditating aloud:
 
-"When that boogy gits evil he gits so evil. They's so damn much of 'im."
+"When that boogy gits evil he gits *so* evil. They's so damn much of
+'im."
 
 "Then come down and unsash that winder," Shine commanded balefully, "and
 stand by to pull in, see?"
@@ -4802,7 +4817,7 @@ can go up and help him take it down."
 So it was arranged, and presently Bubber, directed to the roof by the
 red-hottest mamma that had ever smiled upon him, was casting about for
 anchorage. A cylindrical airduct presented itself as the most likely
-object to use; it was well away from the front ledge of the roof; giving
+object to use; it was well away from the front ledge of the roof, giving
 good purchase, it was of ample height and diameter, and it was
 apparently constructed of heavy cast-iron, cold, black, and shiny. As a
 matter of fact it was made of glazed mortar and had a hidden joint just
@@ -4885,7 +4900,7 @@ palpate Shine and ask how the hell he ever missed it. A small crowd was
 gathering. People were looking out of windows.
 
 "Crazy as hell," Shine muttered absently. "'Honey'------ Well, I'll be
-john-browned---". His hand again touched the raw place over his eye.
+john-browned------" His hand again touched the raw place over his eye.
 "Little cold water wouldn't do it no harm------" And following in
 Linda's wake, he too entered the house.
 
@@ -4905,8 +4920,8 @@ him over---might even be some bones broke, who could tell?
 He sat at one end of a white metal pew, an article of hospital furniture
 as uncomfortable in fact as it is in suggestion, and awaited his turn.
 Funny kid, Linda. Come runnin' out there yesterday, scared clean white,
-then didn't do a damn thing but turn around and go back. But
-"Honey------?" Yea. He fell for that. And when he went in the house for
+then didn' do a damn thing but turn around and go back. But
+"Honey------" Yea. He fell for that. And when he went in the house for
 water---huh---she was like as if nothing had happened. Showed him the
 sink and let him wash his head and gave him a towel---but not another
 word. Honey. Yea. When he had stalled around as long as he could, he too
@@ -4919,8 +4934,9 @@ Since Harlem Hospital was in a state of transition, it happened that, of
 the two internes on the service, one was white with brown angora
 goat-hair and the other brown with black sheep's wool. A blank white
 door opened, a patient was ejected and the white interne beckoned
-summarily to Shine. Shine looked at him a moment then said: "I'll wait
-for th' other doctor."
+summarily to Shine. Shine looked at him a moment then said:
+
+"I'll wait for th' other doctor."
 
 He settled back in his pew. Sweet kid, though, no lie. All women are
 funny, but you can overlook that---if they're good-looking enough. And
@@ -4932,7 +4948,7 @@ somebody waved the flowers back and forth. Like in the Casino that
 night, or that Sunday on the corner of Court Avenue. Gee------! Eyes,
 too. Talk about eyes! Looking into her eyes was like looking into the
 sky at night---looking from the bottom of an airshaft: deep, soft, and
-awfully black, with bright little stars twinkling away off------. That
+awfully black, with bright little stars twinkling away off------ That
 night on the Drive---Judas Priest!
 
 "Next!" called the brown interne cheerfully from a different blank white
@@ -4970,7 +4986,7 @@ The interne dabbed iodin on the denuded area of Shine's forehead. An
 abrasion, baring the most sensitive nerve-ends, is nothing to dab iodin
 on without due consideration. But Shine might have been anesthetized for
 all the pain he felt. Linda in this hospital? Linda?---What the------?
-Linda?"
+Linda?
 
 The interne finished his dressing after a fashion and bustled the dazed
 Shine out, hurrying on past him. The interne was on the way to more
@@ -5019,7 +5035,7 @@ apparent attack. The interne had quite forgotten him.
 
 The interne looked him over cynically. "You ought to know."
 
-"Know? Know what, doc? I didn't even know she was sick. I saw her
+"Know? Know what, doc? I didn' even know she was sick. I saw her
 yesterday. She was all right yesterday."
 
 "What time yesterday did you see her?"
@@ -5058,7 +5074,7 @@ ankle and a little shock------"
 But Shine brushed past and moved away in huge, infuriate strides. Even
 far down the corridor he looked the size of ten men.
 
-The intern watched him swing out of sight, then shrugged his shoulders
+The interne watched him swing out of sight, then shrugged his shoulders
 helplessly. "I wonder," he asked himself, "when I'll learn some sense?"
 
 # Battle
@@ -5068,7 +5084,7 @@ helplessly. "I wonder," he asked himself, "when I'll learn some sense?"
 
 ## XXI
 
-Overnight Fred Merritt's Court Avenue house had become a ghastly ruin.
+Overnight Fred Merrit's Court Avenue house had become a ghastly ruin.
 Every pane had been bashed in with flood, every window frame charred
 with fire, each of the gray stone window margins frayed and blackened
 with smoke. Yesterday these windows had surveyed the world serenely,
@@ -5077,11 +5093,11 @@ of sunken blind eyes.
 
 The place had been gutted, heart and bowels. Its vitals, whatever things
 had given it substance, circulation, and life, all had been hopelessly
-battered and crushed till they'd shrunk out of sight: One could stand on
-the sidewalk and see the sunset through and beyond the rear wall---a
+battered and crushed till they'd shrunken out of sight: One could stand
+on the sidewalk and see the sunset through and beyond the rear wall---a
 hard broad grin of a sunset, which transilluminated the flame sacked
 dwelling, mocking its emptiness without pity, deriding its devastation.
-When eventually the sun's grin faded out, it was as if a contemptuous
+When eventually the sun's grin faded out, it was as if a contemptuous,
 amused observer had at last turned aside and gone off on more important
 business.
 
@@ -5122,16 +5138,16 @@ But as this tide of hatred fell and receded, his original murderous
 intent emerged like a spire through abating flood. What if they had got
 Merrit? A guy like Merrit deserved everything he got. And he hadn't got
 half what was coming to him yet---not if he could be found---Linda
-resting comfortably---the dicky liquor-head------
+resting comfortably---the dickty liquor-head------
 
 He knew it. Merrit had meant to put it on her ever since that first
 morning here on Court Avenue---the morning she strode past like a
 million dollars, ignoring Jinx and Bubber's comments. "Figgerin' on a
-jive already---the doggone dicky hound. Why the hell can't dickties
+jive already---the doggone dickty hound. Why the hell can't dickties
 stick to their own women, 'stead o' messin' 'round some honest workin'
 girl?" That was the thought he had got from the way Merrit looked at her
-that morning--- Well---it wouldn't be long now---let him get one hand on
-that yellow throat---just let him sink the fingers of one hand into
+that morning------ Well---it wouldn't be long now---let him get one hand
+on that yellow throat---just let him sink the fingers of one hand into
 it---just let him take the bastard's ankle in his hands and twist it
 off------
 
@@ -5184,20 +5200,21 @@ Shine knew that he was looking upon Fred Merrit.
 
 He stared scowling a moment, bent forward a bit to catch some sign of
 life, and was on the point of approaching the figure when it moved in a
-curious way: shook like a man with a chill---slumped quiet---violently
-shook again. Slowly it dawned on Shine that maybe the bird was crying.
-And as he continued to stare and wonder on this unfamiliar sight, he
-became aware of something grasped in one of Merrit's extended hands: a
-fairly large picture-frame, out of which the canvas had been burnt,
-leaving only a frayed, singed, marginal rim. Shine belabored his brain
-to catch an elusive memory of that frame, till it broke upon him that
-this was the one that had contained the likeness of Merrit's mother; the
-one about which Mrs. Fuller had warned, "He'd die if he ever lost it."
+curious way: shook like a man with a chill------slumped
+quiet---violently shook again. Slowly it dawned on Shine that maybe the
+bird was crying. And as he continued to stare and wonder on this
+unfamiliar sight, he became aware of something grasped in one of
+Merrit's extended hands: a fairly large picture-frame, out of which the
+canvas had been burnt, leaving only a frayed, singed, marginal rim.
+Shine belabored his brain to catch an elusive memory of that frame, till
+it broke upon him that this was the one that had contained the likeness
+of Merrit's mother; the one about which Mrs. Fuller had warned, "He'd
+die if he ever lost it."
 
 For what seemed a long time Shine stood looking, things romping through
 his brain. Linda struggling---no---resting comfortably. The God-damned
 dickty---what happened? Fays got him---dirty sneaks---I *mean* they got
-him---look at this place. Merit. There he is---what the
+him---look at this place. Merrit. There he is---what the
 hell---crying---Jesus---that picture of his mother------
 
 Then Shine did what would have seemed to his associates an amazing, an
@@ -5227,7 +5244,7 @@ scattered patients---ugly women in bath robes and mules.
 
 He found Linda seated beside a bed; a profusion of cotton and gauze was
 piled at one end of the bed, and from these Linda, with great
-concentration and delicate, mysterious precision was fashioning oblong
+concentration and delicate, mysterious precision, was fashioning oblong
 pads which she stacked at the opposite end. Her back was toward him, and
 he stood for a moment behind her, looking; and if yesterday he had had
 strange emotions watching the unaware Merrit, to-day his feelings were
@@ -5297,8 +5314,8 @@ She was silently distressed, and this reinforced his vengefulness as if
 he were witnessing her original pain instead of this that he himself was
 causing. He too was silent, far in the depths of a thwarted and now
 redoubled malevolence. Just let him get his hands on that half-white
-dicky cake-eater---he'd tear him apart slowly---he'd rip his yellow arms
-out---just let him get that close again------
+dickty cake-eater---he'd tear him apart slowly---he'd rip his yellow
+arms out---just let him get that close again------
 
 But the vision of Merrit as he'd last seen him, limp and shuddering amid
 devastation, grew clear, whereupon, in spite of himself, this redoubled
@@ -5330,7 +5347,7 @@ let a bird get away with anything like that?"
 
 "He didn't get away with anything, I keep telling you."
 
-"He didn't miss tryin'."
+"He didn' miss tryin'."
 
 "I'm not talking about just him. I mean all the time. Everything. You're
 kidding yourself. You're not hard."
@@ -5367,7 +5384,7 @@ pick-up---that night in Manhattan Casino. I tell myself I hate you for
 grabbing me up on the street that Sunday. Lies---all of 'em. I liked it.
 I've been wild to see you. And the only thing I hate about you is the
 thing that keeps you from telling me what I'd give both ears to hear.
-But no---you wouldn't do that, because?"---her voice was all
+But no---you wouldn't do that, because"---her voice was all
 scorn---"just because you're hard and it's soft to fall for a girl." Her
 eyes filled, and she turned her face away, biting her lip.
 
@@ -5437,7 +5454,7 @@ winged angels, and the odors of phenol and iodoform might have been the
 fragrance of roses.
 
 Shine smiled. He thought yet again of his strange behavior yesterday
-which now through her, he was beginning to understand; and the
+which now, through her, he was beginning to understand; and the
 self-disgust he had felt as he spared and left Merrit within his ruin,
 began curiously to give way to a sense of tremendous relief.
 
@@ -5485,7 +5502,7 @@ else appropriated valuable space just to look on without betting, there
 would have been trouble; first gentle hints about how crowded it was,
 then less gentle hints about the value of fresh air to kibitzers, and
 finally, if the offender was especially dense, an ultimatum suggesting
-that he try the pool room or the roof. Nobody however, manifested a
+that he try the pool room or the roof. Nobody, however, manifested a
 trace of annoyance at Shine's profitless presence.
 
 As for Shine, he felt to-night a new exhilaration, a satisfying ability
@@ -5502,7 +5519,7 @@ That about got it. That covered him. That made him unafraid to do what
 he damned pleased in any situation. If he felt like letting a bird off,
 he was big enough to do it. Hitherto he'd been like a little shrimp that
 dares not go without a gun or a knife, only his size and strength had
-taken the place of the weapon. Sort of coward, sure 'nough ---no wonder
+taken the place of the weapon. Sort of coward, sure 'nough---no wonder
 it made Lindy sore. She sure had got him told, too. Sure had---some kid,
 no lie. Funny he never could see it before---the walls of Jericho.
 Lindy---Judas Priest---he'd forgotten to ask where she was going from
@@ -5545,7 +5562,7 @@ while Pat stood back, turned to watch him pass, and grinned derisively:
 
 Shine ignored this as he had ignored Pat himself ever since the dance.
 He found a cue stick and an empty table and proceeded to amuse himself
-solitaire. He had hardly racked'em-up when Bubber appeared at his side.
+solitaire. He had hardly racked-'em-up when Bubber appeared at his side.
 
 "Come 'eh," Bubber said, "Come listen to this." And Joshua Jones went
 and listened.
@@ -5561,7 +5578,7 @@ what the man says---as ye sow so shall ye reap. You see me go---I'll see
 you go. You put it on me, I'll put it on you. Sooner or later. Don't
 make no difference---sooner or later, thass all. Five years ago, I tell
 y', this dickty---dickty, mind y'---put it on me, see? Cost me damn near
-all I had. Ten thousand Got-damm dollars. Cost me that to stay out o'
+all I had. Ten thousand Got-damn dollars. Cost me that to stay out o'
 jail. Yassir---ten thousand berries. Well---thass aw right. Jes' go up
 on Court Avenue and look at his house now. Huh. Thought I'd forgot it,
 see? So damn smart, movin' in 'mongst d' fays. Fay nigger. Movin' in
@@ -5585,7 +5602,7 @@ set on Shine, put the deck down on the table, gathered up the bank
 without looking at it, and retreated toward the far door of the room,
 which led into the saloon. Those nearest him seized their piles and
 moved in the same direction, as if the dealer were attached to them,
-drawing them along by strings. The lop-sided waiter backed terrified
+drawing them along by strings. The lopsided waiter backed terrified
 against the wall and stood there as if stuck, while the plump cocoa
 porter, his eyes on Shine, clawed absently and futilely at the place on
 the blanket where his pile should have been, and made no effort to rise.
@@ -5612,7 +5629,7 @@ all the hatred he had ever felt for anybody welled up within him to be
 concentrated now on Henry Patmore alone: his hatred of the asylum
 superintendent, of the fay who had called him Shine, of all fays, of the
 evil thing he'd escaped in pianos, of dickties in general and the
-blameless dickty Merit in particular---all these now gathered in one
+blameless dickty Merrit in particular---all these now gathered in one
 single wave, advanced in one tidal onrush. And all that he knew and felt
 gleamed in his bronze face.
 
@@ -5638,7 +5655,7 @@ when they fall---like that God-damn piano------
 :::
 
 From the saloon room a few observers, some of them those who'd escaped
-the game room but had in intention of sacrificing the spectacle of a
+the game room but had no intention of sacrificing the spectacle of a
 good fight, watched the tumult grow. The game room door had been shut
 tight behind them, but the wide passage between the saloon and the pool
 parlor revealed a part view of the latter; and presently forms came into
@@ -5655,13 +5672,13 @@ fracas, and that Jinx and Bubber were gleefully trouncing some of those
 who would have enjoyed seeing them trounce each other not long since.
 
 Unintelligible, fragmentary glimpses came through the too narrow
-doorway---Bubber ducking a cue stick, swung butt-end to in a villainous
+doorway---Bubber ducking a cue stick, swung butt-end-to in a villainous
 arc---somebody reaching for a pool ball in a corner of the one visible
 table---a figure pitching forward headlong out of sight---Jinx with a
 pianohold, vehemently bending his particular adversary back across the
 edge of the table---wild swings of bodiless arms, senseless twist and
-tangle of disjointed legs and feet. Accompanying these glimpses, noise,
-a strident yet muffled tumult: shuffle of feet, grunts, curses, thumps,
+tangle of disjoined legs and feet. Accompanying these glimpses, noise, a
+strident yet muffled tumult: shuffle of feet, grunts, curses, thumps,
 thwacks, hisses, stifled cries; a deep background of sound against which
 stood out an occasional wooden crash.
 
@@ -5676,14 +5693,14 @@ and all that had prolonged the battle.
 
 They had lost their coats and clawed each other's shirts into shreds,
 and though Pat had been shiny at first, he now glistened no more than
-Shine. Shine however, maintaining himself with one arm, gave the
+Shine. Shine, however, maintaining himself with one arm, gave the
 superior impression: blocked knee-jabs, anticipated kicks, foiled
 elbow-thrusts, invalidated all the other man's rough-and-tumble skill.
 Even in the short time and brief space of this doorway view, one could
 see that all of Pat's effort was maximum, final, as though he were
 trusting each blow to be decisive; while Shine's every move only
 anticipated some future stroke that he knew would be wholly crushing.
-Every instant, every buffet seemed to enlarge his ominous intent; his
+Every instant, every buffet seemed to enlargen his ominous intent; his
 purpose mounted visibly, so that those who watched saw in him not merely
 one crippled yet splendid in battle, but a towering, inescapable
 instrument of vengeance.
@@ -5781,7 +5798,7 @@ story."
 this time. Business for sale."
 
 "Sit down. Let's have a drink." Merrit produced part of a pint and they
-drank, rat and dicky, as equals.
+drank, rat and dickty, as equals.
 
 The drink gave Merrit a thought:
 
@@ -5839,8 +5856,8 @@ was "Gee------!"
 
 ## XXV
 
-The thrill and terror of a house fire so uncomfortably close by had been
-a little too much for Miss Agatha Cramp. Even now, a week after the
+The thrill and terror of a house afire so uncomfortably close by had
+been a little too much for Miss Agatha Cramp. Even now, a week after the
 night of the uproar, she was still having breakfast in bed. Every time
 she thought of the excitement---the smoke, filling the quiet
 neighborhood before anyone suspected its origin, the long wait for the
@@ -5861,7 +5878,7 @@ chance to take up his residence in the place, you know."
 
 "No. You see, he was a Negro."
 
-"Yes 'm."
+"Yes'm."
 
 "And I shouldn't be surprised if someone weren't guilty of arson in this
 case."
@@ -5869,7 +5886,7 @@ case."
 "Y' nivver kin tell, mum," said Mary wondering what in limbo arson was.
 
 "There is so much hatred between races," sighed Miss Cramp. "Still, it
-is all that can be expected. Now Negroes, for instance are most
+is all that can be expected. Now Negroes, for instance, are most
 extremely deceitful."
 
 "Is 'at so, mum?"
@@ -5975,7 +5992,7 @@ When Shine, en route upstate with Bess, drew up at the driveway that led
 into Merrit's country place, he had no idea that the sound of Bess's
 voice would awaken even the dog. It was barely daybreak, and though
 Merrit had promised yesterday to be up in time to greet him as he
-passed, Shine had no faith in the possibility of getting a dicky out of
+passed, Shine had no faith in the possibility of getting a dickty out of
 bed in the cool gray dawn. It surprised him therefore to see, before a
 minute had elapsed, a dim figure at the head of the driveway coming
 quickly toward him.
@@ -6060,7 +6077,7 @@ dim and the van seemed to stand and shrink. Against that far background
 of light he saw it hang black and still a moment---then drop abruptly
 out of vision, into another land.
 
-# An Introduction To Contemporary Harlemeze
+# An Introduction to Contemporary Harlemese
 
 ::: part-title
 Expurgated and Abridged
@@ -6073,39 +6090,32 @@ Ask for
 :   Challenge to battle in terms that don't mean maybe.
 
 Belly-Rub
-:   An indelicate but accurate designation of any sexy dance, the bump
+:   An indelicate but accurate designation of any sexy dance, the *bump*
     being the popular current example.
 
 Biggy
-:   Sarcastic abbreviation of big boy.
+:   Sarcastic abbreviation of *big boy*.
 
 Boogy
-:   Negro. A contraction of Booker "T," used only of and by members of
+:   Negro. A contraction of *Booker T.*, used only of and by members of
     the race. My own favorite among all the synonyms of Negro, of which
-    the following are current: Claud, crow, darkey, dinge, dinky,
-    eight-ball, hunk, hunky, ink, jap, jesper, jig, jigaboo, jigwalker,
-    joker, kack, kase, race-man, race-woman, Sam, shade, shine, smoke,
-    spade, zigaboo.
+    the following are current: *cloud, crow, darky, dinge, dinky,
+    eight-ball, hunk, hunky, ink, jap, jasper, jig, jigaboo, jigwalker,
+    joker, kack, Mose, race-man, race-woman, Sam, shade, shine, smoke,
+    spade, zigaboo*.
 
 Boy
 :   Friend and ally. Buddy.
 
 Bring Mud
 :   To fall below expectations, disappoint. He who escorts a homely
-    sheba to a dickty shant brings mud.
+    *sheba* to a *dickty shout brings mud*.
 
 Brother
 :   A form of address, usually ironic. A bystander, witnessing the
-    arrest of some offender, may observe: "It's too bad now, brother."
+    arrest of some offender, may observe: "It's *too bad now, brother*."
 
-<dt>
-Bump
-</dt>
-<dt>
-Bumpty-Bump
-</dt>
-
-Bumpt-the-Bump
+Bump, Bumpty-Bump, Bump-the-Bump
 :   A *shout* characterized by a forward and backward swaying of the
     hips. Said to be an excellent aphrodisiac. Also said to be the
     despair of *fays*.
@@ -6120,7 +6130,7 @@ Catch Air
 :   To take leave, usually under urgent pressure.
 
 Choke
-:   To defeat. To turn one's damper down.
+:   To defeat. To *turn one's damper down*.
 
 Chorine
 :   A chorus girl.
@@ -6151,17 +6161,10 @@ Dinky
 :   See *boogy*.
 
 Dog
-:   Any extraordinary person, thing, or event. "Ain't this a *dog*?" is
+:   Any extraordinary person, thing, or event. "*Ain't this a dog?*" is
     a comment on anything unusual.
 
-<dt>
-Do It!
-</dt>
-<dt>
-Do That Thing
-</dt>
-
-Do Your Stuff!
+Do It! Do That Thing! Do Your Stuff!
 :   "More power to ye!"
 
 Down The Way
@@ -6174,12 +6177,12 @@ Eight-Ball
 :   The number 8 pool ball is black.
 
 Evermore
-:   Extremely, as an evermore red-hot mamma.
+:   Extremely, as an *evermore red-hot mamma*.
 
 Drunk Down
-:   Plumbing the nadir of inebriation. Souzed to helplessness.
+:   Plumbing the nadir of inebriation. Soused to helplessness.
 
-Fay
+Fay, Ofay
 :   A person who, so far as is known, is white. *Fay* is said to be the
     original term and *ofay* a contraction of "old" and "fay."
 
@@ -6203,7 +6206,7 @@ Great Day in the Morning!
 :   Exclamation of wonder.
 
 Haul It
-:   Haul hiney. Depart in great haste. *Catch air*. *It*, without an
+:   *Haul hiney*. Depart in great haste. *Catch air*. *It*, without an
     obvious antecedent, usually has pelvic significance. "Put *it* in
     the chair" means "Sit down."
 
@@ -6230,7 +6233,7 @@ Hunk, Hunky
 :   See *boogy*.
 
 I Mean
-:   "You said it." Ex "Some *sheba*, huh?"---"I *mean*."
+:   "You said it." Ex. "Some *sheba*, huh?"---"I *mean*."
 
 Ink
 :   See *boogy*.
@@ -6262,7 +6265,7 @@ Jive
 Jiver
 :   One who *jives*.
 
-John Brown
+John-Brown
 :   *Dog-gone*.
 
 Joker
@@ -6302,14 +6305,11 @@ Monkey-Man
 Mose
 :   See *boogy*.
 
-<dt>
-Miss Anne
-</dt>
-
-Mr. Charlie
+Miss Anne, Mr. Charlie
 :   Non-specific designation of "swell" whites. Ex. "Boy, bootlegging
-    pays. That boogy's got a straight-eight just like Mr. Charlie's."
-    "Yea, and his mamma's got a fur coat just like Miss Anne's, too."
+    pays. That boogy's got a straight-eight just like
+    *Mr. Charlie's*."---"Yea, and his *mamma's* got a fur coat just like
+    *Miss Anne's*, too."
 
 Mud
 :   See *bring mud*.
@@ -6385,7 +6385,7 @@ See One Go
     literally, thus: "See you go---to hell."
 
 Sharp
-:   Striking "Keen." A beautifully dressed woman is "*sharp out this
+:   Striking. "Keen." A beautifully dressed woman is "*sharp out this
     world*."
 
 Sheba
@@ -6393,7 +6393,7 @@ Sheba
 
 Shout
 
-:   1.  Ball, Prom.
+:   1.  Ball. Prom.
 
 :   2.  A slow one-step in which all the company gets happy.
 
@@ -6412,8 +6412,8 @@ Smoke Over
 Smoothe
 :   Verb---To calm, to quell anger. What *sweet mamma* does to *cruel
     papa* when he gets *tight*, q.v.
-:   Adj.---1. Cunning, "slick," as a *smooth jiver*. 2. ---Faultless, as
-    a *smooth brown*.
+:   Adj.---1. Cunning, "slick," as a *smoothe jiver*. 2. Faultless, as a
+    *smoothe brown*.
 
 Strut One's Stuff
 :   See *do one's stuff*.
@@ -6423,14 +6423,10 @@ Stuff
 :   1.  Talent, as above.
 
 :   2.  Hokum. Boloney. Banana oil. Ex. "They tell me that *sheba* tried
-        to commit suicide over her *daddy.* ---"Huh. That's a lot o'
+        to commit suicide over her *daddy*."---"Huh. That's a lot o'
         *stuff*."
 
-<dt>
-Tell 'Em!
-</dt>
-
-Tell 'Em 'Bout It!
+Tell 'Em! Tell 'Em 'Bout It!
 :   Exclamation of agreement and approval.
 
 The Man
@@ -6443,7 +6439,7 @@ There Ain't Nothing to That
 
 Tight
 :   Tough. Redoubtable. Hard. Not "drunk" in the usual sense, for which
-    the Harleemese is *high*.
+    the Harlemese is *high*.
 
 To Be Had
 :   To be bested.
