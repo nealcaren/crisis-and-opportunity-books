@@ -4,11 +4,13 @@ Many major works from the era are no longer under copyright[^g], and we are thri
 
 [^g]: While [Project Gutenberg](http://gutenberg.org) is the central repository for transcriptions of public domain books, their contributors continue to largely overlook Black authors from this era. Their submission process is cumbersome and idiosyncratic, so after producing three books for them, I decided to start a complementary effort. 
 
+[^1]: Wallace Thurman's estate [did not extend]( https://exhibits.stanford.edu/copyrightrenewals/catalog?exhibit_id=copyrightrenewals&search_field=search&q=Wallace+Thurman) copyright on this novel.
+
 
 | Title                          | Author            | Publication Year | First Edition | New Editions | 
 |-------------------------------|-------------------|:-------------------:|:----: |------ |
 | Cane | Jean Toomer | 1923 | [PDF, later printing](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/cane/cane-liveright-reprint.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/cane/cane.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/cane/cane.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/cane/cane.txt) |
-| Infants of the Spring | Wallace Thurman | 1932 | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/infants-of-the-spring/infants-of-the-spring-1932.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/infants-of-the-spring/infants-of-the-spring.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/infants-of-the-spring/infants-of-the-spring.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/infants-of-the-spring/infants-of-the-spring.txt) |
+| Infants of the Spring | Wallace Thurman | 1932[^1] | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/infants-of-the-spring/infants-of-the-spring-1932.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/infants-of-the-spring/infants-of-the-spring.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/infants-of-the-spring/infants-of-the-spring.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/infants-of-the-spring/infants-of-the-spring.txt) |
 | By Sanction of Law | Joshua Henry Jones, Jr. | 1924 | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/by-sanction-of-law/by-sanction-of-law-1924.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/by-sanction-of-law/by-sanction-of-law.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/by-sanction-of-law/by-sanction-of-law.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/by-sanction-of-law/by-sanction-of-law.txt) |
 | The Fire in the Flint | Walter White | 1924 | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-fire-in-the-flint/the-fire-in-the-flint-1924.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-fire-in-the-flint/the-fire-in-the-flint.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-fire-in-the-flint/the-fire-in-the-flint.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-fire-in-the-flint/the-fire-in-the-flint.txt) |
 | Not Without Laughter | Langston Hughes | 1930 | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/not-without-laughter/not-without-laughter-1930.pdf) | [epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/not-without-laughter/not-without-laughter.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/not-without-laughter/not-without-laughter.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/not-without-laughter/not-without-laughter.txt) |
@@ -36,15 +38,6 @@ If you are interested in helping out or spot an error, let [me](mailto:neal.care
 
 
 ## Additional Books
-
-Other major Harlem Renaissance novels currently in the public domain:
-
-| Title                          | Author            | Publication Year | Online
-|-------------------------------|-------------------|---------------------|---------------------|
-| Infants of the Spring         | Wallace Thurman   | 1932[^1]                |
-
-
-[^1]: Wallace Thurman's estate [did not extend]( https://exhibits.stanford.edu/copyrightrenewals/catalog?exhibit_id=copyrightrenewals&search_field=search&q=Wallace+Thurman) copyright on these novels. 
 
 Other Harlem Renaissance novels that will be in the public domain in the next few years:
 
