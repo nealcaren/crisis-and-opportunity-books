@@ -12,7 +12,7 @@ reprint_notes: Currently in public domain.
 # Copyright {.copyright epub:type=copyright-page}
 
 
-Nella Larsen’s *Passing* was first published in the United States in 1929 by Alfred A. Knopf. On January 1, 2025, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on a digital version of the first edition available on the [HathiTrust](https://babel.hathitrust.org/cgi/pt?id=miun.aat2524.0001.001&seq=9). 
+Nella Larsen’s *Passing* was first published in the United States in 1929 by Alfred A. Knopf. On January 1, 2025, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on a digital version of the first edition available on the [HathiTrust](https://babel.hathitrust.org/cgi/pt?id=miun.aat2524.0001.001&seq=9). The author's spelling and word choice are kept as printed; a small number of apparent printer's errors have been corrected.
 
 The cover image is from Archibol Motley's *The Octoroon Girl*, 1925 (oil on canvas).
 
@@ -35,7 +35,7 @@ and\
 :::
 
 ::: {.source}
----COUNTEE CULLEN
+---Countée Cullen
 :::
 
 
@@ -65,7 +65,7 @@ Irene, who was a year or more older than Clare, remembered the day that Bob Kend
 
 Seen across the long stretch of years, the thing had more the appearance of an outpouring of pent-up fury than of an overflow of grief for her dead father; though she had been, Irene admitted, fond enough of him in her own rather catlike way.
 
-Catlike. Certainly that was the word which best described Clare Kendry, if any single word could describe her. Sometimes she was hard and apparently without feeling at all; sometimes she was affectionate and rashly impulsive. And there was about her an amazing soft malice, hidden well away until provoked. Then she was capable of scratching, and very effectively too. Or, driven to anger, she would fight with a ferocity and impetuousness that disregarded or forgot any danger; superior strength, numbers, or other unfavorable circumstances. How savagely she had clawed those boys the day they had hooted her parent and sung a derisive rhyme, of their own composing, which pointed out certain eccentricities in his careening gait! And how deliberately she had------
+Catlike. Certainly that was the word which best described Clare Kendry, if any single word could describe her. Sometimes she was hard and apparently without feeling at all; sometimes she was affectionate and rashly impulsive. And there was about her an amazing soft malice, hidden well away until provoked. Then she was capable of scratching, and very effectively too. Or, driven to anger, she would fight with a ferocity and impetuousness that disregarded or forgot any danger; superior strength, numbers, or other unfavourable circumstances. How savagely she had clawed those boys the day they had hooted her parent and sung a derisive rhyme, of their own composing, which pointed out certain eccentricities in his careening gait! And how deliberately she had---
 
 Irene brought her thoughts back to the present, to the letter from Clare Kendry that she still held unopened in her hand. With a little feeling of apprehension, she very slowly cut the envelope, drew out the folded sheets, spread them, and began to read.
 
@@ -73,7 +73,7 @@ It was, she saw at once, what she had expected since learning from the postmark 
 
 She ran through the letter, puzzling out, as best she could, the carelessly formed words or making instinctive guesses at them.
 
-"<span class="three-dots"></span>For I am lonely, so lonely<span class="three-dots"></span>cannot help longing to be with you again, as I have never longed for anything before; and I have wanted many things in my life.<span class="three-dots"></span>You can't know how in this pale life of mine I am all the time seeing the bright pictures of that other that I once thought I was glad to be free of.<span class="three-dots"></span>It's like an ache, a pain that never ceases.<span class="three-dots"></span>" Sheets upon thin sheets of it. And ending finally with, "and it's your fault, 'Rene dear. At least partly. For I wouldn't now, perhaps, have this terrible, this wild desire if I hadn't seen you that time in Chicago.<span class="three-dots"></span>"
+". . . For I am lonely, so lonely . . . cannot help longing to be with you again, as I have never longed for anything before; and I have wanted many things in my life. . . . You can't know how in this pale life of mine I am all the time seeing the bright pictures of that other that I once thought I was glad to be free of. . . . It's like an ache, a pain that never ceases. . . ." Sheets upon thin sheets of it. And ending finally with, "and it's your fault, 'Rene dear. At least partly. For I wouldn't now, perhaps, have this terrible, this wild desire if I hadn't seen you that time in Chicago. . . ."
 
 Brilliant red patches flamed in Irene Redfield's warm olive cheeks.
 
@@ -168,7 +168,7 @@ Irene studied the lovely creature standing beside her for some clue to her ident
 
 And, too, Irene felt that she was just about to remember her. For about the woman was some quality, an intangible something, too vague to define, too remote to seize, but which was, to Irene Redfield, very familiar. And that voice. Surely she'd heard those husky tones somewhere before. Perhaps before time, contact, or something had been at them, making them into a voice remotely suggesting England. Ah! Could it have been in Europe that they had met? 'Rene. No.
 
-"Perhaps," Irene began, "you------"
+"Perhaps," Irene began, "you---"
 
 The woman laughed, a lovely laugh, a small sequence of notes that was like a trill and also like the ringing of a delicate bell fashioned of a precious metal, a tinkling.
 
@@ -186,7 +186,7 @@ She gave her attention to the waiter at her side. "M-mm, let's see. Two teas. An
 
 While Clare had been giving the order, Irene made a rapid mental calculation. It must be, she figured, all of twelve years since she, or anybody that she knew, had laid eyes on Clare Kendry.
 
-After her father's death she'd gone to live with some relatives, aunts or cousins two or three times removed, over on the west side: relatives that nobody had known the Kendrys' possessed until they had turned up at the funeral and taken Clare away with them.
+After her father's death she'd gone to live with some relatives, aunts or cousins two or three times removed, over on the west side: relatives that nobody had known the Kendrys possessed until they had turned up at the funeral and taken Clare away with them.
 
 For about a year or more afterwards she would appear occasionally among her old friends and acquaintances on the south side for short little visits that were, they understood, always stolen from the endless domestic tasks in her new home. With each succeeding one she was taller, shabbier, and more belligerently sensitive. And each time the look on her face was more resentful and brooding. "I'm worried about Clare, she seems so unhappy," Irene remembered her mother saying. The visits dwindled, becoming shorter, fewer, and further apart until at last they ceased.
 
@@ -194,11 +194,11 @@ Irene's father, who had been fond of Bob Kendry, made a special trip over to the
 
 But she had had something more than a vague suspicion of its nature. For there had been rumours. Rumours that were, to girls of eighteen and nineteen years, interesting and exciting.
 
-There was the one about Clare Kendry's having been seen at the dinner hour in a fashionable hotel in company with another woman and two men, all of them white. And dressed! And there was another which told of her driving in Lincoln Park with a man, unmistakably white, and evidently rich. Packard limousine, chauffeur in livery, and all that. There had been others whose context Irene could no longer recollect, but all pointing in the same glamorous direction.
+There was the one about Clare Kendry's having been seen at the dinner hour in a fashionable hotel in company with another woman and two men, all of them white. And *dressed!* And there was another which told of her driving in Lincoln Park with a man, unmistakably white, and evidently rich. Packard limousine, chauffeur in livery, and all that. There had been others whose context Irene could no longer recollect, but all pointing in the same glamorous direction.
 
 And she could remember quite vividly how, when they used to repeat and discuss these tantalizing stories about Clare, the girls would always look knowingly at one another and then, with little excited giggles, drag away their eager shining eyes and say with lurking undertones of regret or disbelief some such thing as: "Oh, well, maybe she's got a job or something," or "After all, it mayn't have been Clare," or "You can't believe all you hear."
 
-And always some girl, more matter-of-fact or more frankly malicious than the rest, would declare: "Of course it was Clare! Ruth said it was and so did Frank, and they certainly know her when they see her as well as we do." And someone else would say: "Yes, you can bet it was Clare all right." And then they would all join in asserting that there could be no mistake about it's having been Clare, and that such circumstances could mean only one thing. Working indeed! People didn't take their servants to the Shelby for dinner. Certainly not all dressed up like that. There would follow insincere regrets, and somebody would say: "Poor girl, I suppose it's true enough, but what can you expect. Look at her father. And her mother, they say, would have run away if she hadn't died. Besides, Clare always had a---a---having way with her."
+And always some girl, more matter-of-fact or more frankly malicious than the rest, would declare: "Of course it was Clare! Ruth said it was and so did Frank, and they certainly know her when they see her as well as we do." And someone else would say: "Yes, you can bet it was Clare all right." And then they would all join in asserting that there could be no mistake about its having been Clare, and that such circumstances could mean only one thing. Working indeed! People didn't take their servants to the Shelby for dinner. Certainly not all dressed up like that. There would follow insincere regrets, and somebody would say: "Poor girl, I suppose it's true enough, but what can you expect. Look at her father. And her mother, they say, would have run away if she hadn't died. Besides, Clare always had a---a---having way with her."
 
 Precisely that! The words came to Irene as she sat there on the Drayton roof, facing Clare Kendry. "A having way." Well, Irene acknowledged, judging from her appearance and manner, Clare seemed certainly to have succeeded in having a few of the things that she wanted.
 
@@ -212,7 +212,7 @@ It was true, of course. After the first speculations and indictments, Clare had 
 
 Besides, Clare had never been exactly one of the group, just as she'd never been merely the janitor's daughter, but the daughter of Mr. Bob Kendry, who, it was true, was a janitor, but who also, it seemed, had been in college with some of their fathers. Just how or why he happened to be a janitor, and a very inefficient one at that, they none of them quite knew. One of Irene's brothers, who had put the question to their father, had been told: "That's something that doesn't concern you," and given him the advice to be careful not to end in the same manner as "poor Bob."
 
-No, Irene hadn't thought of Clare Kendry. Her own life had been too crowded. So, she supposed, had the lives of other people. She defended her---their--- forgetfulness. "You know how it is. Everybody's so busy. People leave, drop out, maybe for a little while there's talk about them, or questions; then, gradually they're forgotten."
+No, Irene hadn't thought of Clare Kendry. Her own life had been too crowded. So, she supposed, had the lives of other people. She defended her---their---forgetfulness. "You know how it is. Everybody's so busy. People leave, drop out, maybe for a little while there's talk about them, or questions; then, gradually they're forgotten."
 
 "Yes, that's natural," Clare agreed. And what, she inquired, had they said of her for that little while at the beginning before they'd forgotten her altogether?
 
@@ -238,11 +238,11 @@ Somewhere outside, a clock struck. Brought back to the present, Irene looked dow
 
 A moment passed during which she was the prey of uneasiness. It had suddenly occurred to her that she hadn't asked Clare anything about her own life and that she had a very definite unwillingness to do so. And she was quite well aware of the reason for that reluctance. But, she asked herself, wouldn't it, all things considered, be the kindest thing not to ask? If things with Clare were as she---as they all---had suspected, wouldn't it be more tactful to seem to forget to inquire how she had spent those twelve years?
 
-If? It was that "if " which bothered her. It might be, it might just be, in spite of all gossip and even appearances to the contrary, that there was nothing, had been nothing, that couldn't be simply and innocently explained. Appearances, she knew now, had a way sometimes of not fitting facts, and if Clare hadn't--- Well, if they had all been wrong, then certainly she ought to express some interest in what had happened to her. It would seem queer and rude if she didn't. But how was she to know? There was, she at last decided, no way; so she merely said again: "I must go, Clare."
+*If?* It was that "if" which bothered her. It might be, it might just be, in spite of all gossip and even appearances to the contrary, that there was nothing, had been nothing, that couldn't be simply and innocently explained. Appearances, she knew now, had a way sometimes of not fitting facts, and if Clare hadn't--- Well, if they had all been wrong, then certainly she ought to express some interest in what had happened to her. It would seem queer and rude if she didn't. But how was she to know? There was, she at last decided, no way; so she merely said again: "I must go, Clare."
 
 "Please, not so soon, 'Rene," Clare begged, not moving.
 
-Irene thought: "She's really almost too good-looking. It's hardly any wonder that she------"
+Irene thought: "She's really almost too good-looking. It's hardly any wonder that she---"
 
 "And now, 'Rene dear, that I've found you, I mean to see lots and lots of you. We're here for a month at least. Jack, that's my husband, is here on business. Poor dear! in this heat. Isn't it beastly? Come to dinner with us tonight, won't you?" And she gave Irene a curious little sidelong glance and a sly, ironical smile peeped out on her full red lips, as if she had been in the secret of the other's thoughts and was mocking her.
 
@@ -250,11 +250,11 @@ Irene was conscious of a sharp intake of breath, but whether it was relief or ch
 
 "Come tomorrow instead, to tea," Clare insisted. "Then you'll see Margery---she's just ten---and Jack too, maybe, if he hasn't got an appointment or something."
 
-From Irene came an uneasy little laugh. She had an engagement for tomorrow also and she was afraid that Clare would not believe it. Suddenly, now, that possibility disturbed her. Therefore it was with a half-vexed feeling at the sense of undeserved guilt that had come upon her that she explained that it wouldn't be possible because she wouldn't be free for tea, or for luncheon or dinner either. "And the next day's Friday when I'll be going away for the weekend, Idlewild, you know. It's quite the thing now." And then she had an inspiration.
+From Irene came an uneasy little laugh. She had an engagement for tomorrow also and she was afraid that Clare would not believe it. Suddenly, now, that possibility disturbed her. Therefore it was with a half-vexed feeling at the sense of undeserved guilt that had come upon her that she explained that it wouldn't be possible because she wouldn't be free for tea, or for luncheon or dinner either. "And the next day's Friday when I'll be going away for the week-end, Idlewild, you know. It's quite the thing now." And then she had an inspiration.
 
 "Clare!" she exclaimed, "why don't you come up with me? Our place is probably full up---Jim's wife has a way of collecting mobs of the most impossible people---but we can always manage to find room for one more. And you'll see absolutely everybody."
 
-In the very moment of giving the invitation she regretted it. What a foolish, what an idiotic impulse to have given way to! She groaned inwardly as she thought of the endless explanations in which it would involve her, of the curiosity, and the talk, and the lifted eyebrows. It wasn't she assured herself, that she was a snob, that she cared greatly for the petty restrictions and distinctions with which what called itself Negro society chose to hedge itself about; but that she had a natural and deeply rooted aversion to the kind of front-page notoriety that Clare Kendry's presence in Idlewild, as her guest, would expose her to. And here she was, perversely and against all reason, inviting her.
+In the very moment of giving the invitation she regretted it. What a foolish, what an idiotic impulse to have given way to! She groaned inwardly as she thought of the endless explanations in which it would involve her, of the curiosity, and the talk, and the lifted eyebrows. It wasn't, she assured herself, that she was a snob, that she cared greatly for the petty restrictions and distinctions with which what called itself Negro society chose to hedge itself about; but that she had a natural and deeply rooted aversion to the kind of front-page notoriety that Clare Kendry's presence in Idlewild, as her guest, would expose her to. And here she was, perversely and against all reason, inviting her.
 
 But Clare shook her head. "Really, I'd love to, 'Rene," she said, a little mournfully. "There's nothing I'd like better. But I couldn't. I mustn't, you see. It wouldn't do at all. I'm sure you understand. I'm simply crazy to go, but I can't." The dark eyes glistened and there was a suspicion of a quaver in the husky voice. "And believe me, 'Rene, I do thank you for asking me. Don't think I've entirely forgotten just what it would mean for you if I went. That is, if you still care about such things."
 
@@ -264,7 +264,7 @@ The waiter came with Clare's change. Irene reminded herself that she ought immed
 
 The truth was, she was curious. There were things that she wanted to ask Clare Kendry. She wished to find out about this hazardous business of "passing," this breaking away from all that was familiar and friendly to take one's chance in another environment, not entirely strange, perhaps, but certainly not entirely friendly. What, for example, one did about background, how one accounted for oneself. And how one felt when one came into contact with other Negroes. But she couldn't. She was unable to think of a single question that in its context or its phrasing was not too frankly curious, if not actually impertinent.
 
-As if aware of her desire and her hesitation, Clare remarked, thoughtfully: "You know, 'Rene, I've often wondered why more coloured girls, girls like you and Margaret Hammer and Esther Dawson and---oh, lots of others---never 'passed' over. It's such a frightfully easy thing to do. If one's the type, all that's needed is a little nerve."
+As if aware of her desire and her hesitation, Clare remarked, thoughtfully: "You know, ’Rene, I've often wondered why more coloured girls, girls like you and Margaret Hammer and Esther Dawson and---oh, lots of others---never 'passed' over. It's such a frightfully easy thing to do. If one's the type, all that's needed is a little nerve."
 
 "What about background? Family, I mean. Surely you can't just drop down on people from nowhere and expect them to receive you with open arms, can you?"
 
@@ -358,6 +358,9 @@ Irene gathered up her gloves and bag. They stood up. She put out her hand. Clare
 
 "Until Tuesday, then," Clare Kendry replied. "I'll spend every minute of the time from now on looking forward to seeing you again. Good-bye, 'Rene dear. My love to your father, and this kiss for him."
 
+::: small-break
+:::
+
 The sun had gone from overhead, but the streets were still like fiery furnaces. The languid breeze was still hot. And the scurrying people looked even more wilted than before Irene had fled from their contact.
 
 Crossing the avenue in the heat, far from the coolness of the Drayton's roof, away from the seduction of Clare Kendry's smile, she was aware of a sense of irritation with herself because she had been pleased and a little flattered at the other's obvious gladness at their meeting.
@@ -386,7 +389,7 @@ To Irene Redfield this soft foreboding fog was another reason for doing nothing 
 
 But she did see her.
 
-The telephone. For hours it had rung like something possessed. Since nine o'clock she had been hearing its insistent jangle. Awhile she was resolute, saying firmly each time: "Not in, Liza, take the message. " And each time the servant returned with the information: "It's the same lady, ma'am; she says she'll call again."
+The telephone. For hours it had rung like something possessed. Since nine o'clock she had been hearing its insistent jangle. Awhile she was resolute, saying firmly each time: "Not in, Liza, take the message." And each time the servant returned with the information: "It's the same lady, ma'am; she says she'll call again."
 
 But at noon, her nerves frayed and her conscience smiting her at the reproachful look on Liza's ebony face as she withdrew for another denial, Irene weakened.
 
@@ -394,9 +397,9 @@ But at noon, her nerves frayed and her conscience smiting her at the reproachful
 
 "It's her again."
 
-"Hello.<span class="three-dots"></span>Yes."
+"Hello. . . . Yes."
 
-"It's Clare, 'Rene.<span class="three-dots"></span>Where *have* you been?<span class="three-dots"></span>Can you be here around four?<span class="three-dots"></span>What?<span class="three-dots"></span>But, 'Rene, you promised! Just for a little while.<span class="three-dots"></span>You can if you want to.<span class="three-dots"></span>I am *so* disappointed. I had counted so on seeing you.<span class="three-dots"></span>Please be nice and come. Only for a minute. I'm sure you can manage it if you try.<span class="three-dots"></span>I won't beg you to stay.<span class="three-dots"></span>Yes.<span class="three-dots"></span>I'm going to expect you<span class="three-dots"></span>It's the Morgan<span class="three-dots"></span>Oh, yes! The name's Bellew, Mrs. John Bellew.<span class="three-dots"></span>About four, then.<span class="three-dots"></span>I'll be so happy to see you!<span class="three-dots"></span>Goodbye."
+"It's Clare, 'Rene. . . . Where *have* you been? . . . Can you be here around four? . . . What? . . . But, 'Rene, you promised! Just for a little while. . . . You can if you want to. . . . I am *so* disappointed. I had counted so on seeing you. . . . Please be nice and come. Only for a minute. I'm sure you can manage it if you try. . . . I won't beg you to stay. . . . Yes. . . . I'm going to expect you . . . It's the Morgan . . . Oh, yes! The name's Bellew, Mrs. John Bellew. . . . About four, then. . . . I'll be so happy to see you! . . . Goodbye."
 
 "Damn!"
 
@@ -412,7 +415,7 @@ For a minute Irene thought the room was empty, but turning her head, she discove
 
 The woman nodded and forced a smile to her pouting lips. "I'm all right," she replied. "And you're just the same, Irene. Not changed a bit."
 
-"Thank you." Irene responded, as she chose a seat. She was thinking: "Great goodness! Two of them."
+"Thank you," Irene responded, as she chose a seat. She was thinking: "Great goodness! Two of them."
 
 For Gertrude too had married a white man, though it couldn't be truthfully said that she was "passing." Her husband---what was his name?---had been in school with her and had been quite well aware, as had his family and most of his friends, that she was a Negro. It hadn't, Irene knew, seemed to matter to him then. Did it now, she wondered? Had Fred---Fred Martin, that was it---had he ever regretted his marriage because of Gertrude's race? Had Gertrude?
 
@@ -436,11 +439,11 @@ Irene agreed that it was luck. "It's the first time I've been home for five year
 
 "In the book. I remembered about Fred. His father still has the meat market."
 
-"Oh, yes," said Irene, who had only remembered it as Clare had spoken, "on Cottage Grove near------"
+"Oh, yes," said Irene, who had only remembered it as Clare had spoken, "on Cottage Grove near---"
 
 Gertrude broke in. "No. It's moved. We're on Maryland Avenue---used to be Jackson---now. Near Sixty-third Street. And the market's Fred's. His name's the same as his father's."
 
-Gertrude, Irene thought, looked as if her husband might be a butcher. There was left of her youthful prettiness, which had been so much admired in their high-school days, no trace. She had grown broad, fat almost, and though there were no lines on her large white face, its very smoothness was somehow prematurely ageing. Her black hair was clipt, and by some unfortunate means all the live curliness had gone from it. Her over-trimmed Georgette *crêpe* dress was too short and showed an appalling amount of leg, stout legs in sleazy stockings of a vivid rose-beige shade. Her plump hands wee newly and not too competently manicured---for the occasion, probably. And she wasn't smoking.
+Gertrude, Irene thought, looked as if her husband might be a butcher. There was left of her youthful prettiness, which had been so much admired in their high-school days, no trace. She had grown broad, fat almost, and though there were no lines on her large white face, its very smoothness was somehow prematurely ageing. Her black hair was clipt, and by some unfortunate means all the live curliness had gone from it. Her over-trimmed Georgette *crêpe* dress was too short and showed an appalling amount of leg, stout legs in sleazy stockings of a vivid rose-beige shade. Her plump hands were newly and not too competently manicured---for the occasion, probably. And she wasn't smoking.
 
 Clare said---and Irene fancied that her husky voice held a slight edge---"Before you came, Irene, Gertrude was telling me about her two boys. Twins. Think of it! Isn't it too marvellous for words?"
 
@@ -504,9 +507,11 @@ John Bellew came into the room. The first thing that Irene noticed about him was
 
 "Hello, Nig," was his greeting to Clare.
 
-Gertrude who had started slightly, settled back and looked covertly towards Irene, who had caught her lip between her teeth and sat gazing at husband and wife. It was hard to believe that even Clare Kendry would permit this ridiculing of her race by an outsider, though he chanced to be her husband. So he knew, then, that Clare was a Negro? From her talk the other day Irene had understood that he didn't. But how rude, how positively insulting, for him to address her in that way in the presence of guests!
+Gertrude, who had started slightly, settled back and looked covertly towards Irene, who had caught her lip between her teeth and sat gazing at husband and wife. It was hard to believe that even Clare Kendry would permit this ridiculing of her race by an outsider, though he chanced to be her husband. So he knew, then, that Clare was a Negro? From her talk the other day Irene had understood that he didn't. But how rude, how positively insulting, for him to address her in that way in the presence of guests!
 
-In Clare's eyes, as she presented her husband, was a queer gleam, a jeer, it might be. Irene couldn't define it. The mechanical professions that attend an introduction over, she inquired: "Did you hear what Jack called me?"
+In Clare's eyes, as she presented her husband, was a queer gleam, a jeer, it might be. Irene couldn't define it.
+
+The mechanical professions that attend an introduction over, she inquired: "Did you hear what Jack called me?"
 
 "Yes," Gertrude answered, laughing with a dutiful eagerness.
 
@@ -532,7 +537,7 @@ This wasn't funny. Had Bellew, Irene inquired, ever known any Negroes? The defen
 
 Bellew answered: "Thank the Lord, no! And never expect to! But I know people who've known them, better than they know their black selves. And I read in the papers about them. Always robbing and killing people. And," he added darkly, "worse."
 
-From Gertrude's direction came a queer little suppressed sound, a snort or a giggle. Irene couldn't tell which. There was a brief silence, during which she feared that her self control was about to prove too frail a bridge to support her mounting anger and indignation. She had a leaping desire to shout at the man beside her: "And you're sitting here surrounded by three black devils, drinking tea."
+From Gertrude's direction came a queer little suppressed sound, a snort or a giggle. Irene couldn't tell which. There was a brief silence, during which she feared that her self-control was about to prove too frail a bridge to support her mounting anger and indignation. She had a leaping desire to shout at the man beside her: "And you're sitting here surrounded by three black devils, drinking tea."
 
 The impulse passed, obliterated by her consciousness of the danger in which such rashness would involve Clare, who remarked with a gentle reprovingness: "Jack dear, I'm sure 'Rene doesn't care to hear all about your pet aversions. Nor Gertrude either. Maybe they read the papers too, you know." She smiled on him, and her smile seemed to transform him, to soften and mellow him, as the rays of the sun does a fruit.
 
@@ -552,7 +557,7 @@ Manhattan, Irene informed him, and explained the need for Brian to be within eas
 
 Irene managed a momentary smile, but her voice was sober as she said: "Brian doesn't care for ladies, especially sick ones. I sometimes wish he did. It's South America that attracts him."
 
-"Coming place, South America, if they ever get the niggers out of it. It's run over------"
+"Coming place, South America, if they ever get the niggers out of it. It's run over---"
 
 "Really, Jack!" Clare's voice was on the edge of temper.
 
@@ -566,7 +571,7 @@ Gertrude replied that Chicago was good enough for her. She'd never been out of i
 
 There followed a smooth surface of talk about Chicago, New York, their differences and their recent spectacular changes.
 
-It was, Irene, thought, unbelievable and astonishing that four people could sit so unruffled, so ostensibly friendly, while they were in reality seething with anger, mortification, shame. But no, on second thought she was forced to amend her opinion. John Bellew, most certainly, was as undisturbed within as without. So, perhaps, was Gertrude Martin. At least she hadn't the mortification and shame that Clare Kendry must be feeling, or, in such full measure, the rage and rebellion that she, Irene, was repressing.
+It was, Irene thought, unbelievable and astonishing that four people could sit so unruffled, so ostensibly friendly, while they were in reality seething with anger, mortification, shame. But no, on second thought she was forced to amend her opinion. John Bellew, most certainly, was as undisturbed within as without. So, perhaps, was Gertrude Martin. At least she hadn't the mortification and shame that Clare Kendry must be feeling, or, in such full measure, the rage and rebellion that she, Irene, was repressing.
 
 "More tea, 'Rene," Clare offered.
 
@@ -582,11 +587,11 @@ She stood up. So did Gertrude, and Clare, and John Bellew.
 
 "Yes, it is nice," Irene agreed. "Almost as good as our best New York places." She had withdrawn her look from Clare and was searching in her bag for some non-existent something. Her understanding was rapidly increasing, as was her pity and her contempt. Clare was so daring, so lovely, and so "having."
 
-They gave their hands to Clare with appropriate murmurs. "So good to have seen you."<span class="three-dots"></span>"I do hope I'll see you again soon."
+They gave their hands to Clare with appropriate murmurs. "So good to have seen you." . . . "I do hope I'll see you again soon."
 
 "Good-bye," Clare returned. "It was good of you to come, 'Rene dear. And you too, Gertrude."
 
-"Good-bye, Mr. Bellew."<span class="three-dots"></span>"So glad to have met you." It was Gertrude who had said that. Irene couldn't, she absolutely couldn't bring herself to utter the polite fiction or anything approaching it.
+"Good-bye, Mr. Bellew." . . . "So glad to have met you." It was Gertrude who had said that. Irene couldn't, she absolutely couldn't bring herself to utter the polite fiction or anything approaching it.
 
 He accompanied them out into the hall, summoned the elevator.
 
@@ -656,6 +661,7 @@ But she did read it. After father and friends had waved good-bye, and she was be
 
 Clare Kendry had said:
 
+::: inset
 'Rene dear:
 
 However am I to thank you for your visit? I know you are feeling that under the circumstances I ought not to have asked you to come, or, rather, insisted. But if you could know how glad, how excitingly happy, I was to meet you and how I ached to see more of you (to see everybody and couldn't), you would understand my wanting to see you again, and maybe forgive me a little.
@@ -663,20 +669,23 @@ However am I to thank you for your visit? I know you are feeling that under the 
 My love to you always and always and to your dear father, and all my poor thanks.
 
 Clare.
+:::
 
 And there was a postscript which said:
 
+::: inset
 It may be, 'Rene dear, it may just be, that, after all, your way may be the wiser and infinitely happier one. I'm not sure just now. At least not so sure as I have been.
 
-C.
+C\.
+:::
 
 But the letter hadn't conciliated Irene. Her indignation was not lessened by Clare's flattering reference to her wiseness. As if, she thought wrathfully, anything could take away the humiliation, or any part of it, of what she had gone through yesterday afternoon for Clare Kendry.
 
-With an unusual methodicalness she tore the offending letter into tiny ragged squares that fluttered down and made a small heap in her black *crêpe de* *Chine* lap. The destruction completed, she gathered them up, rose, and moved to the train's end. Standing there, she dropped them over the railing and watched them scatter, on tracks, on cinders, on forlorn grass, in rills of dirty water.
+With an unusual methodicalness she tore the offending letter into tiny ragged squares that fluttered down and made a small heap in her black *crêpe de Chine* lap. The destruction completed, she gathered them up, rose, and moved to the train's end. Standing there, she dropped them over the railing and watched them scatter, on tracks, on cinders, on forlorn grass, in rills of dirty water.
 
 And that, she told herself, was that. The chances were one in a million that she would ever again lay eyes on Clare Kendry. If, however, that millionth chance should turn up, she had only to turn away her eyes, to refuse her recognition.
 
-She dropped Clare out of her mind and turned her thoughts to her own affairs. To home, to the boys, to Brian. Brian, who in the morning would be waiting for her in the great clamourous station. She hoped that he had been comfortable and not too lonely without her and the boys. Not so lonely that that old, queer, unhappy restlessness had begun again within him, that craving for some place strange and different, which at the beginning of her marriage she had had to make such strenuous efforts to repress, and which yet faintly alarmed her, though it now sprang up at gradually lessening intervals.
+She dropped Clare out of her mind and turned her thoughts to her own affairs. To home, to the boys, to Brian. Brian, who in the morning would be waiting for her in the great clamourous station. She hoped that he had been comfortable and not too lonely without her and the boys. Not so lonely that that old, queer, unhappy restlessness had begun again within him; that craving for some place strange and different, which at the beginning of her marriage she had had to make such strenuous efforts to repress, and which yet faintly alarmed her, though it now sprang up at gradually lessening intervals.
 
 # Part Two: Re-Encounter
 
@@ -691,7 +700,7 @@ Laying it aside, she regarded with an astonishment that had in it a mild degree 
 
 It wasn't the great measure of anger that surprised and slightly amused her. That, she was certain, was justified and reasonable, as was the fact that it could hold, still strong and unabated, across the stretch of two years' time entirely removed from any sight or sound of John Bellew, or of Clare. That even at this remote date the memory of the man's words and manner had power to set her hands to trembling and to send the blood pounding against her temples did not seem to her extraordinary. But that she should retain that dim sense of fear, of panic, was surprising, silly.
 
-That Clare should have written, should even all things considered, have expressed a desire to see her again, did not so much amaze her. To count as nothing the annoyances, the bitterness, or the suffering of others, that was Clare.
+That Clare should have written, should, even all things considered, have expressed a desire to see her again, did not so much amaze her. To count as nothing the annoyances, the bitterness, or the suffering of others, that was Clare.
 
 Well---Irene's shoulders went up---one thing was sure: that she needn't, and didn't intend to, lay herself open to any repetition of a humiliation as galling and outrageous as that which, for Clare Kendry's sake, she had borne "that time in Chicago." Once was enough.
 
@@ -699,7 +708,7 @@ If, at the time of choosing, Clare hadn't precisely reckoned the cost, she had, 
 
 Irene Redfield found it hard to sympathize with this new tenderness, this avowed yearning of Clare's for "my own people."
 
-The letter which she just put out of her hand was, to her taste, a bit too lavish in its wordiness, a shade too unreserved in the manner of its expression. It roused again that old suspicion that Clare was acting, not consciously, perhaps---that is, not too consciously--- but, none the less, acting. Nor was Irene inclined to excuse what she termed Clare's downright selfishness.
+The letter which she just put out of her hand was, to her taste, a bit too lavish in its wordiness, a shade too unreserved in the manner of its expression. It roused again that old suspicion that Clare was acting, not consciously, perhaps---that is, not too consciously---but, none the less, acting. Nor was Irene inclined to excuse what she termed Clare's downright selfishness.
 
 And mingled with her disbelief and resentment was another feeling, a question. Why hadn't she spoken that day? Why, in the face of Bellew's ignorant hate and aversion, had she concealed her own origin? Why had she allowed him to make his assertions and express his misconceptions undisputed? Why, simply because of Clare Kendry, who had exposed her to such torment, had she failed to take up the defence of the race to which she belonged?
 
@@ -711,7 +720,7 @@ And it wasn't, as Irene knew, that Clare cared at all about the race or what was
 
 "Aha! Swearing again, are you, madam? Caught you in the act that time."
 
-Brian Redfield had come into the room in that noiseless way which, in spite, of the years of their life together, still had the power to disconcert her. He stood looking down on her with that amused smile of his, which was just the faintest bit supercilious and yet was somehow very becoming to him.
+Brian Redfield had come into the room in that noiseless way which, in spite of the years of their life together, still had the power to disconcert her. He stood looking down on her with that amused smile of his, which was just the faintest bit supercilious and yet was somehow very becoming to him.
 
 Hastily Irene pulled on the other stocking and slipped her feet into the slippers beside her chair.
 
@@ -719,7 +728,7 @@ Hastily Irene pulled on the other stocking and slipped her feet into the slipper
 
 "I've had this letter," Irene told him. "And I'm sure that anybody'll admit it's enough to make a saint swear. The nerve of her!"
 
-She passed the letter to him, and in the act made a little mental frown. For, with a nicety of perception, she saw that she was doing it instead of answering his question with words, so that he might be occupied while she hurried through her dressing. For she was late again, and Brian, she well knew, detested that. Why, oh, why, couldn't she ever manage to be on time? Brian had been up for ages, had made some calls for all she knew, besides having taken the boys downtown to school. And she wasn't dressed yet; had only begun. Damn Clare! This morning it was her fault.
+She passed the letter to him, and in the act made a little mental frown. For, with a nicety of perception, she saw that she was doing it instead of answering his question with words, so that he might be occupied while she hurried through her dressing. For she was late again, and Brian, she well knew, detested that. Why, oh why, couldn't she ever manage to be on time? Brian had been up for ages, had made some calls for all she knew, besides having taken the boys downtown to school. And she wasn't dressed yet; had only begun. Damn Clare! This morning it was her fault.
 
 Brian sat down and bent his head over the letter, puckering his brows slightly in his effort to make out Clare's scrawl.
 
@@ -755,9 +764,9 @@ Out of the silence Brian spoke. Blandly. "My dear, you misunderstand me entirely
 
 She poured the coffee.
 
-"I can't see it. I'm going to write Clare. Today, if I can find a minute. It's a thing we might as well settle definitely, and immediately. Curious, isn't it, that knowing, as she does, his unqualified attitude, she still------"
+"I can't see it. I'm going to write Clare. Today, if I can find a minute. It's a thing we might as well settle definitely, and immediately. Curious, isn't it, that knowing, as she does, his unqualified attitude, she still---"
 
-Brian interrupted: "It's always that way. Never known it to fail. Remember Albert Hammond, how he used to be for ever haunting Seventh Avenue, and Lenox Avenue, and the dancing-places, until some 'shine' took a shot at him for casting an eye towards his 'sheba?'  They always come back. I've seen it happen time and time again."
+Brian interrupted: "It's always that way. Never known it to fail. Remember Albert Hammond, how he used to be for ever haunting Seventh Avenue, and Lenox Avenue, and the dancing-places, until some 'shine' took a shot at him for casting an eye towards his 'sheba?' They always come back. I've seen it happen time and time again."
 
 "But why?" Irene wanted to know. "Why?"
 
@@ -769,7 +778,7 @@ Brian interrupted: "It's always that way. Never known it to fail. Remember Alber
 
 Irene leaned forward, speaking, she was aware, with a vehemence absolutely unnecessary, but which she could not control.
 
-"Well, Clare can just count me out. I've no intention of being the link between her and her poorer darker brethren. After that scene in Chicago too! To calmly expect me------" She stopped short, suddenly too wrathful for words.
+"Well, Clare can just count me out. I've no intention of being the link between her and her poorer darker brethren. After that scene in Chicago too! To calmly expect me---" She stopped short, suddenly too wrathful for words.
 
 "Quite right. The only sensible thing to do. Let her miss you. It's an unhealthy business, the whole affair. Always is."
 
@@ -797,7 +806,7 @@ With that Irene didn't at all agree, but many arguments in the past had taught h
 
 "I'll bet it is. Uplifting the brother's no easy job. I'm as busy as a cat with fleas, myself." And over his face there came a shadow. "Lord! how I hate sick people, and their stupid, meddling families, and smelly, dirty rooms, and climbing filthy steps in dark hallways."
 
-"Surely," Irene began, fighting back the fear and irritation that she felt, "surely------"
+"Surely," Irene began, fighting back the fear and irritation that she felt, "surely---"
 
 Her husband silenced her, saying sharply: "Let's not talk about it, please." And immediately, in his usual, slightly mocking tone he asked: "Are you ready to go now? I haven't a great deal of time to wait."
 
@@ -833,7 +842,7 @@ They turned into Seventh Avenue. Then he said: "Well, let's have it. No time lik
 
 "I do wish, Irene, you wouldn't be for ever fretting about those kids. They're all right. Perfectly all right. Good, strong, healthy boys, especially Junior. Most especially Junior."
 
-"We-ll, I s'pose you're right. You're expected to know about things like that, and I'm sure you wouldn't make a mistake about your own boy." (Now, why had she said that?) "But that isn't all. I'm terribly afraid he's picked up some queer ideas about things--- some things---from the older boys, you know."
+"We-ll, I s'pose you're right. You're expected to know about things like that, and I'm sure you wouldn't make a mistake about your own boy." (Now, why had she said that?) "But that isn't all. I'm terribly afraid he's picked up some queer ideas about things---some things---from the older boys, you know."
 
 Her manner was consciously light. Apparently she was intent on the maze of traffic, but she was still watching Brian's face closely. On it was a peculiar expression. Was it, could it possibly be, a mixture of scorn and distaste?
 
@@ -845,7 +854,7 @@ Her manner was consciously light. Apparently she was intent on the maze of traff
 
 "As you please, Brian. He's your son, you know." Her voice was clear, level, disapproving.
 
-"Exactly! And you're trying to make a mollycoddle out of him. Well, just let me tell you, I won't have it. And you needn't think I'm going to let you change him to some nice kindergarten kind of a school because he's getting a little necessary education. I won't! He'll stay right where he is. The sooner and the more he learns about sex, the better for him. And most certainly if he learns that it's a grand joke, the greatest in the world. It'll keep him from lots of disappointments later on."
+"Exactly! And you're trying to make a molly-coddle out of him. Well, just let me tell you, I won't have it. And you needn't think I'm going to let you change him to some nice kindergarten kind of a school because he's getting a little necessary education. I won't! He'll stay right where he is. The sooner and the more he learns about sex, the better for him. And most certainly if he learns that it's a grand joke, the greatest in the world. It'll keep him from lots of disappointments later on."
 
 Irene didn't answer.
 
@@ -875,11 +884,14 @@ She had not carried out her first intention of writing at once because on going 
 
 That had angered Irene, and increased her disdain and contempt for the other.
 
-Tearing the letter across, she had flung it into the scrapbasket. It wasn't so much Clare's carefulness and her desire for secrecy in their relations---Irene understood the need for that---as that Clare should have doubted her discretion, implied that she might not be cautious in the wording of her reply and the choice of a posting-box. Having always had complete confidence in her own good judgment and tact, Irene couldn't bear to have anyone seem to question them. Certainly not Clare Kendry.
+Tearing the letter across, she had flung it into the scrap-basket. It wasn't so much Clare's carefulness and her desire for secrecy in their relations---Irene understood the need for that---as that Clare should have doubted her discretion, implied that she might not be cautious in the wording of her reply and the choice of a posting-box. Having always had complete confidence in her own good judgment and tact, Irene couldn't bear to have anyone seem to question them. Certainly not Clare Kendry.
 
 In another, calmer moment she decided that it was, after all, better to answer nothing, to explain nothing, to refuse nothing; to dispose of the matter simply by not writing at all. Clare, of whom it couldn't be said that she was stupid, would not mistake the implication of that silence. She might---and Irene was sure that she would---choose to ignore it and write again, but that didn't matter. The whole thing would be very easy. The basket for all letters, silence for their answers.
 
 Most likely she and Clare would never meet again. Well, she, for one, could endure that. Since childhood their lives had never really touched. Actually they were strangers. Strangers in their ways and means of living. Strangers in their desires and ambitions. Strangers even in their racial consciousness. Between them the barrier was just as high, just as broad, and just as firm as if in Clare did not run that strain of black blood. In truth, it was higher, broader, and firmer; because for her there were perils, not known, or imagined, by those others who had no such secrets to alarm or endanger them.
+
+::: small-break
+:::
 
 The day was getting on toward evening. It was past the middle of October. There had been a week of cold rain, drenching the rotting leaves which had fallen from the poor trees that lined the street on which the Redfields' house was located, and sending a damp air of penetrating chill into the house, with a hint of cold days to come. In Irene's room a low fire was burning. Outside, only a dull grey light was left of the day. Inside, lamps had already been lighted.
 
@@ -907,7 +919,7 @@ Clare!
 
 She heard Zulena pass down the hall, down the stairs, then stood up, smoothing out the tumbled green and ivory draperies of her dress with light stroking pats. At the mirror she dusted a little powder on her nose and brushed out her hair.
 
-She meant to tell Clare Kendry at once, and definitely, that it was of no use, her coming, that she couldn't be responsible, that she'd talked it over with Brian, who had agreed with her that it was wiser, for Clare's own sake, to refrain------
+She meant to tell Clare Kendry at once, and definitely, that it was of no use, her coming, that she couldn't be responsible, that she'd talked it over with Brian, who had agreed with her that it was wiser, for Clare's own sake, to refrain---
 
 But that was as far as she got in her rehearsal. For Clare had come softly into the room without knocking, and before Irene could greet her, had dropped a kiss on her dark curls.
 
@@ -921,7 +933,7 @@ Irene looked away. She had that uncomfortable feeling that one has when one has 
 
 Clare went on: "Every day I went to that nasty little post-office place. I'm sure they were all beginning to think that I'd been carrying on an illicit love-affair and that the man had thrown me over. Every morning the same answer: 'Nothing for you.' I got into an awful fright, thinking that something might have happened to your letter, or to mine. And half the nights I would lie awake looking out at the watery stars---hopeless things, the stars---worrying and wondering. But at last it soaked in, that you hadn't written and didn't intend to. And then---well, as soon as ever I'd seen Jack off for Florida, I came straight here. And now, 'Rene, please tell me quite frankly why you didn't answer my letter."
 
-"Because, you see------" Irene broke off and kept Clare waiting while she lit a cigarette, blew out the match, and dropped it into a tray. She was trying to collect her arguments, for some sixth sense warned her that it was going to be harder than she thought to convince Clare Kendry of the folly of Harlem for her. Finally she proceeded: "I can't help thinking that you ought not to come up here, ought not to run the risk of knowing Negroes."
+"Because, you see---" Irene broke off and kept Clare waiting while she lit a cigarette, blew out the match, and dropped it into a tray. She was trying to collect her arguments, for some sixth sense warned her that it was going to be harder than she thought to convince Clare Kendry of the folly of Harlem for her. Finally she proceeded: "I can't help thinking that you ought not to come up here, ought not to run the risk of knowing Negroes."
 
 "You mean you don't want me, 'Rene?"
 
@@ -959,7 +971,7 @@ Irene passed over that touch of derision, for the poignant rebellion of the othe
 
 Clare's face took on a startled look, as though she were totally unprepared for this new weapon with which Irene had assailed her. Seconds passed, during which she sat with stricken eyes and compressed lips. "I think," she said at last, "that being a mother is the cruellest thing in the world." Her clasped hands swayed forward and back again, and her scarlet mouth trembled irrepressibly.
 
-"Yes," Irene softly agreed. For a moment she was unable to say more, so accurately had Clare put into words that which, not so definitely defined, was so often in her own heart of late. At the same time she was conscious that here, to her hand, was a reason which could not be lightly brushed aside. "Yes," she repeated, "and the most responsible, Clare. We mothers are all responsible for the security and happiness of our children. Think what it would mean to your Margery if Mr. Bellew should find out. You'd probably lose her. And even if you didn't, nothing that concerned her would ever be the same again. He'd never forget that she had Negro blood. And if she should learn---Well, I believe that after twelve it is too late to learn a thing like that. She'd never forgive you. You may be used to risks, but this is one you mustn't take, Clare. It's a selfish whim, an unnecessary and------
+"Yes," Irene softly agreed. For a moment she was unable to say more, so accurately had Clare put into words that which, not so definitely defined, was so often in her own heart of late. At the same time she was conscious that here, to her hand, was a reason which could not be lightly brushed aside. "Yes," she repeated, "and the most responsible, Clare. We mothers are all responsible for the security and happiness of our children. Think what it would mean to your Margery if Mr. Bellew should find out. You'd probably lose her. And even if you didn't, nothing that concerned her would ever be the same again. He'd never forget that she had Negro blood. And if she should learn---Well, I believe that after twelve it is too late to learn a thing like that. She'd never forgive you. You may be used to risks, but this is one you mustn't take, Clare. It's a selfish whim, an unnecessary and---"
 
 "Yes, Zulena, what is it?" she inquired, a trifle tartly, of the servant who had silently materialized in the doorway.
 
@@ -967,7 +979,7 @@ Clare's face took on a startled look, as though she were totally unprepared for 
 
 "All right. Thank you. I'll take it here." And, with a muttered apology to Clare, she took up the instrument.
 
-"Hello.<span class="three-dots"></span>Yes, Hugh.<span class="three-dots"></span>Oh, quite.<span class="three-dots"></span>And you?<span class="three-dots"></span>I'm sorry, every single thing's gone.<span class="three-dots"></span>Oh, too bad.<span class="three-dots"></span>Ye-es, I s'pose you could. Not very pleasant, though\.... Yes, of course, in a pinch everything goes.<span class="three-dots"></span>Wait! I've gotit! I'll change mine with whoever's nextto you, and you can have that.<span class="three-dots"></span>No.<span class="three-dots"></span>I mean it.<span class="three-dots"></span>I'll be so busy I shan't know whether I'm sitting or standing.<span class="three-dots"></span>As long as Brian has a place to drop down now and then.<span class="three-dots"></span>Not a single soul.<span class="three-dots"></span>No, don't.<span class="three-dots"></span>That's nice.<span class="three-dots"></span>My love to Bianca.<span class="three-dots"></span>I'll see to it right away and call you back.<span class="three-dots"></span>Good-bye."
+"Hello. . . . Yes, Hugh. . . . Oh, quite. . . . And you? . . . I'm sorry, every single thing's gone. . . . Oh, too bad. . . . Ye-es, I s'pose you could. Not very pleasant, though. . . . Yes, of course, in a pinch everything goes. . . . Wait! I've got it! I'll change mine with whoever's next to you, and you can have that. . . . No. . . . I mean it. . . . I'll be so busy I shan't know whether I'm sitting or standing. . . . As long as Brian has a place to drop down now and then. . . . Not a single soul. . . . No, don't. . . . That's nice. . . . My love to Bianca. . . . I'll see to it right away and call you back. . . . Good-bye."
 
 She hung up and turned back to Clare, a little frown on her softly chiselled features. "It's the N. W. L. dance," she explained, "the Negro Welfare League, you know. I'm on the ticket committee, or, rather, I *am* the committee. Thank heaven it comes off tomorrow night and doesn't happen again for a year. I'm about crazy, and now I've got to persuade somebody to change boxes with me."
 
@@ -997,9 +1009,9 @@ This, Irene told her, was the year 1927 in the city of New York, and hundreds of
 
 "But why?"
 
-"Various motives," Irene explained. "A few purely and frankly to enjoy themselves. Others to get material to turn into shekels.  More, to gaze on these great and near great while they gaze on the Negroes."
+"Various motives," Irene explained. "A few purely and frankly to enjoy themselves. Others to get material to turn into shekels. More, to gaze on these great and near great while they gaze on the Negroes."
 
-Clare clapped her hands. " 'Rene, suppose I come too! It sounds terribly interesting and amusing. And I don't see why I shouldn't."
+Clare clapped her hands. “ ’Rene, suppose I come too! It sounds terribly interesting and amusing. And I don't see why I shouldn't."
 
 Irene, who was regarding her through narrowed eyelids, had the same thought that she had had two years ago on the roof of the Drayton, that Clare Kendry was just a shade too good-looking. Her tone was on the edge of irony as she said: "You mean because so many other white people go?"
 
@@ -1025,9 +1037,9 @@ Irene turned away from the caress of Clare's smile, saying promptly and positive
 
 Clare laughed again. "Thanks. I never have been. It might be amusing. I'm warning you, 'Rene, that if you're not going to be nice and take me, I'll still be among those present. I suppose, my dollar's as good as anyone's."
 
-"Oh, the dollar! Don't be a fool, Claire. I don't care where you go, or what you do. All I'm concerned with is the unpleasantness and possible danger which your going might incur, because of your situation. To put it frankly, I shouldn't like to be mixed up in any row of the kind." She had risen again as she spoke and was standing at the window lifting and spreading the small yellow chrysanthemums in the grey stone jar on the sill. Her hands shook slightly, for she was in a near rage of impatience and exasperation.
+"Oh, the dollar! Don't be a fool, Clare. I don't care where you go, or what you do. All I'm concerned with is the unpleasantness and possible danger which your going might incur, because of your situation. To put it frankly, I shouldn't like to be mixed up in any row of the kind." She had risen again as she spoke and was standing at the window lifting and spreading the small yellow chrysanthemums in the grey stone jar on the sill. Her hands shook slightly, for she was in a near rage of impatience and exasperation.
 
-Claire's face looked strange, as if she wanted to cry again. One of her satin-covered feet swung restlessly back and forth. She said vehemently, violently almost: "Damn Jack! He keeps me out of everything. Everything I want. I could kill him! I expect I shall, some day."
+Clare's face looked strange, as if she wanted to cry again. One of her satin-covered feet swung restlessly back and forth. She said vehemently, violently almost: "Damn Jack! He keeps me out of everything. Everything I want. I could kill him! I expect I shall, some day."
 
 "I wouldn't," Irene advised her, "you see, there's still capital punishment, in this state at least. And really, Clare, after everything's said, I can't see that you've a right to put all the blame on him. You've got to admit that there's his side to the thing. You didn't tell him you were coloured, so he's got no way of knowing about this hankering of yours after Negroes, or that it galls you to fury to hear them called niggers and black devils. As far as I can see, you'll just have to endure some things and give up others. As we've said before, everything must be paid for. Do, please, be reasonable."
 
@@ -1055,6 +1067,9 @@ Junior said nothing, did nothing, merely stood there waiting.
 
 "Get up, Ted! That's rude. This is Theodore, Mrs. Bellew. Please excuse his bad manners. He does know better. And this is Brian junior. Mrs. Bellew is an old friend of mother's. We used to play together when we were little girls."
 
+::: small-break
+:::
+
 Clare had gone and Brian had telephoned that he'd been detained and would have his dinner downtown. Irene was a little glad for that. She was going out later herself, and that meant she wouldn't, probably, see Brian until morning and so could put off for a few more hours speaking of Clare and the N. W. L. dance.
 
 She was angry with herself and with Clare. But more with herself, for having permitted Clare to tease her into doing something that Brian had, all but expressly, asked her not to do. She didn't want him ruffled, not just then, not while he was possessed of that unreasonable restless feeling.
@@ -1063,7 +1078,7 @@ She was annoyed, too, because she was aware that she had consented to something 
 
 Clare, it seemed, still retained her ability to secure the thing that she wanted in the face of any opposition, and in utter disregard of the convenience and desire of others. About her there was some quality, hard and persistent, with the strength and endurance of rock, that would not be beaten or ignored. She couldn't, Irene thought, have had an entirely serene life. Not with that dark secret for ever crouching in the background of her consciousness. And yet she hadn't the air of a woman whose life had been touched by uncertainty or suffering. Pain, fear, and grief were things that left their mark on people. Even love, that exquisite torturing emotion, left its subtle traces on the countenance.
 
-But Clare---she had remained almost what she had always been, an attractive, somewhat lonely child--- selfish, wilful, and disturbing.
+But Clare---she had remained almost what she had always been, an attractive, somewhat lonely child---selfish, wilful, and disturbing.
 
 ## Three
 
@@ -1071,7 +1086,7 @@ The things which Irene Redfield remembered afterward about the Negro Welfare Lea
 
 She remembered the not quite derisive smile with which Brian had cloaked his vexation when she informed him---oh, so apologetically---that she had promised to take Clare, and related the conversation of her visit.
 
-She remembered her own little choked exclamation of admiration, when, on coming downstairs a few minutes later than she had intended, she had rushed into the living-room where Brian was waiting and had found Clare there too. Clare, exquisite, golden, fragrant, flaunting, in a stately gown of shining black taffeta, whose long, full skirt lay in graceful folds about her slim golden feet; her glistening hair drawn smoothly back into a small twist at the nape of her neck; her eyes sparkling like dark jewels. Irene, with her new rose-colored chiffon frock ending at the knees, and her cropped curls, felt dowdy and commonplace. She regretted that she hadn't counselled Clare to wear something ordinary and inconspicuous. What on earth would Brian think of deliberate courting of attention? But if Clare Kendry's appearance had in it anything that was, to Brian Redfield, annoying or displeasing, the fact was not discernible to his wife as, with an uneasy feeling of guilt, she stood there looking into his face while Clare explained that she and he had made their own introductions, accompanying her words with a little deferential smile for Brian, and receiving in return one of his amused, slightly mocking smiles.
+She remembered her own little choked exclamation of admiration, when, on coming downstairs a few minutes later than she had intended, she had rushed into the living-room where Brian was waiting and had found Clare there too. Clare, exquisite, golden, fragrant, flaunting, in a stately gown of shining black taffeta, whose long, full skirt lay in graceful folds about her slim golden feet; her glistening hair drawn smoothly back into a small twist at the nape of her neck; her eyes sparkling like dark jewels. Irene, with her new rose-coloured chiffon frock ending at the knees, and her cropped curls, felt dowdy and commonplace. She regretted that she hadn't counselled Clare to wear something ordinary and inconspicuous. What on earth would Brian think of deliberate courting of attention? But if Clare Kendry's appearance had in it anything that was, to Brian Redfield, annoying or displeasing, the fact was not discernible to his wife as, with an uneasy feeling of guilt, she stood there looking into his face while Clare explained that she and he had made their own introductions, accompanying her words with a little deferential smile for Brian, and receiving in return one of his amused, slightly mocking smiles.
 
 She remembered Clare's saying, as they sped northward: "You know, I feel exactly as I used to on the Sunday we went to the Christmas-tree celebration. I knew there was to be a surprise for me and couldn't quite guess what it was to be. I am *so* excited. You can't possibly imagine! It's marvellous to be really on the way! I can hardly believe it!"
 
@@ -1087,7 +1102,12 @@ She remembered a conversation she had with Hugh Wentworth in a free half-hour wh
 
 Young men, old men, white men, black men; youthful women, older women, pink women, golden women; fat men, thin men, tall men, short men; stout women, slim women, stately women, small women moved by. An old nursery rhyme popped into her head. She turned to Wentworth, who had just taken a seat beside her, and recited it:
 
-*"Rich man, poor man,* *Beggar man, thief,* *Doctor, lawyer,* *Indian chief."* 1
+::: verse
+| "Rich man, poor man,
+| Beggar man, thief,
+| Doctor, lawyer,
+| Indian chief."
+:::
 
 "Yes," Wentworth said, "that's it. Everybody seems to be here and a few more. But what I'm trying to find out is the name, status, and race of the blonde beauty out of the fairy-tale. She's dancing with Ralph Hazelton at the moment. Nice study in contrasts, that."
 
@@ -1095,17 +1115,17 @@ It was. Clare fair and golden, like a sunlit day. Hazelton dark, with gleaming e
 
 "She's a girl I used to know a long time ago in Chicago. And she wanted especially to meet you."
 
-" 'S awfully good of her, I'm sure. And now, alas! the usual thing's happened. All these others, these--- er---'gentlemen of colour' have driven a mere Nordic from her mind."
+“ ’S awfully good of her, I'm sure. And now, alas! the usual thing's happened. All these others, these---er---‘gentlemen of colour' have driven a mere Nordic from her mind."
 
-"Stuff !"
+"Stuff!"
 
-" 'S a fact, and what happens to all the ladies of my superior race who're lured up here. Look at Bianca. Have I laid eyes on her tonight except in spots, here and there, being twirled about by some Ethiopian? I have not."
+“ ’S a fact, and what happens to all the ladies of my superior race who're lured up here. Look at Bianca. Have I laid eyes on her tonight except in spots, here and there, being twirled about by some Ethiopian? I have not."
 
 "But, Hugh, you've got to admit that the average coloured man is a better dancer than the average white man---that is, if the celebrities and 'butter and egg' men who find their way up here are fair specimens of white Terpsichorean art."
 
 "Not having tripped the light fantastic with any of the males, I'm not in a position to argue the point. But I don't think it's merely that. 'S something else, some other attraction. They're always raving about the good looks of some Negro, preferably an unusually dark one. Take Hazelton there, for example. Dozens of women have declared him to be fascinatingly handsome. How about you, Irene? Do you think he's---er---ravishingly beautiful?"
 
-"I do not! And I don't think the others do either. Not honestly, I mean. I think that what they feel is--- well, a kind of emotional excitement. You know, the sort of thing you feel in the presence of something strange, and even, perhaps, a bit repugnant to you; something so different that it's really at the opposite end of the pole from all your accustomed notions of beauty."
+"I do not! And I don't think the others do either. Not honestly, I mean. I think that what they feel is---well, a kind of emotional excitement. You know, the sort of thing you feel in the presence of something strange, and even, perhaps, a bit repugnant to you; something so different that it's really at the opposite end of the pole from all your accustomed notions of beauty."
 
 "Damned if I don't think you're halfway right!"
 
@@ -1135,7 +1155,7 @@ He blew a long contemplative wreath of smoke. "Damned if I know! I'll be as sure
 
 "Right again! But go on about the sheep and the goats."
 
-"Well, take my own experience with Dorothy Thompkins. I'd met her four or five times, in groups and crowds of people, before I knew she wasn't a Negro. One day I went to an awful tea, terribly dicty.  Dorothy was there. We got talking. In less than five minutes, I knew she was 'fay.' Not from anything she did or said or anything in her appearance. Just---just something. A thing that couldn't be registered."
+"Well, take my own experience with Dorothy Thompkins. I'd met her four or five times, in groups and crowds of people, before I knew she wasn't a Negro. One day I went to an awful tea, terribly dicty. Dorothy was there. We got talking. In less than five minutes, I knew she was 'fay.' Not from anything she did or said or anything in her appearance. Just---just something. A thing that couldn't be registered."
 
 "Yes, I understand what you mean. Yet lots of people 'pass' all the time."
 
@@ -1164,7 +1184,7 @@ But undistinctive as the dance had seemed, it was, nevertheless, important. For 
 
 She came to them frequently after that. Always with a touching gladness that welled up and overflowed on all the Redfield household. Yet Irene could never be sure whether her comings were a joy or a vexation.
 
-Certainly she was no trouble. She had not to be entertained, or even noticed---if anyone could ever avoid noticing Clare. If Irene happened to be out or occupied, Clare could very happily amuse herself with Ted and Junior, who had conceived for her an admiration that verged on adoration, especially Ted. Or, lacking the boys, she would descend to the kitchen and, with---to Irene---an exasperating child-like lack of perception, spend her visit in talk and merriment with Zulena and Sadie.
+Certainly she was no trouble. She had not to be entertained, or even noticed---if anyone could ever avoid noticing Clare. If Irene happened to be out or occupied, Clare could very happily amuse herself with Ted and Junior, who had conceived for her an admiration that verged on adoration, especially Ted. Or, lacking the boys, she would descend to the kitchen and, with---to Irene---an exasperating childlike lack of perception, spend her visit in talk and merriment with Zulena and Sadie.
 
 Irene, while secretly resenting these visits to the playroom and kitchen, for some obscure reason which she shied away from putting into words, never requested that Clare make an end of them, or hinted that she wouldn't have spoiled her own Margery so outrageously, nor been so friendly with white servants.
 
@@ -1204,7 +1224,7 @@ Clare, suddenly very sober and sweet, said: "You're right. It's no laughing matt
 
 "But it's true, 'Rene. Can't you realize that I'm not like you a bit? Why, to get the things I want badly enough, I'd do anything, hurt anybody, throw anything away. Really, 'Rene, I'm not safe." Her voice as well as the look on her face had a beseeching earnestness that made Irene vaguely uncomfortable.
 
-She said: "I don't believe it. In the first place what you're saying is so utterly, so wickedly wrong. And as for your giving up things------" She stopped, at a loss for an acceptable term to express her opinion of Clare's "having" nature.
+She said: "I don't believe it. In the first place what you're saying is so utterly, so wickedly wrong. And as for your giving up things---" She stopped, at a loss for an acceptable term to express her opinion of Clare's "having" nature.
 
 But Clare Kendry had begun to cry, audibly, with no effort at restraint, and for no reason that Irene could discover.
 
@@ -1278,11 +1298,11 @@ She wiped the cold cream from her face, before she said: "No, I don't. She isn't
 
 "I see. Intelligent enough to wear a tight bodice and keep bowing swains whispering compliments and retrieving dropped fans. Rather a pretty picture. I take it, though, as slightly feline in its implication."
 
-"Well, then, all I can say is that you take it wrongly. Nobody admires Clare more than I do, for the kind of intelligence she has, as well as for her decorative qualities. But she's not---She isn't--- She hasn't--- Oh, I can't explain it. Take Bianca, for example, or, to keep to the race, Felise Freeland. Looks *and* brains. Real brains that can hold their own with anybody. Clare has got brains of a sort, the kind that are useful too. Acquisitive, you know. But she'd bore a man like Hugh to suicide. Still, I never thought that even Clare would come to a private party to which she hadn't been asked. But, it's like her."
+"Well, then, all I can say is that you take it wrongly. Nobody admires Clare more than I do, for the kind of intelligence she has, as well as for her decorative qualities. But she's not--- She isn't--- She hasn't--- Oh, I can't explain it. Take Bianca, for example, or, to keep to the race, Felise Freeland. Looks *and* brains. Real brains that can hold their own with anybody. Clare has got brains of a sort, the kind that are useful too. Acquisitive, you know. But she'd bore a man like Hugh to suicide. Still, I never thought that even Clare would come to a private party to which she hadn't been asked. But, it's like her."
 
 For a minute there was silence. She completed the bright red arch of her full lips. Brian moved towards the door. His hand was on the knob. He said: "I'm sorry, Irene. It's my fault entirely. She seemed so hurt at being left out that I told her I was sure you'd forgotten and to just come along."
 
-Irene cried out: "But, Brian, I------" and stopped, amazed at the fierce anger that had blazed up in her.
+Irene cried out: "But, Brian, I---" and stopped, amazed at the fierce anger that had blazed up in her.
 
 Brian's head came round with a jerk. His brows lifted in an odd surprise.
 
@@ -1322,25 +1342,25 @@ Downstairs the ritual of tea gave her some busy moments, and that, she decided, 
 
 In the room beyond, a clock chimed. A single sound. Fifteen minutes past five o'clock. That was all! And yet in the short space of half an hour all of life had changed, lost its colour, its vividness, its whole meaning. No, she reflected, it wasn't that that had happened. Life about her, apparently, went on exactly as before.
 
-"Oh, Mrs. Runyon.<span class="three-dots"></span>So nice to see you.<span class="three-dots"></span>Two?<span class="three-dots"></span>Really?<span class="three-dots"></span>How exciting!<span class="three-dots"></span>Yes, I think Tuesday's all right.<span class="three-dots"></span>"
+"Oh, Mrs. Runyon. . . . So nice to see you. . . . Two? . . . Really? . . . How exciting! . . . Yes, I think Tuesday's all right. . . ."
 
 Yes, life went on precisely as before. It was only she that had changed. Knowing, stumbling on this thing, had changed her. It was as if in a house long dim, a match had been struck, showing ghastly shapes where had been only blurred shadows.
 
 Chatter, chatter, chatter. Someone asked her a question. She glanced up with what she felt was a rigid smile.
 
-"Yes<span class="three-dots"></span>Brian picked it up last winter in Haiti. Terribly weird, isn't it?<span class="three-dots"></span>It *is* rather marvellous in its own hideous way.<span class="three-dots"></span>Practically nothing, I believe. A few cents.<span class="three-dots"></span>"
+"Yes . . . Brian picked it up last winter in Haiti. Terribly weird, isn't it? . . . It *is* rather marvellous in its own hideous way. . . . Practically nothing, I believe. A few cents. . . ."
 
 Hideous. A great weariness came over her. Even the small exertion of pouring golden tea into thin old cups seemed almost too much for her. She went on pouring. Made repetitions of her smile. Answered questions. Manufactured conversation. She thought: "I feel like the oldest person in the world with the longest stretch of life before me."
 
-"Josephine Baker?<span class="three-dots"></span>No. I've never seen her.<span class="three-dots"></span>Well, she might have been in *Shuffle Along* 2 when I saw it, but if she was, I don't remember her.<span class="three-dots"></span>Oh, but you're wrong!<span class="three-dots"></span>I do think Ethel Waters is awfully good.<span class="three-dots"></span>"
+"Josephine Baker? . . . No. I've never seen her. . . . Well, she might have been in *Shuffle Along* when I saw it, but if she was, I don't remember her. . . . Oh, but you're wrong! . . . I do think Ethel Waters is awfully good. . . ."
 
 There were the familiar little tinkling sounds of spoons striking against frail cups, the soft running sounds of inconsequential talk, punctuated now and then with laughter. In irregular small groups, disintegrating, coalescing, striking just the right note of disharmony, disorder in the big room, which Irene had furnished with a sparingness that was almost chaste, moved the guests with that slight familiarity that makes a party a success. On the floor and the walls the sinking sun threw long, fantastic shadows.
 
 So like many other tea-parties she had had. So unlike any of those others. But she mustn't think yet. Time enough for that after. All the time in the world. She had a second's flashing knowledge of what those words might portend. Time with Brian. Time without him. It was gone, leaving in its place an almost uncontrollable impulse to laugh, to scream, to hurl things about. She wanted, suddenly, to shock people, to hurt them, to make them notice her, to be aware of her suffering.
 
-"Hello, Dave.<span class="three-dots"></span>Felise.<span class="three-dots"></span>Really your clothes are the despair of half the women in Harlem.<span class="three-dots"></span>How do you do it?<span class="three-dots"></span>Lovely, is it Worth or Lanvin?<span class="three-dots"></span>Oh, a mere Babani\...."
+"Hello, Dave. . . . Felise. . . . Really your clothes are the despair of half the women in Harlem. . . . How do you do it? . . . Lovely, is it Worth or Lanvin? . . . Oh, a mere Babani\...."
 
-"Merely that," Felise Freeland acknowledged. "Come out of it, Irene, whatever it is. You look like the second gravedigger."
+"Merely that," Felise Freeland acknowledged. "Come out of it, Irene, whatever it is. You look like the second grave-digger."
 
 "Thanks, for the hint, Felise. I'm not feeling quite up to par. The weather, I guess."
 
@@ -1360,7 +1380,7 @@ Clare's ivory face was what it always was, beautiful and caressing. Or maybe tod
 
 In the next quarter of an hour she promised herself to Bianca Wentworth in Sixty-second Street, Jane Tenant at Seventh Avenue and a Hundred and Fiftieth Street, and the Dashields in Brooklyn for dinner all on the same evening and at almost the same hour.
 
-Oh well, what did it matter? She had no thoughts at all now, and all she felt was a great fatigue. Before her tired eyes Clare Kendry was talking to Dave Freeland. Scraps of their conversation, in Clare's husky voice, floated over to her: "<span class="three-dots"></span>always admired you<span class="three-dots"></span>so much about you long ago<span class="three-dots"></span>everybody says so<span class="three-dots"></span>no one but you.<span class="three-dots"></span>" And more of the same. The man hung rapt on her words, though he was the husband of Felise Freeland, and the author of novels that revealed a man of perception and a devastating irony. And he fell for such pish-posh! And all because Clare had a trick of sliding down ivory lids over astonishing black eyes and then lifting them suddenly and turning on a caressing smile. Men like Dave Freeland fell for it. And Brian.
+Oh well, what did it matter? She had no thoughts at all now, and all she felt was a great fatigue. Before her tired eyes Clare Kendry was talking to Dave Freeland. Scraps of their conversation, in Clare's husky voice, floated over to her: ". . . always admired you . . . so much about you long ago . . . everybody says so . . . no one but you. . . ." And more of the same. The man hung rapt on her words, though he was the husband of Felise Freeland, and the author of novels that revealed a man of perception and a devastating irony. And he fell for such pish-posh! And all because Clare had a trick of sliding down ivory lids over astonishing black eyes and then lifting them suddenly and turning on a caressing smile. Men like Dave Freeland fell for it. And Brian.
 
 Her mental and physical languor receded. Brian. What did it mean? How would it affect her and the boys? The boys! She had a surge of relief. It ebbed, vanished. A feeling of absolute unimportance followed. Actually, she didn't count. She was, to him, only the mother of his sons. That was all. Alone she was nothing. Worse. An obstacle.
 
@@ -1370,23 +1390,23 @@ There was a slight crash. On the floor at her feet lay the shattered cup. Dark s
 
 As from a distance Hugh Wentworth's clipt voice came to her, though he was, she was aware, somehow miraculously at her side. "Sorry," he apologized. "Must have pushed you. Clumsy of me. Don't tell me it's priceless and irreplaceable."
 
-It hurt. Dear God! How the thing hurt! But she couldn't think of that now. Not with High sitting there mumbling apologies and lies. The significance of his words, the power of his discernment, stirred in her a sense of caution. Her pride revolted. Damn Hugh! Something would have to be done about him. Now. She couldn't, it seemed, help his knowing. It was too late for that. But she could and would keep him from knowing that she knew. She could, she would bear it. She'd have to. There were the boys. Her whole body went taut. In that second she saw that she could bear anything, but only if no one knew that she had anything to bear. It hurt. It frightened her, but she could bear it.
+It hurt. Dear God! How the thing hurt! But she couldn't think of that now. Not with Hugh sitting there mumbling apologies and lies. The significance of his words, the power of his discernment, stirred in her a sense of caution. Her pride revolted. Damn Hugh! Something would have to be done about him. Now. She couldn't, it seemed, help his knowing. It was too late for that. But she could and would keep him from knowing that she knew. She could, she would bear it. She'd have to. There were the boys. Her whole body went taut. In that second she saw that she could bear anything, but only if no one knew that she had anything to bear. It hurt. It frightened her, but she could bear it.
 
 She turned to Hugh. Shook her head. Raised innocent dark eyes to his concerned pale ones. "Oh, no," she protested, "you didn't push me. Cross your heart, hope to die, and I'll tell you how it happened."
 
 "Done!"
 
-"Did you notice that cup? Well, you're lucky. It was the ugliest thing that your ancestors, the charming Confederates ever owned. I've forgotten how many thousands of years ago it was that Brian's great-great-grand-uncle owned it. But it has, or had, a good old hoary history. It was brought North by way of the subway. Oh, all right! Be English if you want to and call it the underground. What I'm coming to is the fact that I've never figured out a way of getting rid of it until about five minutes ago. I had an inspiration. I had only to break it, and I was rid of it for ever. So simple! And I'd never thought of it before."
+"Did you notice that cup? Well, you're lucky. It was the ugliest thing that your ancestors, the charming Confederates, ever owned. I've forgotten how many thousands of years ago it was that Brian's great-great-grand-uncle owned it. But it has, or had, a good old hoary history. It was brought North by way of the subway. Oh, all right! Be English if you want to and call it the underground. What I'm coming to is the fact that I've never figured out a way of getting rid of it until about five minutes ago. I had an inspiration. I had only to break it, and I was rid of it for ever. So simple! And I'd never thought of it before."
 
 Hugh nodded and his frosty smile spread over his features. Had she convinced him?
 
-"Still," she went on with a little laugh that didn't, she was sure, sound the least bit forced, "I'm perfectly willing for you to take the blame and admit that you pushed me at the wrong moment. What are friends for, if not to help bear our sins? Brian will certainly be told that it was your fault.
+"Still," she went on with a little laugh that didn't, she was sure, sound the least bit forced, "I'm perfectly willing for you to take the blame and admit that you pushed me at the wrong moment. What are friends for, if not to help bear our sins? Brian will certainly be told that it was your fault."
 
-"More tea, Clare?<span class="three-dots"></span>I haven't had a minute with you.<span class="three-dots"></span>Yes, it is a nice party.<span class="three-dots"></span>You'll stay to dinner, I hope.<span class="three-dots"></span>Oh, too bad!<span class="three-dots"></span>I'll be alone with the boys.<span class="three-dots"></span>They'll be sorry. Brian's got a medical meeting, or something\.... Nice frock you're wearing\.... Thanks\.... Well, good-bye; see you soon, I hope."
+"More tea, Clare? . . . I haven't had a minute with you. . . . Yes, it is a nice party. . . . You'll stay to dinner, I hope. . . . Oh, too bad! . . . I'll be alone with the boys. . . . They'll be sorry. Brian's got a medical meeting, or something. . . . Nice frock you're wearing. . . . Thanks. . . . Well, good-bye; see you soon, I hope."
 
 The clock chimed. One. Two. Three. Four. Five. Six. Was it, could it be, only a little over an hour since she had come down to tea? One little hour.
 
-"Must you go?<span class="three-dots"></span>Good-bye.<span class="three-dots"></span>Thank you so much.<span class="three-dots"></span>So nice to see you.<span class="three-dots"></span>Yes, Wednesday.<span class="three-dots"></span>My love to Madge.<span class="three-dots"></span>Sorry, but I'm filled up for Tuesday.<span class="three-dots"></span>Oh, really?<span class="three-dots"></span>Yes.<span class="three-dots"></span>Good-bye.<span class="three-dots"></span>Good-bye.<span class="three-dots"></span>"
+"Must you go? . . . Good-bye. . . . Thank you so much. . . . So nice to see you. . . . Yes, Wednesday. . . . My love to Madge. . . . Sorry, but I'm filled up for Tuesday. . . . Oh, really? . . . Yes. . . . Good-bye. . . . Good-bye. . . ."
 
 It hurt. It hurt like hell. But it didn't matter, if no one knew. If everything could go on as before. If the boys were safe.
 
@@ -1408,13 +1428,16 @@ She must, she told herself, be fair. In all their married life she had had no sl
 
 And if, perchance, there were some small something---well, what could it mean? Nothing. There were the boys. There was John Bellew. The thought of these three gave her some slight relief. But she did not look the future in the face. She wanted to feel nothing, to think nothing; simply to believe that it was all silly invention on her part. Yet she could not. Not quite.
 
+::: small-break
+:::
+
 Christmas, with its unreality, its hectic rush, its false gaiety, came and went. Irene was thankful for the confused unrest of the season. Its irksomeness, its crowds, its inane and insincere repetitions of genialities, pushed between her and the contemplation of her growing unhappiness.
 
 She was thankful, too, for the continued absence of Clare, who, John Bellew having returned from a long stay in Canada, had withdrawn to that other life of hers, remote and inaccessible. But beating against the walled prison of Irene's thoughts was the shunned fancy that, though absent, Clare Kendry was still present, that she was close.
 
 Brian, too, had withdrawn. The house contained his outward self and his belongings. He came and went with his usual noiseless irregularity. He sat across from her at table. He slept in his room next to hers at night. But he was remote and inaccessible. No use pretending that he was happy, that things were the same as they had always been. He wasn't and they weren't. However, she assured herself, it needn't necessarily be because of anything that involved Clare. It was, it must be, another manifestation of the old longing.
 
-But she did wish it were spring, March, so that Clare would be sailing, out of her life and Brian's. Though she had come almost to believe that there was nothing but generous friendship between those two, she was very tired of Clare Kendry. She wanted to be free of her, and of her furtive comings and goings. If something would only happen, something that would make John Bellew decide on an earlier departure, or that would remove Clare. Anything. She didn't care what. Not even if it were that Clare's Margery were ill, or dying. Not even if Bellew should discover------
+But she did wish it were spring, March, so that Clare would be sailing, out of her life and Brian's. Though she had come almost to believe that there was nothing but generous friendship between those two, she was very tired of Clare Kendry. She wanted to be free of her, and of her furtive comings and goings. If something would only happen, something that would make John Bellew decide on an earlier departure, or that would remove Clare. Anything. She didn't care what. Not even if it were that Clare's Margery were ill, or dying. Not even if Bellew should discover---
 
 She drew a quick, sharp breath. And for a long time sat staring down at the hands in her lap. Strange, she had not before realized how easily she could put Clare out of her life! She had only to tell John Bellew that his wife---No. Not that! But if he should somehow learn of these Harlem visits--- Why should she hesitate? Why spare Clare?
 
@@ -1422,9 +1445,9 @@ But she shrank away from the idea of telling that man, Clare Kendry's white husb
 
 She was caught between two allegiances, different, yet the same. Herself. Her race. Race! The thing that bound and suffocated her. Whatever steps she took, or if she took none at all, something would be crushed. A person or the race. Clare, herself, or the race. Or, it might be, all three. Nothing, she imagined, was ever more completely sardonic.
 
-Sitting alone in the quiet living-room in the pleasant firelight, Irene Redfield wished, for the first time in her life, that she had not been born a Negro. For the first time she suffered and rebelled because she was unable to disregard the burden of race. It was, she cried silently, enough to suffer as a woman, an individual, on one's own account, without having to suffer for the race as well. It was a brutality, and undeserved. Surely, no other people so cursed as Ham's dark children.
+Sitting alone in the quiet living-room in the pleasant fire-light, Irene Redfield wished, for the first time in her life, that she had not been born a Negro. For the first time she suffered and rebelled because she was unable to disregard the burden of race. It was, she cried silently, enough to suffer as a woman, an individual, on one's own account, without having to suffer for the race as well. It was a brutality, and undeserved. Surely, no other people so cursed as Ham's dark children.
 
-Nevertheless, her weakness, her shrinking, her own inability to compass the thing, did not prevent her from wishing fervently that, in some way with which she had no concern, John Bellew would discover, not that his wife had a touch of the tar-brush--- Irene didn't want that---but that she was spending all the time that he was out of the city in black Harlem. Only that. It would be enough to rid her forever of Clare Kendry.
+Nevertheless, her weakness, her shrinking, her own inability to compass the thing, did not prevent her from wishing fervently that, in some way with which she had no concern, John Bellew would discover, not that his wife had a touch of the tar-brush---Irene didn't want that---but that she was spending all the time that he was out of the city in black Harlem. Only that. It would be enough to rid her forever of Clare Kendry.
 
 ## Three
 
@@ -1472,7 +1495,10 @@ Irene was thinking: "I had my chance and didn't take it. I had only to speak and
 
 "I think I'll do that, if you don't mind."
 
-And now another problem confronted Irene. She must tell Clare of this meeting. Warn her. But how? She hadn't seen her for days. Writing and telephoning were equally unsafe. And even if it was possible to get in touch with her, what good would it do? If Bellew hadn't concluded that he'd made a mistake, if he was certain of her identity---and he was nobody's fool--- telling Clare wouldn't avert the results of the encounter. Besides, it was too late. Whatever was in store for Clare Kendry had already overtaken her.
+::: small-break
+:::
+
+And now another problem confronted Irene. She must tell Clare of this meeting. Warn her. But how? She hadn't seen her for days. Writing and telephoning were equally unsafe. And even if it was possible to get in touch with her, what good would it do? If Bellew hadn't concluded that he'd made a mistake, if he was certain of her identity---and he was nobody's fool---telling Clare wouldn't avert the results of the encounter. Besides, it was too late. Whatever was in store for Clare Kendry had already overtaken her.
 
 Irene was conscious of a feeling of relieved thankfulness at the thought that she was probably rid of Clare, and without having lifted a finger or uttered one word.
 
@@ -1486,7 +1512,7 @@ She thought: "Why didn't I tell him? Why didn't I? If trouble comes from this, I
 
 She took up a book, but she could not read, so oppressed was she by a nameless foreboding.
 
-What if Bellew should divorce Clare? Could he? There was the Rhinelander case. But in France, in Paris, such things were very easy. If he divorced her---If Clare were free---But of all the things that could happen, that was the one she did not want. She must get her mind away from that possibility. She must.
+What if Bellew should divorce Clare? Could he? There was the Rhinelander case. But in France, in Paris, such things were very easy. If he divorced her--- If Clare were free--- But of all the things that could happen, that was the one she did not want. She must get her mind away from that possibility. She must.
 
 Then came a thought which she tried to drive away. If Clare should die! Then--- Oh, it was vile! To think, yes, to wish that! She felt faint and sick. But the thought stayed with her. She could not get rid of it.
 
@@ -1508,7 +1534,7 @@ After a breakfast, which had been eaten almost in silence and which she was reli
 
 "Take the message, Zulena, please."
 
-Though she continued to stare out of the window, Irene saw nothing now, stabbed as she was by fear--- and hope. Had anything happened between Clare and Bellew? And if so, what? And was she to be freed at last from the aching anxiety of the past weeks? Or was there to be more, and worse? She had a wrestling moment, in which it seemed that she must rush after Zulena and hear for herself what it was that Clare had to say. But she waited.
+Though she continued to stare out of the window, Irene saw nothing now, stabbed as she was by fear---and hope. Had anything happened between Clare and Bellew? And if so, what? And was she to be freed at last from the aching anxiety of the past weeks? Or was there to be more, and worse? She had a wrestling moment, in which it seemed that she must rush after Zulena and hear for herself what it was that Clare had to say. But she waited.
 
 Zulena, when she came back, said: "She says, ma'am, that she'll be able to go to Mrs. Freeland's tonight. She'll be here some time between eight and nine."
 
@@ -1588,7 +1614,7 @@ Clare kissed a bare shoulder, seeming not to notice a slight shrinking.
 
 "I hadn't an idea in the world, myself, that I'd be able to make it; but Jack had to run down to Philadelphia unexpectedly. So here I am."
 
-Irene looked up, a flood of speech on her lips. "Philadelphia. That's not very far, is it? Clare, I------?"
+Irene looked up, a flood of speech on her lips. "Philadelphia. That's not very far, is it? Clare, I---?"
 
 She stopped, one of her hands clutching the side of her stool, the other lying clenched on the dressing-table. Why didn't she go on and tell Clare about meeting Bellew? Why couldn't she?
 
@@ -1640,11 +1666,14 @@ Nevertheless, she meant to keep him. Her freshly painted lips narrowed to a thin
 
 Horribly clear, she could now see the reason for her instinct to withhold---omit, rather---her news of the encounter with Bellew. If Clare was freed, anything might happen.
 
-She paused in her dressing, seeing with perfect clearness that dark truth which she had from that first October afternoon felt about Clare Kendry and of which Clare herself had once warned her---that she got the things she wanted because she met the great condition of conquest, sacrifice. If she wanted Brian, Clare wouldn't revolt from the lack of money or place. It was as she had said, only Margery kept her from throwing all that away. And if things were taken out of her hands---Even if she was only alarmed, only suspected that such a thing was about to occur, anything might happen. Anything.
+She paused in her dressing, seeing with perfect clearness that dark truth which she had from that first October afternoon felt about Clare Kendry and of which Clare herself had once warned her---that she got the things she wanted because she met the great condition of conquest, sacrifice. If she wanted Brian, Clare wouldn't revolt from the lack of money or place. It was as she had said, only Margery kept her from throwing all that away. And if things were taken out of her hands--- Even if she was only alarmed, only suspected that such a thing was about to occur, anything might happen. Anything.
 
 No! At all costs, Clare was not to know of that meeting with Bellew. Nor was Brian. It would only weaken her own power to keep him.
 
 They would never know from her that he was on his way to suspecting the truth about his wife. And she would do anything, risk anything, to prevent him from finding out that truth. How fortunate that she had obeyed her instinct and omitted to recognize Bellew!
+
+::: small-break
+:::
 
 "Ever go up to the sixth floor, Clare?" Brian asked as he stopped the car and got out to open the door for them.
 
@@ -1676,6 +1705,9 @@ Irene walked beside them on the cleared cement path that split the whiteness of 
 
 "Don't be silly!" Irene snapped.
 
+::: small-break
+:::
+
 The party began gaily.
 
 Dave Freeland was at his best, brilliant, crystal clear, and sparkling. Felise, too, was amusing, and not so sarcastic as usual, because she liked the dozen or so guests that dotted the long, untidy living-room. Brian was witty, though, Irene noted, his remarks were somewhat more barbed than was customary even with him. And there was Ralph Hazelton, throwing nonsensical shining things into the pool of talk, which the others, even Clare, picked up and flung back with fresh adornment.
@@ -1688,7 +1720,7 @@ Only Irene wasn't merry. She sat almost silent, smiling now and then, that she m
 
 "No wonder," Dave Freeland remarked, "that you're on the verge of tears. You haven't a drink. What'll you take?"
 
-"Thanks. If I must take something, make it a glass of ginger ale and three drops of Scotch. The Scotch first, please. Then the ice, then the ginger ale."
+"Thanks. If I must take something, make it a glass of ginger-ale and three drops of Scotch. The Scotch first, please. Then the ice, then the ginger ale."
 
 "Heavens! Don't attempt to mix that yourself, Dave darling. Have the butler in," Felise mocked.
 
@@ -1700,7 +1732,7 @@ Someone in the room had turned on the phonograph. Or was it the radio? She didn'
 
 Dave came with her drink. "You ought not," he told her, "to stand there like that. You'll take cold. Come along and talk to me, or listen to me gabble." Taking her arm, he led her across the room. They had just found seats when the door-bell rang and Felise called over to him to go and answer it.
 
-In the next moment Irene heard his voice in the hall, carelessly polite: "Your wife? Sorry. I'm afraid you're wrong. Perhaps next------"
+In the next moment Irene heard his voice in the hall, carelessly polite: "Your wife? Sorry. I'm afraid you're wrong. Perhaps next---"
 
 Then the roar of John Bellew's voice above all the other noises of the room: "I'm *not* wrong! I've been to the Redfields and I know she's with them. You'd better stand out of my way and save yourself trouble in the end."
 
@@ -1734,7 +1766,7 @@ Gone! The soft white face, the bright hair, the disturbing scarlet mouth, the dr
 
 Irene wasn't sorry. She was amazed, incredulous almost.
 
-What would the others think? That Clare had fallen? That she had deliberately leaned backward? Certainly one or the other. Not------
+What would the others think? That Clare had fallen? That she had deliberately leaned backward? Certainly one or the other. Not---
 
 But she mustn't, she warned herself, think of that. She was too tired, and too shocked. And, indeed, both were true. She was utterly weary, and she was violently staggered. But her thoughts reeled on. If only she could be as free of mental as she was of bodily vigour; could only put from her memory the vision of her hand on Clare's arm!
 
@@ -1770,13 +1802,13 @@ How she managed to make the rest of the journey without fainting she never knew.
 
 Irene made no indication that she had heard Freeland, but went straight to Brian. His face looked aged and altered, and his lips were purple and trembling. She had a great longing to comfort him, to charm away his suffering and horror. But she was helpless, having so completely lost control of his mind and heart.
 
-She stammered: "Is she---is she------?"
+She stammered: "Is she---is she---?"
 
 It was Felise who answered. "Instantly, we think."
 
 Irene struggled against the sob of thankfulness that rose in her throat. Choked down, it turned to a whimper, like a hurt child's. Someone laid a hand on her shoulder in a soothing gesture. Brian wrapped his coat about her. She began to cry rackingly, her entire body heaving with convulsive sobs. He made a slight perfunctory attempt to comfort her.
 
-"There, there, Irene. You mustn't. You'll make yourself sick. She's------" His voice broke suddenly.
+"There, there, Irene. You mustn't. You'll make yourself sick. She's---" His voice broke suddenly.
 
 As from a long distance she heard Ralph Hazelton's voice saying: "I was looking right at her. She just tumbled over and was gone before you could say 'Jack Robinson.' Fainted, I guess. Lord! It was quick. Quickest thing I ever saw in all my life."
 
@@ -1792,7 +1824,7 @@ A strange man, official and authoritative, addressed her. "You're sure she fell?
 
 For the first time she was aware that Bellew was not in the little group shivering in the small hallway. What did that mean? As she began to work it out in her numbed mind, she was shaken with another hideous trembling. Not that! Oh, not that!
 
-"No, no!" she protested. "I'm quite certain that he didn't. I was there, too. As close as he was. She just fell, before anybody could stop her. I------"
+"No, no!" she protested. "I'm quite certain that he didn't. I was there, too. As close as he was. She just fell, before anybody could stop her. I---"
 
 Her quaking knees gave way under her. She moaned and sank down, moaned again. Through the great heaviness that submerged and drowned her she was dimly conscious of strong arms lifting her up. Then everything was dark.
 
