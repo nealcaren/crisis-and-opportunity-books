@@ -312,4 +312,22 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>http://crisisopportunity.org/books/the-chinaberry-tree.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-chinaberry-tree/the-chinaberry-tree.epub</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-chinaberry-tree/the-chinaberry-tree.md</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
