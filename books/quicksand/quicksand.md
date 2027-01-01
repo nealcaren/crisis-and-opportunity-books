@@ -12,7 +12,7 @@ reprint_notes: Currently in public domain.
 
 # Copyright {.copyright epub:type=copyright-page}
 
-Nella Larsen’s *Quicksand* was first published in 1928 by Alfred A. Knopf. On January 1, 2024, the book entered the public domain, allowing it to be freely reproduced and disseminated.  This version is based on a digital version of the first edition available from [Google Books](https://www.google.com/books/edition/Quicksand/dPdaAAAAMAAJ?hl=en&gbpv=0). 
+Nella Larsen’s *Quicksand* was first published in 1928 by Alfred A. Knopf. On January 1, 2024, the book entered the public domain, allowing it to be freely reproduced and disseminated.  This version is based on a digital version of the first edition available from [Google Books](https://www.google.com/books/edition/Quicksand/dPdaAAAAMAAJ?hl=en&gbpv=0). A small number of printer’s errors have been corrected. 
 
 Cover image is from a black and white reproduction of *Heirlooms* by Laura Wheeler from the 1916 New York Watercolor Club Exhibition catalog.
 
@@ -91,7 +91,7 @@ there. Ever since her arrival in Naxos she had striven to keep these
 ends of the days from the intrusion of irritating thoughts and worries.
 Usually she was successful. But not this evening. Of the books which she
 had taken from their places she had decided on Marmaduke Pickthall’s
-Saïd the Fisherman. She wanted forgetfulness, complete mental
+*Saïd the Fisherman*. She wanted forgetfulness, complete mental
 relaxation, rest from thought of any kind. For the day had been more
 than usually crowded with distasteful encounters and stupid
 perversities. The sultry hot Southern spring had left her strangely
@@ -140,7 +140,7 @@ The South. Naxos. Negro education. Suddenly she hated them all. Strange,
 too, for this was the thing which she had ardently desired to share in,
 to be a part of this monument to one man’s genius and vision. She pinned
 a scrap of paper about the bulb under the lamp’s shade, for, having
-discarded her book in the certainty that in such a mood even Saïd and
+discarded her book in the certainty that in such a mood even *Saïd* and
 his audacious villainy could not charm her, she wanted an even more
 soothing darkness. She wished it were vacation, so that she might get
 away for a time.
@@ -263,7 +263,7 @@ ticket back to Chicago. It was too near the end of the school term to
 hope to get teaching-work anywhere. If she couldn’t find something else,
 she would have to ask Uncle Peter for a loan. Uncle Peter was, she knew,
 the one relative who thought kindly, or even calmly, of her. Her
-stepfather, her stepbrothers and sisters, and the numerous cousins,
+step-father, her step-brothers and sisters, and the numerous cousins,
 aunts, and other uncles could not be even remotely considered. She
 laughed a little, scornfully, reflecting that the antagonism was mutual,
 or, perhaps, just a trifle keener on her side than on theirs. They
@@ -310,7 +310,7 @@ Naxos and loathed the idea that the girl he was to marry couldn’t manage
 to win liking and approval also. Instinctively Helga had known that
 secretly he had placed the blame upon her. How right he had been!
 Certainly his attitude had gradually changed, though he still gave her
-his attention. Naxos pleased him and he had become content with life as
+his attentions. Naxos pleased him and he had become content with life as
 it was lived there. No longer lonely, he was now one of the community
 and so beyond the need or the desire to discuss its affairs and its
 failings with an outsider. She was, she knew, in a queer indefinite way,
@@ -408,7 +408,7 @@ The strident ringing of a bell somewhere in the building brought back
 the fierce resentment of the night. It crystallized her wavering
 determination.
 
-From long habit her biscuit-colored feet had slipped mechanically out
+From long habit her biscuit-coloured feet had slipped mechanically out
 from under the covers at the bell’s first unkind jangle. Leisurely she
 drew them back and her cold anger vanished as she decided that, now, it
 didn’t at all matter if she failed to appear at the monotonous
@@ -437,7 +437,7 @@ Silence.
 “Well, you needn’t trouble to answer. It’s rude, as all of you know. But
 it’s just as well, because none of you can tell the truth. Now hurry up.
 Don’t let me hear of a single one of you being late for breakfast. If I
-do there’ll be extra work for everybody on Saturday. And please at least
+do there’ll be extra work for everybody on Saturday. And *please* at least
 try to act like ladies and not like savages from the backwoods.”
 
 On her side of the door, Helga was wondering if it had ever occurred to
@@ -527,7 +527,7 @@ class. I’m not going to be there at all.”
 
 The visiting girl, standing in relief, like old walnut against the
 buff-colored wall, darted a quick glance at Helga. Plainly she was
-curious. But she only said formally: “Oh, then you are sick.” For
+curious. But she only said formally: “Oh, then you *are* sick.” For
 something there was about Helga which discouraged questionings.
 
 No, Helga wasn’t sick. Not physically. She was merely disgusted. Fed up
@@ -544,13 +544,13 @@ kindly Margaret was distressed.
 
 “They’ll never let you,” prophesied Margaret.
 
-“They can’t stop me. Trains leave here for civilization every day. All
+“*They* can’t stop me. Trains leave here for civilization every day. All
 that’s needed is money,” Helga pointed out.
 
 “Yes, of course. Everybody knows that. What I mean is that you’ll only
 hurt yourself in your profession. They won’t give you a reference if you
 jump up and leave like this now. At this time of the year. You’ll be put
-on the black list.” And you’ll find it hard to get another teaching-job.
+on the black list. And you’ll find it hard to get another teaching-job.
 Naxos has enormous influence in the South. Better wait till school
 closes.”
 
@@ -653,7 +653,7 @@ people shouldn’t wear yellow, or green or red.”—The dean was a woman
 from one of the “first families”—a great “race” woman; she, Helga Crane,
 a despised mulatto, but something intuitive, some unanalyzed driving
 spirit of loyalty to the inherent racial need for gorgeousness told her
-that bright colors were fitting and that dark-complexioned people should
+that bright colours *were* fitting and that dark-complexioned people *should*
 wear yellow, green, and red. Black, brown, and gray were ruinous to
 them, actually destroyed the luminous tones lurking in their dusky
 skins. One of the loveliest sights Helga had ever seen had been a sooty
@@ -916,7 +916,7 @@ have been married to him. She couldn’t have married him. Gradually, too,
 there stole into her thoughts of him a curious sensation of repugnance,
 for which she was at a loss to account. It was new, something unfelt
 before. Certainly she had never loved him overwhelmingly, not, for
-example, as her mother must have loved her father, but she had liked
+example, as her mother must have loved her father, but she *had* liked
 him, and she had expected to love him, after their marriage. People
 generally did love then, she imagined. No, she had not loved James, but
 she had wanted to. Acute nausea rose in her as she recalled the slight
@@ -1034,7 +1034,7 @@ puzzled voice: “His niece, did you say?”
 away. I didn’t know Uncle Peter had married.” Sensitive to atmosphere,
 Helga had felt at once the latent antagonism in the woman’s manner.
 
-“Oh, yes! I remember about you now. I’d forgotten for a moment. Well, he
+“Oh, yes! I remember about you now. I’d forgotten for a moment. *Well*, he
 isn’t exactly your uncle, is he? Your mother wasn’t married, was she? I
 mean, to your father?”
 
@@ -1064,7 +1064,7 @@ to flee.
 The day had lengthened. It was evening and much colder, but Helga Crane
 was unconscious of any change, so shaken she was and burning. The wind
 cut her like a knife, but she did not feel it. She ceased her frantic
-running, aware at last of the curious glances of passersby. At one spot,
+running, aware at last of the curious glances of passers-by. At one spot,
 for a moment less frequented than others, she stopped to give heed to
 her disordered appearance. Here a man, well groomed and pleasant-spoken,
 accosted her. On such occasions she was wont to reply scathingly, but,
@@ -1145,17 +1145,17 @@ class”—“examination”—“probation period”—flitted through her mind
 “How erudite they must be!” she remarked sarcastically to herself, and
 ignored the smiling curiosity of the desk person as she went through the
 hall to the street. For a long moment she stood on the high stone steps
-above the avenue, then shrugged her shoulders and stepped down. It was a
+above the avenue, then shrugged her shoulders and stepped down. It *was* a
 disappointment, but of course there were other things. She would find
 something else. But what? Teaching, even substitute teaching, was
 hopeless now, in March. She had no business training, and the shops
 didn’t employ colored clerks or sales-people, not even the smaller ones.
-She couldn’t sew, she couldn’t cook. Well, she could do housework, or
-wait on tables, for a short time at least. Until she got a little money
+She couldn’t sew, she couldn’t cook. Well, she *could* do housework, or
+wait on table, for a short time at least. Until she got a little money
 together. With this thought she remembered that the Young Women’s
 Christian Association maintained an employment agency.
 
-“Of course, the very thing!” She exclaimed, aloud. “I’ll go straight
+“Of course, the very thing!” she exclaimed, aloud. “I’ll go straight
 back.”
 
 But, though the day was still drear, rain had ceased to fall, and Helga,
@@ -1166,7 +1166,7 @@ This frightened her a little, this and the fact that she had spent
 money, too much money, for a book and a tapestry purse, things which she
 wanted, but did not need and certainly could not afford. Regretful and
 dismayed, she resolved to go without her dinner, as a self-inflicted
-penance, a well as an economy—and she would be at the employment office
+penance, as well as an economy—and she would be at the employment office
 the first thing tomorrow morning.
 
 But it was not until three days more had passed that Helga Crane sought
@@ -1243,7 +1243,7 @@ She began to feel terrified and lost. And she was a little hungry too,
 for her small money was dwindling and she felt the need to economize
 somehow. Food was the easiest.
 
-In the midst of her search of work she felt horribly lonely too. This
+In the midst of her search for work she felt horribly lonely too. This
 sense of loneliness increased, it grew to appalling proportions,
 encompassing her, shutting her off from all of life around her.
 Devastated she was, and always on the verge of weeping. It made her feel
@@ -1408,7 +1408,7 @@ from these it was, Helga reflected, the same old thing.
 But Mrs. Hayes-Rore was to her, after the first short, awkward period,
 interesting. Her dark eyes, bright and investigating, had, Helga noted,
 a humorous gleam, and something in the way she held her untidy head gave
-the impression of a cat watching its pray so that when she struck, if
+the impression of a cat watching its prey so that when she struck, if
 she so decided, the blow would be unerringly effective. Helga, looking
 up from a last reading of the speeches, was aware that she was being
 studied. Her employer sat leaning back, the tips of her fingers pressed
@@ -1435,7 +1435,7 @@ much incredulity.
 “If you didn’t have people, you wouldn’t be living. Everybody has
 people, Miss Crane. Everybody.”
 
-“I haven’t, Mrs. Hayes-Rore.”
+“*I* haven’t, Mrs. Hayes-Rore.”
 
 Mrs. Hayes-Rore screwed up her eyes. “Well, that’s mighty mysterious,
 and I detest mysteries.” She shrugged, and into those eyes there now
@@ -1557,7 +1557,7 @@ people won’t understand it, and after all it’s your own business. When
 you’ve lived as long as I have, you’ll know that what others don’t know
 can’t hurt you. I’ll just tell Anne that you’re a friend of mine whose
 mother’s dead. That’ll place you well enough and it’s all true. I never
-tell lies. She can fill in the gaps to suit herself and any one else
+tell lies. She can fill in the gaps to suit herself and anyone else
 curious enough to ask.”
 
 “Thanks,” Helga said again. And so great was her gratitude that she
@@ -1574,7 +1574,7 @@ cool green tailored frock; to hear herself being introduced to “my
 niece, Mrs. Grey” as “Miss Crane, a little friend of mine whose mother’s
 died, and I think perhaps a while in New York will be good for her”; to
 feel her hand grasped in quick sympathy, and to hear Anne Grey’s
-pleasant voice, with its faint note of wistfulness saying: “I’m so
+pleasant voice, with its faint note of wistfulness, saying: “I’m so
 sorry, and I’m glad Aunt Jeanette brought you here. Did you have a good
 trip? I’m sure you must be worn out. I’ll have Lillie take you right
 up.” And to feel like a criminal.
@@ -1628,7 +1628,7 @@ impersonal, and restrictive. Nor did furnished rooms or the idea of a
 solitary or a shared apartment appeal to her. So she rejoiced when one
 day Anne, looking up from her book, said lightly: “Helga, since you’re
 going to be in New York, why don’t you stay here with me? I don’t
-usually take people. It’s too disrupting. Still, it is sort of pleasant
+usually take people. It’s too disrupting. Still, it *is* sort of pleasant
 having somebody in the house and I don’t seem to mind you. You don’t
 bore me, or bother me. If you’d like to stay—Think it over.”
 
@@ -1673,7 +1673,7 @@ thrilled her, the sober mad rush of white New York failed entirely to
 stir her. Like thousands of other Harlem dwellers, she patronized its
 shops, its theaters, its art galleries, and its restaurants, and read
 its papers, without considering herself a part of the monster. And she
-was satisfied, unenvirous. For her this Harlem was enough. Of that white
+was satisfied, unenvious. For her this Harlem was enough. Of that white
 world, so distant, so near, she asked only indifference. No, not at all
 did she crave, from those pale and powerful people, awareness. Sinister
 folk, she considered them, who had stolen her birthright. Their past
@@ -1845,7 +1845,7 @@ together looking at the slow moving mass of perspiring human beings.
 Neither spoke, but Helga was conscious of the man’s steady gaze. The
 prominent gray eyes were fixed upon her, studying her, appraising her.
 Many times since turning her back on Naxos she had in fancy rehearsed
-this scene, this reencounter. Now she found that rehearsal helped not at
+this scene, this re-encounter. Now she found that rehearsal helped not at
 all. It was so absolutely different from anything that she had imagined.
 
 In the open taxi they talked of impersonal things, books, places, the
@@ -1945,7 +1945,7 @@ at them: “Fools, fools! Stupid fools!” This passionate and unreasoning
 protest gained in intensity, swallowing up all else like some dense fog.
 Life became for her only a hateful place where one lived in intimacy
 with people one would not have chosen had one been given choice. It was,
-too, an excruciating agony. She was continually out of temper: Anne,
+too, an excruciating agony. She was continually out of temper. Anne,
 thank the gods! was away, but her nearing return filled Helga with
 dismay.
 
@@ -2067,8 +2067,8 @@ She shook her head, Anne would be sure to. The blue thing. Reluctantly
 she decided against it; she loved it, but she had worn it too often.
 There was that cobwebby black net touched with orange, which she had
 bought last spring in a fit of extravagance and never worn, because on
-getting it home both she and Anne had considered it too décolleté, and
-too outré. Anne’s words: “There’s not enough of it, and what there is
+getting it home both she and Anne had considered it too *décolleté*, and
+too *outré*. Anne’s words: “There’s not enough of it, and what there is
 gives you the air of something about to fly,” came back to her, and she
 smiled as she decided that she would certainly wear the black net. For
 her it would be a symbol. She was about to fly.
@@ -2076,12 +2076,12 @@ her it would be a symbol. She was about to fly.
 She busied herself with some absurdly expensive roses which she had
 ordered sent in, spending an interminable time in their arrangement. At
 last she was satisfied with their appropriateness in some blue Chinese
-jars of great age. Anne did have such lovely things, she thought, as she
+jars of great age. Anne *did* have such lovely things, she thought, as she
 began conscientiously to prepare for her return, although there was
 really little to do; Lillie seemed to have done everything. But Helga
 dusted the tops of the books, placed the magazines in ordered
 carelessness, redressed Anne’s bed in fresh-smelling sheets of cool
-linen, and laid out her best pale-yellow pajamas of crêpe de Chine.
+linen, and laid out her best pale-yellow pajamas of *crêpe de Chine*.
 Finally she set out two tall green glasses and made a great pitcher of
 lemonade, leaving only the ginger-ale and claret to be added on Anne’s
 arrival. She was a little conscience-stricken, so she wanted to be
@@ -2120,7 +2120,7 @@ threatened every minute to collide with others of their kind, or with
 inattentive pedestrians. Soon they pulled up before a tawdry doorway in
 a narrow crosstown street and stepped out. The night was far from quiet,
 the streets far from empty. Clanging trolley bells, quarreling cats,
-cackling phonographs, raucous laughter, complaining motorhorns, low
+cackling phonographs, raucous laughter, complaining motor-horns, low
 singing, mingled in the familiar medley that is Harlem. Black figures,
 white figures, little forms, big forms, small groups, large groups,
 sauntered, or hurried by. It was gay, grotesque, and a little weird.
@@ -2135,7 +2135,7 @@ was circling aimlessly, as she followed with the others the black giant
 who led them to a small table, where, when they were seated, their knees
 and elbows touched. Helga wondered that the waiter, indefinitely carved
 out of ebony, did not smile as he wrote their order—“four bottles of
-White Rock, four bottles of gingerale.” Bah! Anne giggled, the others
+White Rock, four bottles of ginger-ale.” Bah! Anne giggled, the others
 smiled and openly exchanged knowing glances, and under the tables flat
 glass bottles were extracted from the women’s evening scarfs and small
 silver flasks drawn from the men’s hip pockets. In a little moment she
@@ -2185,7 +2185,7 @@ She was pale, with a peculiar, almost deathlike pallor. The brilliantly
 red, softly curving mouth was somehow sorrowful. Her pitch-black eyes, a
 little aslant, were veiled by long, drooping lashes and surmounted by
 broad brows, which seemed like black smears. The short dark hair was
-brushed severely back from the wide forehead. The extreme décolleté of
+brushed severely back from the wide forehead. The extreme *décolleté* of
 her simple apricot dress showed a skin of unusual color, a delicate,
 creamy hue, with golden tones. “Almost like an alabaster,” thought
 Helga.
@@ -2355,10 +2355,10 @@ She lay lazily in her long chair watching the feeble sun creeping over
 the ship’s great green funnels with sickly light; watching the purply
 gray sky change to opal, to gold, to pale blue. A few other passengers,
 also early risen, excited by the prospect of renewing old attachments,
-of glad homecomings after long years, paced nervously back and forth.
+of glad home-comings after long years, paced nervously back and forth.
 Now, at the last moment, they were impatient, but apprehensive fear,
 too, had its place in their rushing emotions. Impatient Helga Crane was
-not. But she was apprehensive. Gradually, as the ship drew into the
+not. But she *was* apprehensive. Gradually, as the ship drew into the
 lazier waters of the dock, she became prey to sinister fears and
 memories. A deep pang of misgiving nauseated her at the thought of her
 aunt’s husband, acquired since Helga’s childhood visit. Painfully,
@@ -2417,7 +2417,7 @@ they had lived in England for some years and so spoke English, real
 English, well. They were both breathless, all apologies and
 explanations.
 
-“So early!” sputtered the man, Herr Fisher, “We inquired last night and
+“So early!” sputtered the man, Herr Fisher. “We inquired last night and
 they said nine. It was only by accident that we called again this
 morning to be sure. Well, you can imagine the rush we were in when they
 said eight! And of course we had trouble in finding a cab. One always
@@ -2460,7 +2460,7 @@ was her proper setting. She felt consoled at last for the spiritual
 wounds of the past.
 
 A discreet knocking on the tall paneled door sounded. In response to
-Helga’s “Come in” a respectfully rosy-faced maid entered and Helga lay
+Helga’s “Come in” a respectful rosy-faced maid entered and Helga lay
 for a long minute watching her adjust the shutters. She was conscious,
 too, of the girl’s sly curious glances at her, although her general
 attitude was quite correct, willing and disinterested. In New York,
@@ -2472,7 +2472,7 @@ Another knocking. Aunt Katrina entered, smiling at Helga’s quick, lithe
 spring from the bed. They were going out to tea, she informed Helga.
 What, the girl inquired, did one wear to tea in Copenhagen, meanwhile
 glancing at her aunt’s dark purple dress and bringing forth a severely
-plain blue crêpe frock. But no! It seemed that that wouldn’t at all do.
+plain blue *crêpe* frock. But no! It seemed that that wouldn’t at all do.
 
 “Too sober,” pronounced Fru Dahl. “Haven’t you something lively,
 something bright?” And, noting Helga’s puzzled glance at her own subdued
@@ -2516,7 +2516,7 @@ only Negroes and Gypsies know. But she had a deep faith in the
 perfection of her own taste, and no mind to be bedecked in flaunting
 flashy things. Still—she had to admit that Fru Dahl was right about the
 dressing-gown. It did suit her. Perhaps an evening dress. And she knew
-that she had lovely shoulders, and her feet were nice.
+that she had lovely shoulders, and her feet *were* nice.
 
 When she was dressed in the shining black taffeta with its bizarre
 trimmings of purple and cerise, Fru Dahl approved her and so did Herr
@@ -2525,21 +2525,21 @@ Helga Crane knew she wasn’t that, but it pleased her that he could think
 so, and say so. Aunt Katrina smiled in her quiet, assured way, taking to
 herself her husband’s compliment to her niece. But a little frown
 appeared over the fierce mustache, as he said, in his precise, faintly
-feminine voice: “She ought to have earrings, long ones. Is it too late
+feminine voice: “She ought to have ear-rings, long ones. Is it too late
 for Garborg’s? We could call up.”
 
 And call up they did. And Garborg, the jeweler, in Fredericksgaarde
-waited for them. Not only were earrings bought, long ones brightly
+waited for them. Not only were ear-rings bought, long ones brightly
 enameled, but glittering shoe-buckles and two great bracelets. Helga’s
 sleeves being long, she escaped the bracelets for the moment. They were
-wrapped to be worn that night. The earrings, however, and the buckles
+wrapped to be worn that night. The ear-rings, however, and the buckles
 came into immediate use and Helga felt like a veritable savage as they
 made their leisurely way across the pavement from the shop to the
 waiting motor. This feeling was intensified by the many pedestrians who
 stopped to stare at the queer dark creature, strange to their city. Her
 cheeks reddened, but both Herr and Fru Dahl seemed oblivious of the
 stares or the audible whispers in which Helga made out the one
-frequently recurring word ”*sorte*,” which she recognized as the Danish
+frequently recurring word “*sorte*,” which she recognized as the Danish
 word for “black.”
 
 Her Aunt Katrina merely remarked: “A high color becomes you, Helga.
@@ -2566,7 +2566,7 @@ If the afternoon had been a strain, the evening was something more. It
 was more exciting too. Marie had indeed “cut down” the prized green
 velvet, until, as Helga put it, it was “practically nothing but a
 skirt.” She was thankful for the barbaric bracelets, for the dangling
-earrings, for the beads about her neck. She was even thankful for the
+ear-rings, for the beads about her neck. She was even thankful for the
 rouge on her burning cheeks and for the very powder on her back. No
 other woman in the stately pale-blue room was so greatly exposed. But
 she liked the small murmur of wonder and admiration which rose when
@@ -2604,7 +2604,7 @@ outrageous man before her. She wanted, very badly, to laugh. But the man
 was as unaware of her omission as of her desire. His words flowed on and
 on, rising and rising. She tried to follow, but his rapid Danish eluded
 her. She caught only words, phrases, here and there. “Superb eyes . . .
-color ... neck column ... yellow ... hair ... alive . . .
+color ... neck ... column ... yellow ... hair ... alive . . .
 wonderful. ...” His speech was for Fru Dahl. For a bit longer he
 lingered before the silent girl, whose smile had become a fixed aching
 mask, still gazing appraisingly, but saying no word to her, and then
@@ -2633,7 +2633,7 @@ pleased.” He smiled, approvingly.
 “Oh,” said Helga again. Then at last she laughed. It was too funny. The
 great man hadn’t addressed a word to her. Here she was, a curiosity, a
 stunt, at which people came and gazed. And was she to be treated like a
-secluded young miss, a Danish frøkken, not to be consulted personally
+secluded young miss, a Danish *frøkken*, not to be consulted personally
 even on matters affecting her personally? She, Helga Crane, who almost
 all her life had looked after herself, was she now to be looked after by
 Aunt Katrina and her husband? It didn’t seem real.
@@ -2691,7 +2691,7 @@ and white thing in striking combination. There was a black Manila shawl
 strewn with great scarlet and lemon flowers, a leopard-skin coat, a
 glittering opera-cape. There were turban-like hats of metallic silks,
 feathers and furs, strange jewelry, enameled or set with odd
-semiprecious stones, a nauseous Eastern perfume, shoes with dangerously
+semi-precious stones, a nauseous Eastern perfume, shoes with dangerously
 high heels. Gradually Helga’s perturbation subsided in the unusual
 pleasure of having so many new and expensive clothes at one time. She
 began to feel a little excited, incited.
@@ -2797,7 +2797,7 @@ There were, too, those popular afternoon gatherings for the express
 purpose of drinking coffee together, where between much talk,
 interesting talk, one sipped the strong and steaming beverage from
 exquisite cups fashioned of Royal Danish porcelain and partook of an
-infinite variety of rich cakes and *smørre-brød*. This *smørrebrød*, dainty
+infinite variety of rich cakes and *smørrebrød*. This *smørrebrød*, dainty
 sandwiches of an endless and tempting array, was distinctly a Danish
 institution. Often Helga wondered just how many of these delicious
 sandwiches she had consumed since setting foot on Denmark’s soil.
@@ -2887,7 +2887,7 @@ about dinner tonight?”
 
 “What about him?”
 
-“I don’t know. What about him?”
+“I don’t know. *What* about him?”
 
 “He likes you?”
 
@@ -2944,7 +2944,7 @@ her with a faintly sick feeling. Like a heavy weight, a stone weight,
 just where, she knew, was her stomach.
 
 Fru Fischer was late. As usual. She apologized profusely. Also as usual.
-And, yes, she would have some coffee. And some smørrebrød. Though she
+And, yes, she would have some coffee. And some *smørrebrød*. Though she
 must say that the coffee here at the Vivili was atrocious. Simply
 atrocious. “I don’t see how you stand it.” And the place was getting so
 common, always so many Bolsheviks and Japs and things. And she
@@ -3054,7 +3054,7 @@ no Negroes, no Americans, did. Else why their constant slavish imitation
 of traits not their own? Why their constant begging to be considered as
 exact copies of other people? Even the enlightened, the intelligent ones
 demanded nothing more. They were all beggars like the motley crowd in
-the old nursery-rhyme:
+the old nursery rhyme:
 
 ::: poem
 Hark! Hark!
@@ -3115,7 +3115,7 @@ confession to the Dahls of such a happening would have involved her, for
 she couldn’t be sure that they, too, might not put it down to the
 difference of her ancestry. And she could still go attended by him, and
 envied by others, to openings in Kongen’s Nytorv, to showings at the
-Royal Academy or Char-lottenborg’s Palace. He could still call for her
+Royal Academy or Charlottenborg’s Palace. He could still call for her
 and Aunt Katrina of an afternoon or go with her to Magasin du Nord to
 select a scarf or a length of silk, of which Uncle Poul could say
 casually in the presence of interested acquaintances: “Um, pretty
@@ -3170,7 +3170,7 @@ always you are proper, Frøkken Helga, always.”
 
 Helga, who had a stripped, naked feeling under his direct glance, drew
 herself up stiffly. Herr Olsen needn’t, she told him, be sarcastic. She
-was surprised. He must understand that she was being quite sincere,
+*was* surprised. He must understand that she was being quite sincere,
 quite truthful about that. Really, she hadn’t expected him to do her so
 great an honor.
 
@@ -3246,7 +3246,7 @@ meaning.
 She proceeded, deliberately: “I think you don’t understand me. What I’m
 trying to say is this, I don’t want you. I wouldn’t under any
 circumstances marry you,” and since she was, as she put it, being
-brutally frank, she added: “Now.”
+brutally frank, she added: “*Now*.”
 
 He turned a little away from her, his face white but composed, and
 looked down into the gathering shadows in the little park before the
@@ -3341,7 +3341,7 @@ of refusing the hand of Axel Olsen, they were anything but glad that she
 had taken that chance. Very plainly they said so, and quite firmly they
 pointed out to her the advisability of retrieving the opportunity, if,
 indeed, such a thing were possible. But it wasn’t, even had Helga been
-so inclined, for, they were to learn from the columns of Politikken,
+so inclined, for, they were to learn from the columns of *Politikken*,
 Axel Olsen had gone off suddenly to some queer place in the Balkans. To
 rest, the newspapers said. To get Frøkken Crane out of his mind, the
 gossips said.
@@ -3664,7 +3664,7 @@ Helen Tavenor laughed. “No, you wouldn’t have met her, living as you did
 with Anne Grey. Anderson, I mean. She’s Anne’s particular pet aversion.
 The mere sight of Audrey is enough to send her into a frenzy for a week.
 It’s too bad, too, because Audrey’s an awfully interesting person and
-Anne’s said some pretty awful things about her. You’ll like her, Helga.”
+Anne’s said some pretty awful things about her. *You’ll* like her, Helga.”
 
 Helga nodded. “Yes, I expect to. And I know about Anne. One night—” She
 stopped, for across the room she saw, with a stab of surprise, James
@@ -3685,7 +3685,7 @@ Nice, isn’t he? His name’s Vayle. James Vayle.”
 
 “Nice,” said Helen throwing out her hands in a characteristic dramatic
 gesture—she had beautiful hands and arms—“is exactly the word. Mind if I
-run off? I’ve got somebody here who’s going to sing. Not spirituals. And
+run off? I’ve got somebody here who’s going to sing. *Not* spirituals. And
 I haven’t the faintest notion where he’s got to. The cellar, I’ll bet.”
 
 James Vayle hadn’t, Helga decided, changed at all. Someone claimed her
@@ -3836,7 +3836,7 @@ Don’t you see that if we—I mean people like us—don’t have children, the
 others will still have. That’s one of the things that’s the matter with
 us. The race is sterile at the top. Few, very few Negroes of the better
 class have children, and each generation has to wrestle again with the
-obstacle of the preceding ones, lack of money, education, and
+obstacles of the preceding ones, lack of money, education, and
 background. I feel very strongly about this. We’re the ones who must
 have the children if the race is to get anywhere.”
 
@@ -3896,7 +3896,7 @@ Anderson. By some mysterious process the emotional upheaval which had
 racked her had left all the rocks of her existence unmoved. Outwardly
 nothing had changed.
 
-Days, weeks, passed; outwardly serene; inwardly tumultous. Helga met Dr.
+Days, weeks, passed; outwardly serene; inwardly tumultuous. Helga met Dr.
 Anderson at the social affairs to which often they were both asked.
 Sometimes she danced with him, always in perfect silence. She couldn’t,
 she absolutely couldn’t, speak a word to him when they were thus alone
@@ -4050,10 +4050,7 @@ would but intensify its absurdity. Also, it would reduce her, Helga
 Crane, to unimportance, to nothingness. Even in her unhappy present
 state, that did not appeal to her. Gradually, reluctantly, she began to
 know that the blow to her self-esteem, the certainty of having proved
-herself a silly fool, was perhaps the severest hurt which she had
-suffered.
-
-It was her self-assurance that had gone down in the crash. After all,
+herself a silly fool, was perhaps the severest hurt which she had suffered. It was her self-assurance that had gone down in the crash. After all,
 what Dr. Anderson thought didn’t matter. She could escape from the
 discomfort of his knowing gray eyes. But she couldn’t escape from sure
 knowledge that she had made a fool of herself. This angered her further
@@ -4174,7 +4171,7 @@ croon softly: “Yes, chile, yes, chile.” Nor did she notice the furtive
 glances that the man on her other side cast at her between his fervent
 shouts of “Amen!” and “Praise God for a sinner!”
 
-She did notice, though, that the tempo, that atmosphere of the place,
+She did notice, though, that the tempo, the atmosphere of the place,
 had changed, and gradually she ceased to weep and gave her attention to
 what was happening about her. Now they were singing:
 
@@ -4346,7 +4343,7 @@ She meant, however, for once in her life to be practical. So she would
 make sure of both things, God and man.
 
 Her glance caught the calendar over the little white desk. The tenth of
-November. The steamer Oscar II sailed today. Yesterday she had half
+November. The steamer *Oscar II* sailed today. Yesterday she had half
 thought of sailing with it. Yesterday. How far away!
 
 With the thought of yesterday came the thought of Robert Anderson and a
@@ -4393,8 +4390,7 @@ become real to her. She believed in it. Because in its coming it had
 brought this other thing, this anæsthetic satisfaction for her senses.
 Hers was, she declared to herself, a truly spiritual union. This one
 time in her life, she was convinced, she had not clutched a shadow and
-missed the actuality. She felt compensated for all previous humiliations
-anddisappointments and was glad. If she remembered that she had had
+missed the actuality. She felt compensated for all previous humiliations and disappointments and was glad. If she remembered that she had had
 something like this feeling before, she put the unwelcome memory from
 her with the thought: “This time I know I’m right. This time it will
 last.”
@@ -4746,7 +4742,7 @@ speculative look.
 “Yes,” Helga agreed in a thin little voice, “I’m back.” The truth was
 that she had been back for some hours. Purposely she had lain silent and
 still, wanting to linger forever in that serene haven, that effortless
-calm where nothing was expected of her. There she could watch the figure
+calm where nothing was expected of her. There she could watch the figures
 of the past drift by. There was her mother, whom she had loved from a
 distance and finally so scornfully blamed, who appeared as she had
 always remembered her, unbelievably beautiful, young, and remote. Robert
@@ -4790,7 +4786,7 @@ he went from the room with a last look at Helga, who was lying on her
 back with one frail, pale hand under her small head, her curly black
 hair scattered loose on the pillow. She regarded him from behind dropped
 lids. The day was hot, her breasts were covered only by a nightgown of
-filmy crêpe, a relic of prematrimonial days, which had slipped from one
+filmy *crêpe*, a relic of prematrimonial days, which had slipped from one
 carved shoulder. He flinched. Helga’s petulant lip curled, for she well
 knew that this fresh reminder of her desirability was like the flick of
 a whip.
@@ -4920,7 +4916,7 @@ Especially it had its uses for the poor—and the blacks.
 For the blacks. The Negroes.
 
 And this, Helga decided, was what ailed the whole Negro race in America,
-this fatuous belief in the white man’s God, this child-like trust in
+this fatuous belief in the white man’s God, this childlike trust in
 full compensation for all woes and privations in “kingdom come.” Sary
 Jones’s absolute conviction, “In de nex’ worl’ we’s all recompense’,”
 came back to her. And ten million souls were as sure of it as was Sary.
@@ -4999,6 +4995,9 @@ Just then. Later. When she got up. By and by. She must rest. Get strong.
 Sleep. Then, afterwards, she could work out some arrangement. So she
 dozed and dreamed in snatches of sleeping and waking, letting time run
 on. Away.
+
+::: small-break
+:::
 
 And hardly had she left her bed and become able to walk again without
 pain, hardly had the children returned from the homes of the neighbors,

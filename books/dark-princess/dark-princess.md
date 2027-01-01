@@ -13,7 +13,7 @@ reprint_notes: Currently in public domain.
 # Copyright {.copyright epub:type=copyright-page}
 
 
-W.E.B. Du Bois’s *Dark Princess* was first published in 1928 by Harcourt, Brace. On January 1, 2024, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version based on a digital copy of the first edition available on the [Internet Archive](https://archive.org/details/darkprincessroma0000dubo_n6y2). 
+W.E.B. Du Bois’s *Dark Princess* was first published in 1928 by Harcourt, Brace. On January 1, 2024, the book entered the public domain, allowing it to be freely reproduced and disseminated. This version is based on a digital copy of the first edition available on the [Internet Archive](https://archive.org/details/darkprincessroma0000dubo_e9z5). A small number of printer’s errors have been corrected. 
 
 
 
@@ -33,10 +33,10 @@ The cover image is from James Van Der Zee's *Dancer*, 1925 (Gelatin silver print
 
 [By Her Own Grace]{.small-caps}
 
-[Queen of Faerie]{.small-caps}
+[Queen of Faerie,]{.small-caps}
 
 Commander of the Bath; Grand Medallion of Merit; Litterarum Humanarum     
-Doctor; Fidei Extensor; etc., etc,
+Doctor; Fidei Extensor; etc., etc.
 
 ::: small-break
 :::
@@ -295,7 +295,7 @@ back and beyond.
 
 "Look, there's that darky again. See her? Sitting over yonder by the
 post. Ain't she some pippin? What? Get out! Listen! Bet you a ten-spot I
-get her number before she leaves this cafe. You're on! I know niggers,
+get her number before she leaves this café. You're on! I know niggers,
 and I don't mean perhaps. Ain't I white. Watch my smoke!"
 
 Matthew gripped the table. All that cold rage which still lay like lead
@@ -354,7 +354,7 @@ several men rushed out, but the imposing porter was too quick; he had
 caught the eye and pocketed the bill of the lady. In a moment, evidently
 thinking the couple together, he had handed both her and Matthew into
 the taxi, slammed the door, and they had whirled away. In a trice they
-fled down the Friedrichstrasse, left across the Franzosische, again left
+fled down the Friedrichstrasse, left across the Französische, again left
 to Charlotten, and down the Linden. Matthew glanced anxiously back. They
 had been too quick, and there was apparently no pursuit. He leaned
 forward and spoke to the chauffeur, and they drove up to the curb near
@@ -711,7 +711,7 @@ baffling glimpses of unknown lands,
 spiritual and physical. It was all something quite new in his
 experience, the room, the table, the service, the company.
 
-He could not keep his eyes from continually straying side-wise to his
+He could not keep his eyes from continually straying sidewise to his
 hostess. Never had he seen color in human flesh so regally set: the rich
 and flowing grace of the dress out of which rose so darkly splendid the
 jeweled flesh. The black and purple hair was heaped up on her little
@@ -760,8 +760,9 @@ belongs logically with Pan-Asia; and for that reason Mr. Towns is
 welcomed tonight by you, I am sure, and by me especially. He did me a
 service as I was returning from the New Palace."
 
-They all looked interested, but the Egyptian broke out: "Ah, Your
-Highness, the New Palace, and what is the fad today? What has followed
+They all looked interested, but the Egyptian broke out:
+
+"Ah, Your Highness, the New Palace, and what is the fad today? What has followed
 expressionism, cubism, futurism, vorticism? I confess myself at sea.
 Picasso alarms me. Matisse sets me aflame. But I do not understand them.
 I prefer the classics."
@@ -770,7 +771,7 @@ I prefer the classics."
 beautiful Kandinsky on exhibit, and some lovely and startling things by
 unknown newcomers."
 
-"*Mais"* replied the Egyptian, dropping into French---and they were all
+"*Mais*," replied the Egyptian, dropping into French---and they were all
 off to the discussion, save the silent Egyptian woman and the taciturn
 Arab.
 
@@ -892,7 +893,9 @@ report from America, they'll bear listening to."
 The young Indian spoke gently and evenly, but with bright eyes.
 
 "Naturally," he said, "one can see Mr. Towns needs must agree with the
-Bolshevik estimate of the lower classes." Matthew felt the slight slur
+Bolshevik estimate of the lower classes."
+
+Matthew felt the slight slur
 and winced. He thought he saw
 the lips of the Princess tighten ever so little. He started to answer
 quickly, with aplomb if not actual swagger.
@@ -950,7 +953,7 @@ tablecloth and was silent.
 
 As they rose and sauntered out to coffee in the silk and golden
 drawing-room, there was a discussion, started of course by the Egyptian,
-first of the style of the elaborate piano case and then of Schonberg's
+first of the style of the elaborate piano case and then of Schönberg's
 new and unobtrusive transcription of Bach's triumphant choral Prelude,
 "Komm, Gott, Schöpfer."
 
@@ -993,7 +996,7 @@ religion, philosophy, life, everything except brazen machines."
 "Because of the longer rule of natural aristocracy among us. We count
 our millenniums of history where Europe counts her centuries. We have
 our own carefully thought-out philosophy and civilization, while Europe
-has sought to adopt an ill-fitting melange of the cultures of the
+has sought to adopt an ill-fitting mélange of the cultures of the
 world."
 
 "But does this not all come out the same gate, with the majority of
@@ -1035,7 +1038,6 @@ his father in the old log church by the river, leading the moaning
 singers in the Great Song of Emancipation. Clearly, plainly he heard
 that mighty voice and saw the rhythmic swing and beat of the thick brown
 arm. Matthew swung his arm and beat the table; the silver tinkled.
-
 Silence dropped on all, and suddenly Matthew found himself singing. His
 voice full, untrained but mellow, quivered down the first plaintive bar:
 
@@ -1068,7 +1070,9 @@ Go down, Moses!
 
 Way down into the Egypt land,
 
-Tell Old Pharaoh To let my people go!
+Tell Old Pharaoh
+
+To let my people go!
 :::
 
 He stopped as quickly as he had begun, ashamed, and beads of sweat
@@ -1098,7 +1102,7 @@ world."
 "It will revolutionize the world," smiled the Japanese, "but
 not---today."
 
-"Nor this *slide*," growled the Arab.
+"Nor this *siècle*," growled the Arab.
 
 "Nor the next---and so *in saecula saeculorum*," laughed the Egyptian.
 
@@ -1259,7 +1263,7 @@ The Japanese looked pained but patient. The others moved impatiently,
 and perceptibly narrowed the circle about Matthew. He was thinking
 rapidly; the letter was in his coat pocket on the bed beyond the
 Japanese and within easy reach of the Indians if they had known it. If
-he jumped out the Window, he would be dead, and they would eventually
+he jumped out the window, he would be dead, and they would eventually
 secure the letter. If he fought, they were undoubtedly armed, and four
 to one. The Japanese was elderly and negligible as an opponent, but the
 young Indian and the Arab were formidable, and the older Indian
@@ -1290,7 +1294,7 @@ bit to the right, bringing him nearer the bed and blocking the aisle. By
 the door was the elder Indian, and at the foot of the bed, the Arab.
 
 Good! He would, at the very first movement of the young Indian, who, he
-instinctively knew, would begin the melee, slide feet forward into the
+instinctively knew, would begin the mêlée, slide feet forward into the
 ankles of the Japanese, catching him a little to the right so that he
 would fall or lurch between him and the Indian. Then he would with the
 same movement slide under the low iron bed and rise with the bed as
@@ -1310,8 +1314,7 @@ were clear. The coat and letter? Leave them, so long as he got his story
 to the Princess. It was all a last desperate throw. He calculated that
 he had good chances against the Japanese's shins, about even chances to
 get under the bed unscathed, and one in two to tackle the Arab. He had
-not more than one chance in three of making the door unscathed, but this was the only way. If he surrendered without a fight---
-That was unthinkable. And after all, what had he to lose? Life? Well,
+not more than one chance in three of making the door unscathed, but this was the only way. If he surrendered without a fight---That was unthinkable. And after all, what had he to lose? Life? Well,
 his prospects were not brilliant anyhow. And to die for the
 Princess---silly, of course, but it made his blood race. For the first
 time he glimpsed the glory of death. Meantime---he said---be sensible!
@@ -1704,7 +1707,7 @@ And Matthew laughed.
 ## II
 
 There is a corner in High Harlem where Seventh Avenue cuts the dark
-world in two. West rises the noble facade of City College---gray and
+world in two. West rises the noble façade of City College---gray and
 green. East creeps the sullen Harlem, green and gray. There Matthew
 stood and looked right and left. Left was the world he had left---there
 were some pretty parlors there, conventional in furniture and often
@@ -1729,12 +1732,12 @@ quarreling voices. He knocked again.
 
 "Come in, man, don't stand there pounding the door down."
 
-Matthew opened the door. The room was hot with a melange of smoke, bad
+Matthew opened the door. The room was hot with a mélange of smoke, bad
 air, voices, and gesticulations. Groups were standing and sitting about,
 lounging, arguing, and talking. Sometimes they shouted and seemed on the
 point of blows, but blows never came. They appeared tremendously in
 earnest without a trace of smile or humor. This puzzled Matthew at first
-until he caught their broad a's and curious singing lilt of phrase. He
+until he caught their broad *a*'s and curious singing lilt of phrase. He
 realized that all or nearly all were West Indians. He knew little of the
 group. They were to him singular, foreign and funny. He had never been
 in a group of them before. He looked about.
@@ -1816,7 +1819,9 @@ writhed out of place.
 
 "My God, man---don't you know me? Is there anybody in New York that
 doesn't know Perigua? Is there anybody in the world? Gentlemen"---he
-leaped to the rail---"am I Perigua?" A shout went up.
+leaped to the rail---"am I Perigua?"
+
+A shout went up.
 
 "Perigua---Perigua forever!" And a song with some indistinguishable
 rhyme on "Perigua forever" began to roll until he stopped it with an
@@ -1830,7 +1835,7 @@ transfigured face.
 "Man---My God! Come!" He tore toward the door.
 
 
-"*Le jour de gloire est arrival* Come, man," he shouted, and
+"*Le jour de gloire est arrivé!* Come, man," he shouted, and
 dragging Matthew, he reached the door and turned dramatically:
 
 "Men, I have news---great news---the greatest! Salute this Ambassador
@@ -1849,8 +1854,7 @@ Perigua grasped Matthew by both hands and hugged him.
 I don't know where to turn. The landlord has dispossessed us, bills are
 pouring in, and over the country, the world, the brethren are clamoring.
 Now all is well. We are recognized---recognized by the great leaders of
-Asia and Africa. Pan-Africa stands at last beside Pan-Asia, and Europe
-trembles,"
+Asia and Africa. Pan-Africa stands at last beside Pan-Asia, and Europe trembles."
 
 Matthew felt his spirits droop. This man was no leader, he was too
 theatrical. Matthew felt that he must get at the facts before he took
@@ -1913,8 +1917,9 @@ years." His eyes burned. "Know how to stop lynching?" he whispered.
 
 "Why---no, except---"
 
-"We know. Dynamite. Dynamite for every lynching mob." Matthew started
-and grew uneasy. "But," he objected, "they occur sporadically---seldom
+"We know. Dynamite. Dynamite for every lynching mob."
+
+Matthew started and grew uneasy. "But," he objected, "they occur sporadically---seldom
 or never twice in the same place." 
 
 "Always a half dozen in Mississippi
@@ -2016,7 +2021,7 @@ fellow who warned him. It was Matthew's first sight of Jimmie.
 The day had been trying. A fussy old lady had kept him trotting. A woman
 with two children had made him nurse; four Southern gentlemen gambling
 in the drawing-room had called him "nigger." He stood by his car at
-Washington at 9:30 at night, his berths all made. To his delight Jimmie
+Washington at 9.30 at night, his berths all made. To his delight Jimmie
 was on the next car, and they soon were chums. Jimmie was Joy. He was
 not much over twenty-five and so full of jokes and laughter that none,
 conductors, passengers, or porters, escaped the contagion of his good
@@ -2231,7 +2236,9 @@ answered the editor.
 
 "If I get a chance."
 
-"Chance? Hell! Can't any fool fight?" asked the editor. "Sure, but I
+"Chance? Hell! Can't any fool fight?" asked the editor.
+
+"Sure, but I
 ain't no fool---and besides, if I was, how'd I begin?"
 
 "How!" yelled the student. "Clubs, guns, dynamite!"
@@ -2318,7 +2325,7 @@ started off talking about himself, and nothing could stop him. His home
 was big and costly---too overdone to be beautiful, but with a good deal
 of comfort and abundant hospitality. He served a little whiskey to
 Matthew upstairs with winks and asides about the minister; and then,
-downstairs and everywhere he talked of himself. He was so naive and so
+downstairs and everywhere he talked of himself. He was so naïve and so
 thoroughly interested in the subject that none had the heart to
 interrupt him, although his wife, as she fidgeted in and out helping the
 one rather unskillful maid, would say now and then:
@@ -2345,7 +2352,7 @@ jail yet? Italy's got the dope. Old Moso---what's his name? Mr. Jones
 was saying the last time I was in the bank, making my weekly
 deposit---what was it? About six
 thousand dollars, as I remember---says he, 'John, we need a Mosleny
-right here in America!' "
+right here in America!'"
 
 "You're not against reform, are you, Mr. Jones?"
 
@@ -2388,7 +2395,9 @@ said, "I'm afraid I'm to blame---I---"
 "No, no," said Matthew, and then tersely he told of his rebuff and
 flight to Europe and his return to "begin again." "I did not mean really
 to sail under false colors, and I did come home on the *Gigantic.* I
-pared potatoes all the way over." The minister burst into a laugh. They
+pared potatoes all the way over."
+
+The minister burst into a laugh. They
 shook hands, and with a hurried farewell to a rather gruff host, Matthew
 slipped
 away. But he left fifteen cents for Miss Gillespie. Jimmie roared when
@@ -2405,7 +2414,7 @@ trunk, in which he locked up his clothes and few belongings.
 
 ::: letter
 ::: letter-salutation
-Your Royal Highness
+Your Royal Highness:
 :::
 
 I have at your request made a hasty but careful survey of the attitude
@@ -2508,7 +2517,7 @@ December the whole thing began to assume a shape grotesque and unreal.
 They over there had perhaps succeeded in changing her mind. Perhaps she
 herself, coming and seeing with her own eyes, had been disillusioned. It
 would be hard for a stranger to see beneath the unlovely surface of this
-racial tangle. But somehow he had counted or this woman---on her
+racial tangle. But somehow he had counted on this woman---on her
 subtlety and vision; on her own knowledge of the color line.
 
 He did not know what to do. Should he write again? His pride said no,
@@ -2582,7 +2591,7 @@ inbred for ten generations; you want to talk, talk, talk and argue until
 somebody in pity and contempt gives you what you dare not take. Go to
 hell---go to hell---you yellow carrion! From now on I'll go it alone."
 
-"Perigua---Perigua! "
+"Perigua---Perigua!"
 
 But Perigua was gone.
 
@@ -2632,8 +2641,7 @@ conference. Oh, you see we followed you up. They have gone to Chicago.
 Well, here I am in New York on a holiday. Couldn't get off last summer
 and thought I'd run away just before the holidays. Been here a week and
 going back tomorrow. Hoped I might run across you. I feel like a man out
-of a strait-jacket. I tell you this being a minister today is---
-is---well, it's a hard job."
+of a strait-jacket. I tell you this being a minister today is---is---well, it's a hard job."
 
 "My experience is," said Matthew, "that life at best is no cinch."
 
@@ -2748,16 +2756,18 @@ celebration in Chicago.
 "I know. But watch. The Klan is planning a comeback. It has suffered
 severe reverses in the South and in the East; I'll bet a dollar they are
 going to soft-pedal Rome and Jewry and concentrate on the new hatred and
-fear of the darker races in the North and in Europe. That's what this
-meeting means." The minister frowned and read on ... Klansmen from
+fear of the darker races in the North and in Europe. That's what this meeting means."
+
+The minister frowned and read on.... Klansmen from
 the whole country will meet there. The grand officers and Southern
 members will go from headquarters at Atlanta on a luxurious special
 train and meet other Klansmen and foreign guests in Chicago; there they
 will discuss the repeal of the Fifteenth Amendment, and prepare for a
 great meeting on the Rising Tide of Color, to be called later in Europe.
 
-"And we sit silent and motionless," said the minister. "That's it; not
-only injustice, oppression, insult, a lynching now and then---but they
+"And we sit silent and motionless," said the minister.
+
+"That's it; not only injustice, oppression, insult, a lynching now and then---but they
 rub it in, they openly flout us. Is there any group on earth, but us,
 who would lie down to it?"
 
@@ -2772,10 +2782,12 @@ against us."
 
 "Suppose Negroes should blow up that convention or that fine de luxe
 Special and say by this bloody gesture that they didn't propose to stand
-for this sort of thing any longer?" The minister quailed. "But what
+for this sort of thing any longer?"
+
+The minister quailed. "But what
 good? What good? Murder, and murder mainly of the innocent; revenge,
 hatred, and a million 'I told you so's.' 'The Negro is a menace to this
-land!' " 
+land!'" 
 
 "Yes, yes, all that; but not simply that. Fear; the hushing of
 loose slander and insult; the curbing of easy proposals to deprive us of
@@ -2899,8 +2911,9 @@ A man passed his station because the train conductor had not been
 notified of the extra stop. The Pullman conductor placed the blame on
 the porter.
 
-"Damn niggers are good for nothing," said the angry man. Of course
-Matthew was supposed to be a walking encyclopedia of the country they
+"Damn niggers are good for nothing," said the angry man.
+
+Of course Matthew was supposed to be a walking encyclopedia of the country they
 were traversing:
 
 "What town is this?"
@@ -2968,7 +2981,7 @@ as he passed the drawing-room:
 girls on the train---how about that one in Lower 5?" Then outside:
 "Porter, will *you please* make this berth---you've passed it
 repeatedly. These colored men are too
-presuming."---"Water!"---"When do we get to &#11834;?"---"What
+presuming."---"Water!"---"When do we get to ------?"---"What
 station was that?"---"Please hand me my bag."---"How can I get into that
 upper? Haven't you a lower?"---"Where's the conductor?"---"What
 connections can I make?"---"How late are we?"---"When do we change
@@ -3023,7 +3036,7 @@ It was an elaborate account of the coming meeting of the Klan in
 Chicago. Perigua was trembling with excitement. Matthew looked at him
 sharply. Something else was wrong; he looked hungry and wrought up with
 drink or excess. Matthew glanced at the paper. The great Klan Special
-was leaving Atlanta for Chicago three days later at 3:40 in the
+was leaving Atlanta for Chicago three days later at 3.40 in the
 afternoon. Special cars with certain high guests would join them at
 various points and from various cities.
 
@@ -3031,8 +3044,9 @@ various points and from various cities.
 
 Matthew seized him by the shoulders.
 
-"All right," he said, "but first come and have breakfast." Perigua
-hesitated and then morosely yielded. They ate silently and then smoked.
+"All right," he said, "but first come and have breakfast."
+
+Perigua hesitated and then morosely yielded. They ate silently and then smoked.
 
 "Perigua," said Matthew, suddenly, "have you got money to go to
 Chicago?"
@@ -3060,8 +3074,9 @@ sitting in that upper room. Matthew went to his trunk. It was unlocked.
 He was startled. He did not remember leaving it unlocked; he searched
 hurriedly. Everything seemed intact, even his bank book and especially
 the sealed letter at the bottom, hidden among books. Matthew did not
-touch the envelope, but took out his savings bank book, and said: "I'm
-going to give you one hundred and fifty dollars to get
+touch the envelope, but took out his savings bank book, and said:
+
+"I'm going to give you one hundred and fifty dollars to get
 some clothes and go to a good hotel in Chicago. Try the Vincennes---I'll
 write you there."
 
@@ -3088,7 +3103,7 @@ believe this is all for the best and that we remain, with every
 assurance of regard,
 
 ::: letter-signature
-Your Obedient Servants
+Your Obedient Servants.
 :::
 
 :::
@@ -3100,7 +3115,7 @@ heart leapt. The Princess had not deliberately neglected or deserted
 him! She simply had not heard from him and could not find him! He had
 blamed the Princess for her apparent neglect, when in reality she knew
 nothing. He was ashamed of himself. He had yielded to debauchery and
-drunkenness. Well, Jae would atone and get back to his job. Should he
+drunkenness. Well, he would atone and get back to his job. Should he
 write the Princess again? No. The Japanese and Indians were intercepting
 his letters. He started. Perhaps they had given her forged reports and
 sent her home disillusioned. Never mind. Even then, it would be on his
@@ -3145,7 +3160,7 @@ good a porter on such a train as the Klan Special.
 
 "Had a hell of a time. Boys don't want to wait on the Klan. Damned
 nonsense. The Klan don't amount to anything. Chiefly a social stunt and
-gassing for effect. I will put you Car X466 near the end of the train,
+gassing for effect. I will put you on Car X466 near the end of the train,
 between Jimmie's compartment car and the observation coach. You are
 bound to make a pile in tips. So long."
 
@@ -3181,8 +3196,9 @@ dishes.
 all I could make on a 'high yaller' in Harlem; when she heard I wasn't a
 banker, merchant, or doctor, she cut me so clean, I fell in two pieces
 and one landed in Chicago. I met Dolly, and gosh! I couldn't leave her;
-innocent, sweet, and with sense. O boy, but I got some wife! And that
-kid!" Matthew was troubled. Suppose something happened in Chicago or to
+innocent, sweet, and with sense. O boy, but I got some wife! And that kid!"
+
+Matthew was troubled. Suppose something happened in Chicago or to
 this train; to this boy with his soul full of joy, and to this
 sweet-faced little black wife?
 
@@ -3217,7 +3233,9 @@ attention.
 
 "Come on," he said, "there's a flash dame in D who wants too much
 attention; I don't trust her. Her husband, or the man she's with, is up
-ahead, drunk and gambling. Let her wait." In the diner with the other
+ahead, drunk and gambling. Let her wait."
+
+In the diner with the other
 porters, they had a gay time. Jimmie winked at the steward and soon
 produced a mysterious flask; immediately they were all drinking to "The
 Baby" and listening to some of the choicest of Jimmie's stories.
@@ -3236,8 +3254,9 @@ particularly interested.
 "Be with you in just a minute," said Jimmie. "I must see this poker hand
 through. My God, do you see this flush? Glance at my car as you go
 through and see if it is all right; I'll be back in a jiffy. That fly
-dame will be yelling for something. Her daddy's in here linin' his grave
-with greenbacks." Matthew walked back thinking of Jimmie. That baby!
+dame will be yelling for something. Her daddy's in here linin' his grave with greenbacks."
+
+Matthew walked back thinking of Jimmie. That baby!
 That mother's face! There were, after all, some strangely beautiful
 things in life. He walked through Jimmie's compartment car and saw that
 all was quiet. Just as he was leaving, however, he heard the bell and
@@ -3326,7 +3345,7 @@ Then Perigua said:
 "He didn't have no face."
 
 There rose a shriek in Matthew's throat. It struggled and surged, and
-broke to horrid silence within him. The hot tear burned in his eyes.
+broke to horrid silence within him. The hot tears burned in his eyes.
 Something died in Matthew that day. He put all his savings into the
 little mother's hand and pushed her gently out the door.
 
@@ -3471,13 +3490,13 @@ It was as Perigua said. Matthew almost staggered out of the house, with
 tears in his eyes.
 
 "I don't care," he cried to Perigua. "We'll strike anyhow. The men will
-stick, I know. Let the scabs come---they'll get one beating! "
+stick, I know. Let the scabs come---they'll get one beating!"
 
 "Piffle! They'll never strike. Not a man will budge when they hear of
 that bunch waiting for their jobs, and they'll hear of it before they
 are well out of Chicago. Uncle George will see to that."
 
-"But what can we do, Perigua?" We must do something---God! We *must!*"
+"But what can we do, Perigua? We must do something---God! We *must!*"
 
 "Sure. Listen. Two can play at double-crossing. I brought Green news of
 the strike---"
@@ -3487,7 +3506,7 @@ the strike---"
 "Yes---he heard it from a dozen others. And then, for full measure, I
 lied about how Chicago Negroes planned a riot as the Klan left. He
 swallowed both tales and gave me a thousand dollars to push both schemes
-along; then he tipped oh the Pullman Company and the police."
+along; then he tipped off the Pullman Company and the police."
 
 "But it wasn't true about the riot?"
 
@@ -3508,8 +3527,7 @@ hand.
 Perigua glared. "I will tell you. I'm taking the next train south," he
 said with blazing eyes. Matthew stared.
 
-"But---" he expostulated. "The Klan train will not arrive for two hours
-yeti"
+"But---" he expostulated. "The Klan train will not arrive for two hours yet!"
 
 "I shall need those hours," said Perigua.
 
@@ -3523,7 +3541,9 @@ Matthew gripped Perigua's arm with his own nervous, shaking fingers.
 
 Perigua faced him, speaking slowly and distinctly: "I used to run on
 this route from Chicago to Florida through Cumberland Gap. Did you see
-the Gap when you came up?" Matthew shook his head.
+the Gap when you came up?"
+
+Matthew shook his head.
 
 "Well, you come down the valley from Winchester and Richmond and rush
 into the hills; suddenly you meet the mountains, and diving through one
@@ -3557,8 +3577,11 @@ that trestle, and I am going to hell with it."
 
 They looked each other straight in the eye.
 
-"What are you going to do about it?" whispered Perigua. Matthew
-hesitated. "Nothing---" he answered slowly. Perigua approached Matthew,
+"What are you going to do about it?" whispered Perigua.
+
+Matthew hesitated. "Nothing---" he answered slowly.
+
+Perigua approached Matthew,
 and there was danger in his eyes.
 
 "You'll peach?" he whispered.
@@ -3703,7 +3726,7 @@ In the first miles of the journey toward Winchester, Matthew was grim;
 cold and clear ran his thoughts.
 
 ::: poetry
-Selig der, den Er in Siegesglänze findet
+Selig der, den Er in Siegesglänze findet.
 :::
 
 He was going out in triumph. He was dying for Death. The world would
@@ -3768,7 +3791,7 @@ He collected his few pairs of shoes and set them carefully down before
 him, arranging them mechanically; he smiled---the shoes of the
 dead---and he strangled as he smiled; strong, big, expensive brogans;
 soft, sleek, slim calf; patent leather pumps with gaitered sides;
-slippers of gray suede.
+slippers of gray suède.
 
 Slowly he got out his shoe brushes, and then paused. His heart throbbed
 unmercifully and then was cold and still. It was ten o'clock. He put out
@@ -4018,8 +4041,9 @@ fine paths. I was so mistaken. I had thought of you as a nation of
 outcasts to be hurled forward as shock troops, but you are a nation of
 modern people. You surely will not follow Perigua?"
 
-"No," he said quietly, "I will not. But let me tell you---" Then she
-rose quietly and moved toward him. "And---Perigua must be---betrayed?"
+"No," he said quietly, "I will not. But let me tell you---"
+
+Then she rose quietly and moved toward him. "And---Perigua must be---betrayed?"
 
 "Never."
 
@@ -4044,7 +4068,9 @@ said nervously, for it had been a hard trip. "Come with me." Matthew
 followed.
 
 They stepped in on the conductor in an empty compartment, where he was
-burrowing in a pile of tickets and stubs. "Mr. Gray, the porter has a
+burrowing in a pile of tickets and stubs.
+
+"Mr. Gray, the porter has a
 story for you."
 
 "Spit it out---and hurry up," growled the conductor. The train flew on,
@@ -4119,7 +4145,9 @@ brush the clothes.
 
 The sweat poured off him, but he worked swiftly. When they stopped in
 the depot, he was at the step in coat and cap, wooden, deferential:
-"Thank you, sir. All right here, Cap." They moved out for the swift
+"Thank you, sir. All right here, Cap."
+
+They moved out for the swift
 three-hour run to Atlanta. He finished the other berths, brushed more
 passengers, stowed dirty linen, swept, dusted, and guided passengers to
 the dining-car attached at Knoxville.
@@ -4146,7 +4174,9 @@ Matthew faltered but an instant and then walked steadily on. He entered
 the room. The conductor was there, the two quiet men, and a grave-faced
 stranger. And then came the Princess, the Japanese, and several other
 guests. They all sat, but Matthew stood silent, his uniform spotless,
-his head up. One of the strangers spoke.
+his head up.
+
+One of the strangers spoke.
 
 "Your name is---"
 
@@ -4275,7 +4305,7 @@ The inquisitor turned back to Matthew.
 
 "Who told you of this wreck?"
 
-"I will not tell.
+"I will not tell."
 
 "Why not?"
 
@@ -4296,7 +4326,7 @@ And then like sudden thunder came the low, clear voice of the Princess:
 
 Circuit Judge Windom, presiding over the criminal court of Cook County,
 Illinois, sat in his chambers with a frown on his face. Beside him sat
-his son, the gifted young medical student, home from the holidays.
+his son, the gifted young medical student, home for the holidays.
 
 "Certainly I remember Towns," said the younger man. "He was a fine
 fellow---first-rate brains, fine athlete, and a gentleman. If it had not
@@ -4678,7 +4708,7 @@ Towns was No. 1,277.
 ::: small-break
 :::
 
-Winter. Winter, jail and death. Winter, three winters long, with, only
+Winter. Winter, jail and death. Winter, three winters long, with only
 the green of two little springs and the crimson of two short autumns;
 but ever with hard, cold winter in triumph over all. Cold streets and
 hard faces; white death in a white world; but underneath the ice, fire
@@ -4700,7 +4730,7 @@ Scott's office in a brown study.
 Sara Andrews was thin, small, well tailored. Only at second glance would
 you notice that she was "colored." She was not beautiful, but she gave
 an impression of cleanliness, order, cold, clean hardness, and unusual
-efficiency. She wore a black crepe dress, with crisp white organdie
+efficiency. She wore a black crêpe dress, with crisp white organdie
 collar and cuffs, chiffon hose, and short-trimmed hair. Altogether she
 was pleasing but a trifle disconcerting to look at. Men always turned to
 gaze at her, but they did not attempt to flirt---at least not more than
@@ -4775,8 +4805,7 @@ bosses, setting one against the other, got the advantage. It was at this
 stage of the game that Sara Andrews joined Sammy's staff.
 
 When Sara Andrews applied to the Honorable Sammy for work, he hired her
-on the spot because she looked unusually ornamental in her immaculate
-crepe dress, white silk hose, and short-trimmed hair. She had
+on the spot because she looked unusually ornamental in her immaculate crêpe dress, white silk hose, and short-trimmed hair. She had
 intelligent, straight gray eyes, too, and Sammy liked both intelligence
 and gray eyes. Moreover, she could "pass" for white---a decided
 advantage on errands and interviews.
@@ -4813,8 +4842,9 @@ she was a real stenographer. He did not have to dictate letters, which
 had always been a difficult task. He just talked with Sara and signed
 what she brought him a few minutes later.
 
-"And believe me," said Sammy, "she writes some letter!" Indeed Sara
-brought new impetus and methods into Sammy's business. When that kiss
+"And believe me," said Sammy, "she writes some letter!"
+
+Indeed Sara brought new impetus and methods into Sammy's business. When that kiss
 failed, Sammy was afraid he had got hold of a mere prude and was
 resolved to shift her as soon as possible. Then came her letter-writing
 and finally her advice. She listened beautifully, and Sammy loved to
@@ -4869,7 +4899,9 @@ and indicated clearly just what she wanted.
 Then for a while Sammy half made up his mind to marry her, and he was
 about sure she would accept. But he was a little afraid. She was too
 cold and hard. He had no mind to embrace a cake of ice even if it was
-well groomed and sleek. "No," said Sammy to himself and to his friends
+well groomed and sleek.
+
+"No," said Sammy to himself and to his friends
 and even to Sara in his expansive moments, after a good cocktail, "no, I'm not
 a marrying man."
 
@@ -4908,8 +4940,9 @@ Sara smiled coolly and continued:
 
 Sammy frowned. "Better not touch it," he said. "Bolsheviks are
 unpopular, especially with railroads. And when it comes to niggers
-blowing up white folks---well, my advice is, drop it!" So the matter
-dropped for a week. Then Sara quietly returned to it: "Listen,
+blowing up white folks---well, my advice is, drop it!"
+
+So the matter dropped for a week. Then Sara quietly returned to it: "Listen,
 Sammy"---Sara was quite informal when they were alone in the
 sanctum---"I think I see a scoop." Sammy listened. "This Matthew
 Towns---"
@@ -4930,7 +4963,9 @@ intelligent, educated, plucky."
 "Humph!" said Sammy, lighting his third cigar.
 
 "He is a man that would never forget a service. With such a man added to
-your machine you might land in Congress." Sammy laid his cigar down and
+your machine you might land in Congress."
+
+Sammy laid his cigar down and
 sat up.
 
 "I keep telling you, Sammy, you've got to be something more than the
@@ -5029,7 +5064,7 @@ Chicago to this woman, Mrs. Therwald."
 ## II
 
 It was a lovely February day as Sara walked down Sixteenth Street,
-Washington---clear cool, with silvery sunshine. Sara was appropriately
+Washington---clear, cool, with silvery sunshine. Sara was appropriately
 garbed in a squirrel coat and hat, pearl-gray hose, and gray suede
 slippers. Her gloves matched her eyes, and her manner was sedate. She
 walked down to Pennsylvania Avenue, looked at the White House casually,
@@ -5275,8 +5310,9 @@ But Sammy, egged on by Sara, had insisted.
 
 "All right, I'll try it. But look here, nothing else. If I pull
 this pardon through, that five thousand dollars I promised for the
-campaign is off. I can't milk the railroads for both." Sammy had
-hesitated and consulted Sara.
+campaign is off. I can't milk the railroads for both."
+
+Sammy had hesitated and consulted Sara.
 
 "Five thousand dollars is five thousand dollars."
 
@@ -5350,7 +5386,7 @@ matter-of-fact tones.
 back. I worked as a porter, and I tried to be a good porter. And all the
 time I wanted to help---to do a great thing for freedom and strike a
 great blow. I met a man. He was a fanatic; he was sinking into sin, and
-worse, he was planning a terrible deed, I sensed it and tried to
+worse, he was planning a terrible deed. I sensed it and tried to
 dissuade him from it. I pointed out its impossibility and futility. But
 he cursed me for a coward and went on. I could have run away; I could
 have betrayed him. I did instead an awful thing---an awful deed which
@@ -5466,7 +5502,7 @@ charity for the old women whose sons and daughters had wandered off;
 help and a physician for the sick and those who had fallen and broken
 hip or leg or had been run over by automobile trucks; shoes and old
 clothes for school children, bail for criminals; drinks for tramps; rent
-for the dance hall; food for the wildeyed wastrels; and always, jobs,
+for the dance hall; food for the wild-eyed wastrels; and always, jobs,
 jobs, jobs for the workers.
 
 When the new colored grocery was started, Matthew had to corral its
@@ -5478,7 +5514,7 @@ helped professional men to get off jury duty. He sent young girls home
 and found older girls in places worse than home. He did not judge; he
 did not praise or condemn. He accepted what he saw.
 
-Always, in the midst of this he was organizing and coraling his voters.
+Always, in the midst of this he was organizing and corraling his voters.
 He knew the voting strength of his district to a man. Nine-tenths of
 them would do exactly as he said. He did not need to talk to them---a
 few words and a sign. Orators came to his corners and vociferated and
@@ -5572,7 +5608,7 @@ he'd be a highbrow and start out reforming. Damned if he ain't the best
 worker I ever had."
 
 "Yes, he'll do for the legislature," said Sara. Sammy scowled.
-That was like Sara. Whenever he yielded an inch, off she skipped withan ell.
+That was like Sara. Whenever he yielded an inch, off she skipped with an ell.
 
 "Slow, slow," he said frowning; "we can't push a new man and a jailbird
 too fast."
@@ -5605,6 +5641,9 @@ Sammy's jaw dropped. He stared at the bills in his hand and at the door.
 a little more and do the glad hand act!"
 
 "Do you want the earth?" asked Sara.
+
+::: small-break
+:::
 
 It was Christmas time, 1924, when Matthew came back to Virginia after
 five years of absence. Winter had hardly begun, and the soft glow of
@@ -5743,12 +5782,13 @@ Scott."
 
 Sammy swore. "If I ditch him, I'll lose this district."
 
-"With a strong nomination there's a chance," said Matthew. Sara glanced
-at him and added: "Especially if I organize the women."
+"With a strong nomination there's a chance," said Matthew.
 
-Sammy tore at his hair: "Don't touch&rsquo;em," he cried. "Let&rsquo;em alone! My
+Sara glanced at him and added: "Especially if I organize the women."
+
+Sammy tore at his hair: "Don't touch &rsquo;em," he cried. "Let &rsquo;em alone! My
 God! What'd I do with a bunch of skirts
-dippin' in? Ain't we got&rsquo;em gagged like they ought to be? What's the 
+dippin' in? Ain't we got &rsquo;em gagged like they ought to be? What's the 
 matter with the State Colored Women's Republican Clubs? And the Cook 
 County organization, with their chairman sitting in on the County 
 Central and women on each ward committee?"
@@ -5766,7 +5806,7 @@ to tell them soon. Why not us? And see that they vote right?"
 for a stand on the street-car situation and new working-women laws,"
 added Matthew.
 
-Sammy brooded. "I don't like it. It's dangerous. Once give&rsquo;em real
+Sammy brooded. "I don't like it. It's dangerous. Once give &rsquo;em real
 power, and who can hold them?"
 
 "I can."
@@ -5789,7 +5829,7 @@ industry, his cleanliness, his quiet philosophy of life. Once he tried a
 pipe of opium there, but it frightened him. He saw a Vision.
 
 Tonight the Chinaman was "velly glad" to see him. Had been watching for
-him several days---had "a fiend" who knew him. Matthew looked about
+him several days---had "a flend" who knew him. Matthew looked about
 curiously, and there in the door stood his young Chinese friend of
 Berlin. Several times in his life---oh, many many times, that dinner
 scene had returned vividly to his imagination, but never so vividly as
@@ -5807,7 +5847,9 @@ hell.
 home to China, but I heard you were here, and I had to wait to see you.
 How---"
 
-But Matthew interrupted hastily, "And how is China?" The yellow face
+But Matthew interrupted hastily, "And how is China?"
+
+The yellow face
 glowed. "The great Day dawns," he said. "Freedom begins. Russia is
 helping. We are marching forward. The Revolution is on. To the sea with
 Europe and European slavery! Oh, I am happy."
@@ -5829,7 +5871,7 @@ thousand dollars in two years, and twelve million damn near fainted with
 the effort."
 
 The Chinaman looked sympathetic.
- 
+
 "Ah," he said hesitatingly. "Doesn't it go so well here?" 
 
 "Go? What?"
@@ -5848,7 +5890,7 @@ The Chinaman looked incredulous.
 yourself brought us out of the West that night---that word of faith in
 opportunity for the lowest?"
 
-"Boshi" growled Matthew harshly. "That was pure poppycock. Dog eat dog
+"Bosh!" growled Matthew harshly. "That was pure poppycock. Dog eat dog
 is all I see; I'm through with all that. Well, I'm glad to have seen you
 again. So long, and good-by."
 
@@ -6039,8 +6081,9 @@ conferences. If he himself had been a marrying man---
 but it's gonna take a pot of dough. Oh, well, what of it? You've got the
 inside track."
 
-"Unless Corruthers double-crosses us," said Matthew dryly. "That's where
-the dough comes in. Now see here, I've got a proposition from the
+"Unless Corruthers double-crosses us," said Matthew dryly.
+
+"That's where the dough comes in. Now see here, I've got a proposition from the
 traction crowd. They want to ward off municipal ownership and get a new
 franchise city-wide with consolidation. They're going to offer a
 five-cent car fare and reversion to the city in forty-nine years, and
@@ -6091,8 +6134,8 @@ They suspected him of mawkish sentimentality---a conscience against
 gambling, liquor, and prostitution. Nothing of the sort! He had buried
 all sentiment, down, down, deep down. He was angry at being even
 suspected. Why was he angry? Was it because he felt the surge of that
-old bounding, silly self that once believed and hoped and dreamed---
-that dead soul, turning slowly and twisting in its grave? No, no, not
+old bounding, silly self that once believed and hoped and
+dreamed---that dead soul, turning slowly and twisting in its grave? No, no, not
 that---never. He simply meant to warn Sammy that a district too wide
 open defeated itself and invited outside interference; it cut off
 political graft; gamblers were cheating gamblers; the liquor on sale was
@@ -6166,7 +6209,7 @@ in a dark corner of the library.
 
 The nomination went through smoothly. The "election of Mr. Matthew
 Towns, the rising young colored politician whose romantic history we all
-know" (thus *The Conservator)* followed in due and unhindered course,
+know" (thus *The Conservator*) followed in due and unhindered course,
 despite the efforts of Corruthers to knife him.
 
 So in June came the wedding. It was a splendid affair. Sara's choice of
@@ -6199,7 +6242,7 @@ fat husband,
 a successful physician. They both beamed. They quite approved of 
 Matthew now.
 
-"Tis thy marriage morning, shining in the sun," yelled the choir, with
+"&rsquo;Tis thy marriage morning, shining in the sun," yelled the choir, with
 invincible determination. The bridal pair stepped into the new
 Studebaker with a hired chauffeur and glided away. Matthew looked down
 at his slim white bride. A tenderness and pity swept over him. He
@@ -6271,8 +6314,7 @@ in the ocean.
 I'm dead," he burst out bitterly.
 
 Sara let it go. "Oh, I don't really mind," she said, "only I've never
-been there, and I sort of wanted to see what it's like. Never mind, well
-go somewhere else." But they didn't; they stayed in Chicago.
+been there, and I sort of wanted to see what it's like. Never mind, we'll go somewhere else." But they didn't; they stayed in Chicago.
 
 So now he was a member of the legislature and in Springfield. The
 politicians came and went. The climbers avoided Matthew. Colored
@@ -6479,7 +6521,7 @@ your people," he said.
 
 "When I was in the United States twenty years ago---" (So he had been
 here twenty years ago and interested in Negroes!)---"you were
-politically negligible. Today in cities and! states you have a voice."
+politically negligible. Today in cities and states you have a voice."
 
 Matthew was silent.
 
@@ -6549,7 +6591,7 @@ Matthew threw himself on the couch with an oath, and through his
 unwilling head tramped all the old pageant of empire with black and
 brown and yellow leaders marching ahead.
 
-## XV
+## XIII
 
 Matthew was gray with wrath. Sara was quiet and unmoved.
 
@@ -6585,7 +6627,7 @@ exclusiveness, to see that no real person of power or influence in
 colored Chicago was altogether slighted, so that, at least once or twice
 a year, one met everybody.
 
-The result was an astonishing melange that drove Matthew nearly crazy.
+The result was an astonishing mélange that drove Matthew nearly crazy.
 He could have picked a dozen delightful companions---some
 educated---some derelicts---students---politicians---but all human,
 delightful, fine, with whom a quiet evening would have been a pleasure.
@@ -7122,7 +7164,9 @@ worth trying. She did not see how she could avoid a trial.
 
 "Matthew," she said that night, "I want you to come with me Tuesday and
 explain frankly to a committee of the Women's City Club your attitude on
-the super-power projects." Matthew stared: "And how shall I explain my
+the super-power projects."
+
+Matthew stared: "And how shall I explain my
 vote?"
 
 "By telling the truth. Then I'll say a word."
@@ -7469,7 +7513,7 @@ States is impossible on account of the Solid South. They are a dead
 weight and handicap to all political reform. They have but one 
 shibboleth, and that is the Negro."
 
-"Yes," said Mr. Cadwalader, "and the Democrats play their usual role in
+"Yes," said Mr. Cadwalader, "and the Democrats play their usual rôle in
 this campaign. Their positive policies are exactly the same as the
 Republicans'. They, of course, have no chance of winning in this
 political district, unless the Republicans split. Now with Towns'
@@ -7668,7 +7712,7 @@ Sammy glowered after him.
 "Royal Highness! Hell!" said Corruthers. "And see all the time wasted on
 that guy. We ought to have asked him straight for money."
 
-"Locks like a mare's nest," said Sammy, "but my rule is to try
+"Looks like a mare's nest," said Sammy, "but my rule is to try
 everything. Well, enough of that. Now my plan is to see what we can do
 to split the Progressives and this Farmer-Labor bunch, which is
 promising to support Towns. I know Sara's game; she's playing both ends
@@ -7837,7 +7881,9 @@ health is excellent."
 "Frankly, Mr. Graham---suppose that Congressman Doolittle should die
 before the primary election."
 
-"We'd be in a hell of a muddle," blurted out Mr. Graham. "You would,"
+"We'd be in a hell of a muddle," blurted out Mr. Graham.
+
+"You would,"
 said Sara. "You could hardly nominate Sammy, because Sammy is very
 unpopular just now among colored voters."
 
@@ -8053,8 +8099,7 @@ Sammy edged in and sat down. Pretty soon the speakers gathered on the
 stage---the young colored man whom he had met, another colored man whom
 he did not at first recognize, and several white organizers and
 delegates. There were long speeches and demands and fiery threats, but
-Sammy waited
-because be wanted to talk to that young fellow again. When the meeting 
+Sammy waited because he wanted to talk to that young fellow again. When the meeting 
 was over, the young man came down accompanied by the other colored 
 man, and Sammy noted with a start that it was the Indian with whom he 
 had had conference concerning Matthew. Sammy was puzzled.
@@ -8100,8 +8145,9 @@ grinned. She dusted a chair, arranged her skirt
 and tilted her hat properly, looking into the mirror opposite. Sammy 
 waited and lighted another cigar.
 
-"Sammy, I came to suggest that we join forces again." Sammy looked
-innocent, but did some quick calculations. Aha! he knew that combination
+"Sammy, I came to suggest that we join forces again."
+
+Sammy looked innocent, but did some quick calculations. Aha! he knew that combination
 wouldn't last. Wonder what broke first?
 
 "Well, I don't know," he drawled finally. "You broke it up yourself, you
@@ -8144,8 +8190,9 @@ The chairman had sneered in his confusion: "Negroes don't bolt."
 "Not usually," Sara replied, "but they may this time. In fact," she
 said, "I think they will."
 
-In his own mind the chairman was afraid she was right. "Why not nominate
-Towns?" she asked.
+In his own mind the chairman was afraid she was right.
+
+"Why not nominate Towns?" she asked.
 
 "Well," said the chairman, sparring for time, "first there is Sammy; and
 secondly, there is the question as to what Towns will do in Congress."
@@ -8189,9 +8236,9 @@ fund."
 "True,"
 answered Sara, "and naturally somebody has got to pay for not stopping
 Graham, and that somebody is you. Still," she said, "the price need not
-be prohibitive. After Matthew has had a term in Congress, why not Sammy
-Scott?" Sammy smiled wryly. 
+be prohibitive. After Matthew has had a term in Congress, why not Sammy Scott?"
 
+Sammy smiled wryly.
 "All right," said Sammy. "I'm set. Now what
 are we going to do?"
 
@@ -8606,7 +8653,9 @@ and personalities that she had come to probe. The flat demands therefore
 seemed to her outrageous, revolutionary.
 
 "Overthrow capital? What do you mean?" she said. "Do you want to stop
-industry entirely and go back to barbarism?" Then all talked at once in
+industry entirely and go back to barbarism?"
+
+Then all talked at once in
 that little crowded room, and she did not pretend to understand:
 
 "What's Towns going to do for municipal ownership of public services?
@@ -8702,7 +8751,6 @@ nerves quivered if what she did was not noticed. Really, down in her
 heart, she was sorry for Matthew. He seemed curiously weak and sensitive
 in the places where he should not have been; she herself was furious if
 sympathy or sorrow seeped through her armor.
-
 She was ashamed of it. All sympathy, all yielding, all softness, 
 filled her with shame. She hardened herself against it. Tonight she 
 looked upon as a step in her great triumph.
@@ -8748,7 +8796,7 @@ behind the ferns, and it was to play
 now and then while the company was gathering and afterward while they 
 were eating. There were cigarettes and punch, and as Mr. Corruthers 
 soon discovered, there were two kinds of punch. In the main reception 
-room were soft chairs and a big couch, while thick portieres closed 
+room were soft chairs and a big couch, while thick portières closed 
 off the dining-room and the entrance hall. To the right was the door 
 to the little library, and here Matthew held his interviews, the door 
 standing ajar.
@@ -8757,7 +8805,7 @@ Matthew sat beside a little table in a straight chair. There were pens,
 blotters, and writing materials, and all over, soft reflected lights.
 Sara and Sammy had general charge, and both were in their element. The
 company gathered rather promptly. Sara stood in the main parlor before
-the portieres that veiled the dining-room, where she could receive the
+the portières that veiled the dining-room, where she could receive the
 guests, entertain them, and send them to consultation with Matthew.
 Sammy stood between the hall and the reception room where he could
 welcome the guests, overlook the assembly, and keep his eye on
@@ -8858,12 +8906,12 @@ done while Sara had been arranging carefully and not too obviously the
 personal conferences with Matthew. Well, it was all over.
 
 Then he noticed Corruthers beckoning to him furtively from the
-half-raised portieres that led to the hall. He looked about. Various
+half-raised portières that led to the hall. He looked about. Various
 members of the colored group were talking with the whites, and Matthew
 had emerged from the little library and seemed to be having a pleasant
 chat with the minister. Sammy slipped out.
 
-"Say" said Corruthers, "that Labor delegation is here and they want to
+"Say," said Corruthers, "that Labor delegation is here and they want to
 come in."
 
 Sammy pricked up his ears.
@@ -8901,13 +8949,15 @@ speak.
 sauntered over to Matthew. "Matthew, dear, some of the Bolsheviks are
 here and want to talk to you. I have had them taken from the hall
 directly to the library. You can close the door. They will probably feel
-more at ease then." Matthew rose and said a little impatiently: "Why not
+more at ease then."
+
+Matthew rose and said a little impatiently: "Why not
 have them in here?"
 
 "They preferred the smaller room," said Sara. "They are not
 exactly---dressed for an evening function."
 
-And then, turning, she ordered the portieres which concealed the
+And then, turning, she ordered the portières which concealed the
 dining-room to be thrown open, and as Matthew stepped into the small
 library, the blaze of Sara's supper fell upon the company in the
 reception room.
@@ -9055,8 +9105,9 @@ lips met.
 
 "Kautilya," he sobbed. "Princess of India."
 
-"Matthew," she answered, in a small frightened whisper. There was a
-silence as of a thousand years, a silence while again he found her lips
+"Matthew," she answered, in a small frightened whisper.
+
+There was a silence as of a thousand years, a silence while again he found her lips
 and kept them, and his arms crept along the frail, long length of her
 body, and he cried as he whispered in her ears. Perhaps some murmur from
 the further rooms came to them, for suddenly they started apart. She
@@ -9128,7 +9179,9 @@ cries, across the silver and crystal of the service:
 
 (A married man and a slut from the streets!)
 
-"Have mercy, have mercy upon us!" whispered the woman. The company
+"Have mercy, have mercy upon us!" whispered the woman.
+
+The company
 surged to its feet with hiss and oath.
 
 Sara, white to the lips, her hard-clenched hand crushing the fragile
@@ -9240,7 +9293,6 @@ had it acted with such incalculable and utter disregard of all rules and
 wise saws. That a man should cheat, lie, steal, and seduce women, was to
 Sammy's mind almost normal; that he should tell the truth, give away his
 money, and stick by his wife was also at times probable.
-
 These things happened. He'd seen them done. But that a man with 
 everything should choose nothing: that a man with high office in his 
 grasp, money ready to pour into his pocket, a home like this, and both 
@@ -9274,7 +9326,9 @@ a common slut stealing decent women's husbands. Oh---"
 
 Sammy touched her hesitatingly on the shoulder and pleaded:
 
-"Don't crack, kid. Stand the gaff. I'll see you through." But she shrank
+"Don't crack, kid. Stand the gaff. I'll see you through."
+
+But she shrank
 away from him and screamed:
 
 "Get out, don't touch me. Oh, damn him, damn him! I wish I could
@@ -9285,6 +9339,9 @@ and scattering her jewels, drawing her knees up
 tight and gripping them with twitching hands, burying her hair, her head
 and streaming eyes, in the crimson carpet, and rolling and shaking and
 struggling with strangling sobs.
+
+::: small-break
+:::
 
 While without gray mists lay thin upon a pale and purple city. Through
 them, like cold, wet tears dripped the slow brown rain. The muffled roar
@@ -9373,8 +9430,9 @@ hard sidewalks and white bones of the dead. Listen, God's darling, to
 the singing of the rain; hear the dawn coming afar and see the white
 wings of the mist, how they beat about us."
 
-And so they had come home and slept in his attic nest. Slowly Matthew
-lifted himself, arranged the golden glory of the Chinese rug again
+And so they had come home and slept in his attic nest.
+
+Slowly Matthew lifted himself, arranged the golden glory of the Chinese rug again
 around her, tucking in her little feet and drawing it close at the side.
 Noiselessly he slipped to the
 fireplace and made the golden flames hiss and sputter and swirl up to
@@ -9426,7 +9484,7 @@ and butter and cream. There was an orange in halves and a little yellow
 rosebud. She laughed in the sheer delight of it all, and held him long
 and close before they turned to their eating. The morning sun poured in.
 
-The music was changed to that largo of Dvorak built on the echoing pain
+The music was changed to that largo of Dvorák built on the echoing pain
 of the Negro folksong, which is printed on the other side of the Victor
 record. Matthew would not let her stir, and after a while from the
 kitchen came a brave splashing of dishes and a song. He came back soon,
@@ -9475,7 +9533,7 @@ Matthew sang. Kautilya whispered:
 life. From clouds I came suddenly down to earth. I knew the fault was
 mine and the sacrifice yours. I left the country according to my promise
 to the government. But it was easy to engineer my quick return from
-London in a Curiard second cabin, without my title or real name.
+London in a Cunard second cabin, without my title or real name.
 
 "And then came what I shall always know to have been the greatest thing
 in my life. I saw your mother. No faith nor religion, Matthew, ever
@@ -9550,7 +9608,6 @@ factory, sitting cramped at a long bench, stripping the soft fragrant
 tobacco leaf from those rough stems. It was not in itself hard work, but
 the close air, the cramped position, the endless monotony, made me at
 times want to scream.
-
 And there were the people about me: some good and broken; some harsh, 
 hard, and wild. Leering men, loud-mouthed women. I stayed there three 
 endless months until it seemed to me that every delicate thought and 
@@ -9591,9 +9648,7 @@ a non-union shop and I worked in a basement that stank of glue and
 waste, ten and twelve hours a day for six dollars a week. It was sweated
 labor of the lowest type, and I was aghast. Then the workers tried to
 organize---there was a strike. I was beaten and jailed for picketing,
-but
- 
-I did not care. That which was begun as a game and source of 
+but I did not care. That which was begun as a game and source of 
 experience to me became suddenly real life. I became an agent, 
 organizer, and officer of the union. I knew my fellow laborers, in 
 home and on street, in factory and restaurant. I studied the industry 
@@ -9735,7 +9790,7 @@ both had knapsacks and knickerbockers, and shoulder to shoulder, hand in
 hand, and singing
 low snatches of song, they hurried through Jackson Park. It was such a 
 morning as when the world began: soft with breezes, warm yet cold, 
-brilliant with the sun, and still dripping with the memory sweet, 
+brilliant with the sun, and still dripping with the memory of sweet,
 clean rain. There was no dust---no noise, no movement. Almost were 
 the great brown earth and heavy, terrible city, still. Singing, 
 quivering, tense with awful happiness, they went through the world. 
@@ -9875,7 +9930,7 @@ we were married in the high hills facing the wide glory of the
 Himalayas; the drums boomed and the soldiers marched; the elephants
 paraded and the rajahs bowed before me and I was crowned and married,
 her Royal Highness, the Maharanee of Bwodpur and Sindrabad. There was, I
-believe, some dispute about this 'royal' but father was obdurate."
+believe, some dispute about this 'royal,' but father was obdurate."
 
 "You mean that you were really a wife, while yet a child?" asked
 Matthew.
@@ -10265,7 +10320,7 @@ a club for chaotic China; a pledge for future and wider empire.'
 
 "'But you'll only be her consort.'
 
-"'I shall, be Maharajah in my own right. The India Office has seen to
+"'I shall be Maharajah in my own right. The India Office has seen to
 that. I can even divorce her if I will, and I can name my own successor.
 Depend upon it, he'll be white.' 
 
@@ -10287,7 +10342,7 @@ speeded my guests, and let the Captain kiss my hand in farewell. He
 paused and lingered a bit over it and came as near looking perturbed as
 I ever saw him; he was not sure how much I had overheard; but I bit
 blood from my lips and looked at him serenely. The next day
-I left for London and India to prepare for the intra-imperial and
+I left for London and India to prepare for the intra-Imperial and
 inter-racial wedding."
 
 Matthew and Kautilya had long been walking through the night lights of
@@ -10360,7 +10415,7 @@ see?"
 Sammy arose, pulled down his cuffs, straightened his tie, and lit a new,
 long, black cigar.
 
-"Well---so long!" he said, teetering a moment on heel and toe, Then he
+"Well---so long!" he said, teetering a moment on heel and toe. Then he
 leered archly at Kautilya, winked at Matthew, and was gone.
 
 For a minute the two stood silently gripping each other close and saying
@@ -10394,7 +10449,7 @@ trenches I had met a new India---fierce, young, insurgent souls
 irreverent toward royalty and white Europe, preaching independence and
 self-rule for India. They affronted and scared and yet attracted me.
 They were different from the Indians I knew and more in some respects
-like the young Europeans I had learned to known Yet they were never
+like the young Europeans I had learned to know. Yet they were never
 European. I sensed in them revolution---the change long due in Asia. I
 had one or two addresses, and in London I sought out some of the men
 whom I had nursed and helped for a month. They knew nothing of my rank
@@ -10577,7 +10632,7 @@ by old Skutari and its vast city of the dead; down by a slow and winding
 railway, three hundred and fifty miles westward to Angora. There I sat
 at the feet of Kemal and heard his plans. Thence overland by slow and
 devious ways I came through Asia Minor and Syria. Down by the Kizilirmak
-and the great blue waters of the Tuz Tcholli Gol; over to Kaisapieh and
+and the great blue waters of the Tuz Tcholli Gol; over to Kaisarieh and
 through the dark passes of the Anti-Taurus; then skirting the shining
 Mediterranean, I saw French Syria at Aleppo, Hamah, and Damascus; I saw
 Zion and the new Jerusalem and came into the ancient valley of the Nile
@@ -10589,7 +10644,7 @@ that was and is to be."
 "It was a mighty revelation, and it culminated fittingly in Egypt, where
 in a great hall of the old university hung with rugs to keep out both
 the eavesdropper and the light, the first great congress of the darker
-nations met under the presidency of Zahglul Pasha. We had all gathered
+nations met under the presidency of Zaghlul Pasha. We had all gathered
 slowly and unobtrusively as tourists, business men, religious leaders,
 students, and beggars, and we met unnoticed in a city where color of
 skin is nothing to comment on and where strangers are all too common. We
@@ -10718,7 +10773,7 @@ Indian dish for supper and singing softly.
 Matthew was still thinking with astonishment, "The crown jewels of
 Bwodpur---a million dollars!"
 
-## VX
+## VI
 
 Sammy was uneasy. He had a telegram from Sara announcing her sudden
 return from New York. She was arriving in the morning. But there was no
@@ -10729,7 +10784,7 @@ remain east until September.
 Sara, after the tragic failure of her long-laid plans, had taken a trip
 to New York. She put on her best clothes and took plenty of funds. She
 wired to the Plaza for a suite of rooms---a sitting-room, bedroom, and
-bath. She arrived in the morning of April io on the Twentieth Century,
+bath. She arrived in the morning of April 10 on the Twentieth Century,
 had a good lunch, and went to a dressmaker whose name and ability she
 had learned. She ordered a half-dozen new gowns. She secured, at the
 hotel, orchestra seats for two good shows---Ziegfeld's Follies and a
@@ -11419,7 +11474,7 @@ just heard the echo of the cry of his woman as it sobbed down to the mud
 underneath the ground. Yes, it is War, eternal War from the beginning to
 the end. We plumb the entrails of the earth.
 
-"The earth below the city is full of secret thirtgs. Voices are there
+"The earth below the city is full of secret things. Voices are there
 calling day and night from everywhere to everybody. I did not know
 before the paths they chose, but now I see them whispering over long
 gray bones beneath the streets. Lakes and rivers flow there, pouring
@@ -11835,7 +11890,9 @@ and was showing signs of wear and tear. But Sara was lonesome, and
 between her and Sammy there was a common philosophy, a common humor, and
 a common understanding. Neither quite trusted the other, and yet they
 needed each other. Sara had missed Sammy more than she dared
-acknowledge, while without Sara, Sammy felt one-armed. Sammy continued:
+acknowledge, while without Sara, Sammy felt one-armed.
+
+Sammy continued:
 
 "No, kid. Your lay is still the quiet, injured wife, shut up at home and
 in tears, until after the next election. See? A knockout! Matthew is
@@ -11965,8 +12022,7 @@ a tower, where Muezzins call to God and His world.
 
 "And this world is really much nearer to our world than I had thought.
 This brook dances on to a river fifty miles away---next door only for a
-little Ford truck. And the river winds in stately curve down
-Jamestown-of-the-Slaves. We went down the other day, walking part of the
+little Ford truck. And the river winds in stately curve down to Jamestown-of-the-Slaves. We went down the other day, walking part of the
 way through woods and dells, toward the great highway of the Atlantic.
 Think, Matthew, take your geography and trace it: from Hampton Roads to
 Guiana is a world of colored folk, and a world, men tell me, physically
@@ -12029,7 +12085,7 @@ flowers, poppies and grain, brooks and villages.
 
 "I saw Pisano's Paris; the colors of Matisse raged in my soul, deluging
 all form, unbeautiful with rhythm. I delighted in the luscious dark folk
-of Paul Gaugin, in sun and shade, fruit and sea, palm and totem, and in
+of Paul Gauguin, in sun and shade, fruit and sea, palm and totem, and in
 the color that melts and flows and cries. Then there were the mad
 brown-gray-green lines of Picasso which swerved and melted into strange
 faces, forms, and figures, haunting things like their African prototypes; there was a dark little girl by Derain floating in a field of blue
@@ -12037,7 +12093,7 @@ with a yellow castle, square and old.
 
 "As from a far flight into the unknown I came back to the lovely
 coloring of Brangwyn and Cottet. I discovered the lucent blue water of
-Cezanne, his plunging landscapes and the hard truth of his faces. I saw
+Cézanne, his plunging landscapes and the hard truth of his faces. I saw
 how lovely Mrs. Samari looked to Renoir and vineyards to Van Gogh.
 
 "At the end of the week I emerged half-ashamed, uncertain in judgment,
@@ -12177,17 +12233,16 @@ Anarchy in some faraway heaven.
 "Whether we will or not, some must rule and do for the
 people what they are too weak and silly to do for themselves. They must
 be made to know and feel. It is knowledge and caring that are missing.
-Some know not and care not. Some know and care not. Some care not and
-know. We know and care, but, oh! how and where? I am afraid that only
+Some know not and care not. Some know and care not. Some care and know not. We know and care, but, oh! how and where? I am afraid that only
 great strokes of force---clubs, guns, dynamite in the hands of
 fanatics---that only such Revolution can bring the Day.
 
 "I wish I could see the solution of world misery in a little Virginia
 cottage with vines and flowers. I wish I could share the surging
-happiness which you find there: but I cannot, I am too far from there. I
+happiness which you find there; but I cannot, I am too far from there. I
 am far in miles, and somehow I seem insensibly to grow farther in
 spirit. I agree that America is the place for my work, and if America,
-then Chicago: for Chicago is the epitome of America. New York is a
+then Chicago; for Chicago is the epitome of America. New York is a
 province of England. Virginia, Charleston, and New Orleans are memories,
 farming and industrial hinterlands. California is just beyond the world.
 Chicago is the American world and the modern world, and the worst of it.
@@ -12205,7 +12260,7 @@ murder, all in the day's work. All delicate feeling sinks beneath floods
 of mediocrity. The finer culture is lost, lost; maybe lost forever. Is
 there beauty? Is there God? Is there salvation? Where are the workers so
 rich and powerful as here in America, and where so arid, artificial,
-vapid, so charmed and distracted by the low, crude, gawdy, and vulgar? I
+vapid, so charmed and distracted by the low, crude, gaudy, and vulgar? I
 can only hope that after America has raped this land of its abundant
 wealth, after Africa breaks its chains and Asia awakes from its long
 sleep, in the day when Europe is too weak to fight and scheme and make
@@ -12254,8 +12309,7 @@ Power is no longer there. It is flown. In America your feet are further
 within the secret circle of that power that half-consciously rules the
 world. That is the advantage of America. That is the 
 advantage that your people have had. You are working within. They are 
-standing here in this technical triumph of human power and can use is 
-as a fulcrum to lift earth and seas and stars.
+standing here in this technical triumph of human power and can use it as a fulcrum to lift earth and seas and stars.
 
 "But to be in the center of power is not enough. You must be free and
 able to act. You are not free in Chicago nor New York. But here in
@@ -12372,15 +12426,18 @@ feeling of revulsion and entered that prim and cold atmosphere, that
 hard, sharp 
 grinding of life. He rang the bell. The maid stared, grinned, and fidgeted.
 
-"Yes---she's in---but I don't think---she said never to---" She wanted
-Matthew to push past and go in unannounced, and he meant to, but he
+"Yes---she's in---but I don't think---she said never to---"
+
+She wanted Matthew to push past and go in unannounced, and he meant to, but he
 couldn't. He stood hesitating.
 
 Sara's clear voice came from within:
 
 "Who is it, Eliza?"
 
-"It is Matthew Towns," said Matthew. "I would like---" There were quick
+"It is Matthew Towns," said Matthew. "I would like---"
+
+There were quick
 steps. The maid withdrew. The door banged in his face.
 
 Matthew wrote to Kautilya nothing of this, but only to continue that
@@ -12482,13 +12539,13 @@ I did not look up, but a voice, a rather flat, unusual voice, ordered
 rice. 'Just rice.' Then I looked up at a Chinese woman, and she smiled
 wanly back.
 
-"I prefer,' she said, 'don't you, the cuisine of the Lützower lifer?'
+"'I prefer,' she said, 'don't you, the cuisine of the Lützower Ufer?'
 
 "It was one of our Chinese friends. I was glad and ashamed to see her.
 She seemed to notice nothing---made no comment, asked no awkward
 questions. Principally she talked of China.
 
-"'Oh, China, China, where shall we find leaders! They rise, they fall,
+"&lsquo;Oh, China, China, where shall we find leaders! They rise, they fall,
 they die, they desert. The men who can do, the men of thought and
 knowledge, the men who know technique, the unselfish and farseeing---how
 shall we harness these to the greatest chariot in the world and not have
@@ -12501,7 +12558,7 @@ a step and lift the sodden, smitten mass.
 well. I saw once his golden face alight with the highest ideals, his
 eyes a Heaven-in-Earth. Today, what is he?
 I do not know. Perhaps he does not. Oh, why was it that Sun Yat Sen 
-must die-so soon? But'---she rose from the half-eaten, mushy 
+must die so soon? But'---she rose from the half-eaten, mushy 
 rice---'we must push on always---on!' 
 And then pausing she said, 
 timidly, 'And you, my friend. Are you pushing---on?' 
@@ -12529,7 +12586,7 @@ Sara Towns came in. Mrs. Towns was a quiet and thoroughly adequate
 symphony in gray. She had on a gray tailor-made suit, with plain sheath
 skirt dropping below, but just below, her round knees. There was soft
 gray silk within and beneath the coat. There were gray stockings and
-gray suede shoes and gray chamoisette gloves. The tiny hat was gray, and
+gray suède shoes and gray chamoisette gloves. The tiny hat was gray, and
 pulled down just a trifle sideways so as to show sometimes one and
 sometimes two of her cool gray eyes. She looked very competent and very
 desirable. The Honorable Sammy's eyes sparkled. He liked the way Sara
@@ -12619,8 +12676,7 @@ petition are true."
 
 "I ran away from my wife and lived with another woman. I did this
 because I loved that woman and because I hated the life I was living. I
-shall never go back to that life; but if by any chance Mrs. Towns---my
-wife needs me or anything I can give or do, I am ready to be her husband
+shall never go back to that life; but if by any chance Mrs. Towns---my wife---needs me or anything I can give or do, I am ready to be her husband
 again and to---"
 
 He got no further. Sara had risen from her chair.
@@ -12668,7 +12724,7 @@ deed of sacrifice, he had been cast out like a dog on this side and on
 that. He stared at Kautilya's letter. What had she really wanted? Had
 she wanted Sara to take him back? Would it not have eased her own hard
 path and compensated for that wild deed by which she had rescued his
-soul? Did not ner deed rightly end there with that week in heaven? Was
+soul? Did not her deed rightly end there with that week in heaven? Was
 not his day of utter renunciation at hand? And if one path had failed,
 were there not a thousand others? What would be more simple than walking
 away alone into the world of men, and working silently for the things of
@@ -12713,7 +12769,7 @@ the Maharanee's command.
 
 ::: letter-closing
 
-["B rabat Singh,]{.small-caps}   
+[Brabat Singh,]{.small-caps}   
 Dewan.
 :::
 :::
@@ -12790,7 +12846,9 @@ dawned, Matthew---the Great Plan is on its way."
 Matthew folded the letter slowly. She had summoned him---but to what?
 To love and marriage? No, to work for the Great Cause. There was no word
 of personal reunion. He understood and slowly looked up at the Indian.
-The Indian spoke again: "Sir, with your permission, I have a final
+The Indian spoke again:
+
+"Sir, with your permission, I have a final
 word."
 
 "Proceed."
@@ -13044,7 +13102,7 @@ would not falter, and yet almost---almost he wished the truth otherwise.
 It would have been hard enough to surrender a loved one who wanted to be
 free, but to send away one who clung to him to her own hurt called for
 bitter, bitter courage; and dark and bitter courage stood staunch within
-him as he took cut his watch. Or, perhaps, she too was full of courage
+him as he took out his watch. Or, perhaps, she too was full of courage
 and blithe and ready to part? He shivered. It was ten o'clock at night.
 The field was far away. He glanced up at his room, then paused no
 longer.
@@ -13088,7 +13146,7 @@ hard-faced and silent man.
 Then the strange horror drew away. The stars, the "ancient and the
 everlasting stars," like old and trusted friends, came and stood still
 above him and looked silently down: the Great Bear, the Virgin, and the
-Centaur. East curled the Little Bear, Hercules, and Bootes; west swung
+Centaur. East curled the Little Bear, Hercules, and Boötes; west swung
 the Lion, the Twins, and the Little Dog. Vega, Arcturus, and Capella
 gleamed in faint brilliance.
 
@@ -13138,7 +13196,7 @@ coming sun. The earth lay spread like a sailing picture---all pale blue,
 green, and brown; mauve, white, yellow, and gold. He faintly saw cities
 and their tentacles of roads, rivers like silver ribbons, railroads that
 shrieked and puffed in black and silent lines. Hill and valley, hut and
-home, tower and tree, dung them swift obeisance, and down, down, away
+home, tower and tree, flung them swift obeisance, and down, down, away
 down on the flat breast of the world, crawled men---tiny, weak, and
 helpless men: some men, eyes down, crept stealthily along; others, eyes
 aloft, waved and ran and disappeared.
@@ -13205,7 +13263,7 @@ people were astir:
 
 The sounds fell away and died, and his feet were on the path---his Feet
 were on the Path! and the surge of his soul stifled his breath. He saw
-the wood, the broc tae gate. Beyond was the blur of the dim old cabin
+the wood, the brook, the gate. Beyond was the blur of the dim old cabin
 looming wider and larger.
 
 ## XIX
@@ -13313,7 +13371,7 @@ tenderness, while the child shivered with delight. She kissed Matthew
 once and then said slowly with a voice that sternly held back its tears:
 
 "And now, son, we'se gwine to make dis little man an hones'
-chile.---Preacher! "
+chile.---Preacher!"
 
 A short black man appeared in the door and paused. He looked like
 incarnate Age; a dish of shining water lay in one hand and a worn book
@@ -13350,7 +13408,7 @@ son, preacher nor shining morning, but deep into each other's hungry
 eyes. The voice of the child rose in shrill sweet obbligato and drowned
 here and again the rolling periods:
 
-::: small=break
+::: small-break
 :::
 
 "---you, Kautilya, take this man ... love, honor and obey---"
@@ -13372,7 +13430,7 @@ God:
 "Jesus, take dis child. Make him a man! Make him a man, Lord Jesus---a
 leader of his people and a lover of his God!
 
-"Gin him a high heart, God, a strong arm and an understand' mind.
+"Gin him a high heart, God, a strong arm and an understandin' mind.
 Breathe the holy sperrit on his lips and fill his soul with lovin'
 kindness. Set his feet on the beautiful mountings of Good Tidings and
 let my heart sing Hallelujah to the Lamb when he brings my lost and
@@ -13381,11 +13439,15 @@ stolen people home to heaven; home to you, my little Jesus and my God!"
 She paused abruptly, stiffened, and with rapt face whispered the first
 words of the old slave song of world revolution:
 
-"I am seekin' for a City---for a City into de Kingdom!" Then with closed
+"I am seekin' for a City---for a City into de Kingdom!"
+
+Then with closed
 and streaming eyes, she danced with slow and stately step before the
 Lord. Her voice lifted higher and higher, outstriving her upstretched
 arms, shrilled the strophe, while the antistrophe rolled in the thick
-throat of the preacher: The Woman: "Lord, I don't feel no-ways
+throat of the preacher:
+
+The Woman: "Lord, I don't feel no-ways
 *tired*---"
 
 The Man: "*Children!* Fight Christ's fury, Hallelu*iah*!"
@@ -13462,7 +13524,7 @@ The tale is done and night is come. Now may all the sprites who, with
 curled wing and starry eyes, have clustered around my hands and helped
 me weave this story, lift with deft delicacy from out the crevice where
 it lines my heavy flesh of fact, that rich and colored gossamer of dream
-which the Queen of Faerie lent to me for a season. Pleat it to a shining
+which the Queen of Faërie lent to me for a season. Pleat it to a shining
 bundle and return it, sweet elves, beneath the moon, to her Mauve
 Majesty with my low and fond obeisance. Beg her, sometime, somewhere, of
 her abundant leisure, to tell to us hard humans: Which is really
