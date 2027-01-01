@@ -27,6 +27,7 @@ Many major works from the era are no longer under copyright[^g], and we are thri
 | Plum Bun                      | Jessie Fauset     | 1929                | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/plum-bun/plum-bun-1929.pdf) |[epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/plum-bun/plum-bun.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/plum-bun/plum-bun.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/plum-bun/plum-bun.txt)
 | Passing                       | Nella Larsen      | 1929                | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/passing/passing-1929.pdf) |[epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/passing/passing.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/passing/passing.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/passing/passing.txt)
 | Banjo                         | Claude McKay      | 1929                | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/banjo/banjo-1929.pdf) |[epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/banjo/banjo.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/banjo/banjo.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/banjo/banjo.txt)
+| The Chinaberry Tree           | Jessie Fauset     | 1931                | [PDF](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-chinaberry-tree/the-chinaberry-tree-1931.pdf) |[epub](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-chinaberry-tree/the-chinaberry-tree.epub), [markdown](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-chinaberry-tree/the-chinaberry-tree.md), [text](https://raw.githubusercontent.com/nealcaren/crisis-and-opportunity-books/main/books/the-chinaberry-tree/the-chinaberry-tree.txt)
 
 
 ## Production Details
@@ -44,7 +45,6 @@ Other Harlem Renaissance novels that will be in the public domain in the next fe
 
 | Title                          | Author            | Year of Publication | Entering Public Domain |
 |-------------------------------|-------------------|---------------------|---------------------|
-| The Chinaberry Tree                 | Jessie Redmon Fauset   | 1931                | 2027 |
 | Slaves Today                 | George Schuyler   | 1931                | 2027 |
 | God Sends Sunday              | Arna Bontemps     | 1931                | 2027 |
 | One Way to Heaven             | Countee Cullen    | 1932                | 2028 |

@@ -15,12 +15,15 @@ function build_book() {
 }
 
 # Array of all book base names
-BOOKS=("black-no-more" "infants-of-the-spring" "cane" "by-sanction-of-law" "the-fire-in-the-flint" "there-is-confusion" "not-without-laughter" "tropic-death" "the-prince-of-washington-square" "banjo" "passing" "plum-bun" "blacker-the-berry" "flight" "the-walls-of-jericho" "dark-princess" "home-to-harlem" "quicksand")
+BOOKS=("black-no-more" "the-chinaberry-tree" "infants-of-the-spring" "cane" "by-sanction-of-law" "the-fire-in-the-flint" "there-is-confusion" "not-without-laughter" "tropic-death" "the-prince-of-washington-square" "banjo" "passing" "plum-bun" "blacker-the-berry" "flight" "the-walls-of-jericho" "dark-princess" "home-to-harlem" "quicksand")
 
 # Check the input option
 case "$1" in
     black-no-more)
         build_book "black-no-more"
+        ;;
+    chinaberry)
+        build_book "the-chinaberry-tree"
         ;;
     infants)
         build_book "infants-of-the-spring"
